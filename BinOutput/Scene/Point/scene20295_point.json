@@ -1,0 +1,29 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010001,
+      "pos": {
+        "x": 495.2639,
+        "y": 80.77547,
+        "z": 453.614
+      },
+      "size": {
+        "x": 15.0,
+        "y": 20.0,
+        "z": 10.0
+      },
+      "tranPos": {
+        "x": 511.48,
+        "y": 72.808,
+        "z": 471.617
+      },
+      "tranRot": {
+        "y": 66.644
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

@@ -1,0 +1,69 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -0.4854091,
+        "y": -21.54844,
+        "z": -8.603081
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 10.0,
+        "length": 240.0,
+        "useHeight": true,
+        "width": 240.0
+      },
+      "stringParam": "Dvalin_S04_DeadRegion",
+      "triggerFlag": "LevelAbility",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 1.173752,
+        "y": -56.76997,
+        "z": -9.00993
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 100.0,
+        "length": 240.0,
+        "useHeight": true,
+        "width": 240.0
+      },
+      "stringParam": "Dvalin_S04_DeadRegion",
+      "triggerFlag": "NoReviveRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": -2.335079,
+        "y": -0.05689806,
+        "z": 70.15639
+      },
+      "size": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

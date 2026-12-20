@@ -1,0 +1,311 @@
+{
+  "aibeta": {
+    "decisionArchetype": "Animal_Homeworld",
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "friendliness": 1,
+    "mixin": {
+      "setControllerParameterOnBeHitByEntityType": [
+        {
+          "poseIDs": [
+            1,
+            2,
+            101,
+            102
+          ],
+          "settings": [
+            {
+              "entityTypes": [
+                "Avatar",
+                "Monster",
+                "Gadget",
+                "Bullet"
+              ],
+              "onFail": {
+                "setAnimatorTrigger": [
+                  {
+                    "triggerID": "BeHitTrigger"
+                  }
+                ]
+              },
+              "onSuccess": {
+                "setAnimatorTrigger": [
+                  {
+                    "triggerID": "BeHitTrigger"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "poseControl": {
+      "items": [
+        {
+          "maxTime": 15.0,
+          "minTime": 7.0,
+          "poseID": 1,
+          "randomPose": [
+            2
+          ],
+          "switchOnlyInCanDoSkillState": true
+        },
+        {
+          "maxTime": 15.0,
+          "minTime": 7.0,
+          "poseID": 2,
+          "randomPose": [
+            1
+          ],
+          "switchOnlyInCanDoSkillState": true
+        },
+        {
+          "maxTime": 15.0,
+          "minTime": 7.0,
+          "poseID": 101,
+          "randomPose": [
+            2
+          ],
+          "switchOnlyInCanDoSkillState": true
+        },
+        {
+          "maxTime": 15.0,
+          "minTime": 7.0,
+          "poseID": 102,
+          "randomPose": [
+            1
+          ],
+          "switchOnlyInCanDoSkillState": true
+        }
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 7.0
+        }
+      }
+    },
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "initialCDUpperRange": 10.0,
+        "name": "FreeSkill_HighStance",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "FreeSkill"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pose": [
+            2
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "initialCDUpperRange": 10.0,
+        "name": "FreeSkill_LowStance",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "FreeSkill"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "feelThreatGrow": 1000.0,
+      "threatBroadcastRange": 5.0,
+      "viewThreatGrow": 75.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "KMOOICEMNBB",
+        "enable": true,
+        "nerveTrigger": [
+          "HIT"
+        ],
+        "ILGCJHFAKKK": {
+          "cd": 0.0,
+          "GLFCIDDEPLH": 0.0,
+          "HFFPNGLFAHB": 0,
+          "LELKLINGIGN": 0.0,
+          "OPOJJLMJLNO": 0.0,
+          "ALGEMNBHIDB": 0.3,
+          "EBLMNELCGEM": 1.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM"
+      }
+    ]
+  },
+  "animal": {
+    "tickAbilityElement": false,
+    "CDDNIMDGKPC": false,
+    "LOLMGEIFBBN": false
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "denyLockOn": true,
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Default"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 0.7,
+      "dieForceDisappearTime": 1.0
+    },
+    "property": {
+      "endureType": "Monster_Minion",
+      "isInvincible": true,
+      "weight": 30.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 0.7,
+    "mass": 20.0,
+    "scale": 1.2,
+    "useGrassDisplacement": true,
+    "viewSize": 0.5
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1,
+      "initialPoseParams": {
+        "intParams": {
+          "RandomPose": "1"
+        }
+      }
+    },
+    "LowStance": {
+      "initialPoseID": 2,
+      "initialPoseParams": {
+        "intParams": {
+          "RandomPose": "2"
+        }
+      }
+    }
+  },
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [],
+            "Born_AS": [
+              "Animal_Eel_Born"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby_HighStance": [],
+            "Standby_LowStance": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Retreat": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Retreat": [
+              "Animal_Homeworld_Eel_Retreat"
+            ]
+          }
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": []
+          }
+        },
+        "ChangeStance": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "LowStanceToHighStance": [],
+            "HighStanceToLowStance": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "FreeSkill": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HighStance_Free01": [],
+            "LowStance_Free01": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

@@ -1,0 +1,114 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 2327.664,
+        "y": 209.99,
+        "z": -894.2024
+      },
+      "rot": {
+        "y": 297.2101
+      },
+      "size": {
+        "x": 40.0,
+        "y": 40.0,
+        "z": 40.0
+      },
+      "tranPos": {
+        "x": 2327.6643,
+        "y": 209.98996,
+        "z": -894.2024
+      },
+      "tranRot": {
+        "y": 297.2101
+      }
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "isModelHidden": true,
+      "pos": {
+        "x": 2249.154,
+        "y": 215.99,
+        "z": -895.1519
+      },
+      "rot": {
+        "y": 27.89494
+      },
+      "size": {
+        "x": 30.0,
+        "y": 30.0,
+        "z": 40.0
+      },
+      "tranPos": {
+        "x": 2249.154,
+        "y": 215.99,
+        "z": -895.1519
+      },
+      "tranRot": {
+        "y": 27.89494
+      }
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 2233.118,
+        "y": 209.99,
+        "z": -926.4221
+      },
+      "rot": {
+        "y": 27.89494
+      },
+      "size": {
+        "x": 40.0,
+        "y": 40.0,
+        "z": 40.0
+      },
+      "tranPos": {
+        "x": 2233.118,
+        "y": 209.98996,
+        "z": -926.4221
+      },
+      "tranRot": {
+        "y": 27.89494
+      }
+    },
+    "4": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 2279.324,
+        "y": 211.996,
+        "z": -927.6099
+      },
+      "rot": {
+        "y": 256.9686
+      },
+      "size": {
+        "x": 30.0,
+        "y": 40.0,
+        "z": 30.0
+      },
+      "tranPos": {
+        "x": 2279.324,
+        "y": 211.996,
+        "z": -927.6099
+      },
+      "tranRot": {
+        "y": 256.9686
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

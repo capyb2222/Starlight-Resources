@@ -1,0 +1,18 @@
+{
+  "Level_AutoChessDungeon": {
+    "teamAbilities": [
+      {
+        "abilityID": "",
+        "abilityName": "LevelEntity_ClearLocalGadgets_WithOutWhiteList",
+        "abilityOverride": ""
+      }
+    ],
+    "KMLNOGPMNJG": {
+      "MEBDKHPDBHP": {
+        "onCreate": [
+          "16702402018698714429"
+        ]
+      }
+    }
+  }
+}

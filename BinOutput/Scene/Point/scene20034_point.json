@@ -1,0 +1,60 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "y": -56.25773
+      },
+      "size": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "unlocked": true
+    },
+    "2": {
+      "$type": "DungeonSlipRevivePoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "groupIds": [
+        220034001
+      ],
+      "pos": {
+        "x": -0.07741788,
+        "y": -56.2815,
+        "z": 17.5839
+      },
+      "size": {
+        "x": 30.0,
+        "y": 5.0,
+        "z": 30.0
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "groupIds": [
+        220034001
+      ],
+      "pos": {
+        "x": -0.0720576,
+        "y": -56.28177,
+        "z": 18.23552
+      },
+      "rot": {
+        "y": 180.0
+      },
+      "size": {
+        "x": 30.0,
+        "y": 5.0,
+        "z": 30.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

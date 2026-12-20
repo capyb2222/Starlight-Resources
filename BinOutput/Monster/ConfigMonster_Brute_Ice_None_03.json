@@ -1,0 +1,880 @@
+{
+  "abilities": [
+    {
+      "abilityID": "DieKillEvents",
+      "abilityName": "Monster_Brute_Ice_KillEvent",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ComboAfterWeak",
+      "abilityName": "Monster_Brute_Ice_DeadlyCombo_Weak",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ExitPower",
+      "abilityName": "Monster_Brute_Ice_ExitPower",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "PowerUpShakeCamera",
+      "abilityName": "Monster_Brute_Ice_PowerUpShakeCamera",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "SmashTrigger3Bullet",
+      "abilityName": "Monster_Brute_Ice_HeavySmashBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "DoubleSmash_IceSpear",
+      "abilityName": "Monster_Brute_Ice_PowerDoubleSmash_IceSpear_AC",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ReSetAnimatorBool",
+      "abilityName": "Monster_Brute_Ice_ResetBool",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Turn",
+      "abilityName": "Brute_Ice_Turn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Brute_Ice_BurstStrike_CreateCrystal",
+      "abilityName": "Monster_Brute_Ice_BurstStrike_CreateCrystal",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_2_MvM_CommonThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_2_MvM_CommonThreatObject",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_Brute_Ice_ThumpEarth_Attack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_Brute_Ice_ThumpEarth_AttackFinal",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "EnterPower",
+      "abilityName": "Activity_V5_7_Brute_Ice_Improve",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_AC_CommonDieEff",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "command": {
+      "enable": true,
+      "OBAFOLPMNFM": true
+    },
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "network": {
+      "syncSkill": true
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "NeverCombat": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 100.0,
+          "viewPanoramic": true,
+          "viewRange": 100.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 2.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 999.0
+      }
+    ],
+    "skills": {
+      "2": {
+        "castCondition": {
+          "maxTargetAngleXZ": 360.0,
+          "pickRangeMax": 50.0,
+          "pose": [
+            115
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "PowerUp",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillPrepareSpeedLevel": 1,
+        "stateIDs": [
+          "PowerUp"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "112": {
+        "castCondition": {
+          "pickRangeMax": 6.0,
+          "pose": [
+            115
+          ]
+        },
+        "cd": 1.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "DoubleSmash",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillPrepareSpeedLevel": 1,
+        "stateIDs": [
+          "DoubleSmash"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "113": {
+        "castCondition": {
+          "pickRangeMax": 6.0,
+          "pose": [
+            111
+          ]
+        },
+        "cd": 1.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "PowerDoubleSmash",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillPrepareSpeedLevel": 1,
+        "stateIDs": [
+          "DoubleSmash"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 6.0,
+          "pose": [
+            115
+          ]
+        },
+        "cd": 6.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "initialCDUpperRange": 2.0,
+        "name": "ThumpEarth",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillPrepareSpeedLevel": 1,
+        "stateIDs": [
+          "ThumpEarth"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "140": {
+        "castCondition": {
+          "pickRangeMax": 6.0,
+          "pose": [
+            111
+          ]
+        },
+        "cd": 6.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "ThumpEarth",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillPrepareSpeedLevel": 1,
+        "stateIDs": [
+          "ThumpEarth",
+          "DoubleSmash",
+          "ThumpEarth2to4"
+        ],
+        "MGNLHIDCHNB": ""
+      }
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "COMMAND",
+        "THREAT"
+      ]
+    },
+    "threat": {
+      "abilityGlobalValueScoreSystem": {
+        "caredGlobalValueName": "_MONSTER_TAUNTLEVEL_AC",
+        "compareOperation": "Greater",
+        "enable": true,
+        "max": 20.0,
+        "weight": 6
+      },
+      "auxScoreChangeTargetCD": 0.5,
+      "clearThreatEdgeDistance": 1000.0,
+      "clearThreatTargetDistance": 1000.0,
+      "clearThreatTimerByDistance": 20.0,
+      "clearThreatTimerByTargetOutOfZone": 2.5,
+      "feelThreatGrow": 1000.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "targetDistanceScoreSystem": {
+        "enable": true,
+        "max": 90.0,
+        "value": 90.0,
+        "weight": 300
+      },
+      "threatBroadcastRange": 0.0,
+      "threatDecreaseSpeed": 5.0,
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 1.25
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        }
+      ],
+      "viewThreatGrow": 1000.0,
+      "GGBGPDGLIGK": true,
+      "HAOJGEDIKNI": "",
+      "MLMOCIIOMEL": {
+        "enable": true,
+        "max": 180.0,
+        "value": 180.0,
+        "weight": 1
+      }
+    },
+    "JDPGJIOEPDC": [
+      {
+        "$type": "NHHFFMEKLHJ",
+        "condition": {
+          "pose": [
+            111,
+            115
+          ]
+        },
+        "enable": true,
+        "BACIKNJMOOE": {
+          "KBHMKOLAABC": 1,
+          "BKCDKCHHAGO": 6.0,
+          "NOBGCGBOLCA": 6.0,
+          "OBPGEPLKGPF": 99.0,
+          "HNNAKOHDIFJ": ""
+        }
+      },
+      {
+        "$type": "LDLGHAFOLHG",
+        "BACIKNJMOOE": {
+          "HNNAKOHDIFJ": "",
+          "PJBCCIOMGAM": ""
+        }
+      },
+      {
+        "$type": "FIPLBJMDKIA",
+        "BACIKNJMOOE": {
+          "DEFKGHBIAPF": true,
+          "CFFEPGHBFLF": "",
+          "CNMHMBPJHMC": "",
+          "FGOEIEGKLBM": "",
+          "HNNAKOHDIFJ": "",
+          "NJHNOIIDMGE": "",
+          "PJBCCIOMGAM": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": ""
+          },
+          "currentStateName": ""
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "combat": {
+    "animEvents": {
+      "Smash": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "elementType": "Ice",
+            "enBreak": 10.0,
+            "strikeType": "Blunt",
+            "DIEKDGNBHLH": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Monster_MvM",
+          "attenuationTag": "Monster_MvM",
+          "hitPattern": {
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "default",
+            "MALCHCIBBBC": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.15,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 3.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SmashLeft": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "elementType": "Ice",
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "DIEKDGNBHLH": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Monster_MvM",
+          "attenuationTag": "Monster_MvM",
+          "hitPattern": {
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "default",
+            "MALCHCIBBBC": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.15,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 3.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SmashHeavy": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "elementType": "Ice",
+            "enBreak": 10.0,
+            "strikeType": "Blunt",
+            "DIEKDGNBHLH": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Monster_MvM",
+          "attenuationTag": "Monster_MvM",
+          "hitPattern": {
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "default",
+            "MALCHCIBBBC": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -3.0,
+              "y": 1.0,
+              "z": 0.0
+            }
+          },
+          "size": {
+            "x": 10.0,
+            "y": 2.5,
+            "z": 3.5
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SmashEarthBoom": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "elementType": "Ice",
+            "enBreak": 10.0,
+            "strikeType": "Blunt",
+            "DIEKDGNBHLH": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Monster_MvM",
+          "attenuationTag": "Monster_MvM",
+          "cameraShake": {
+            "shakeDir": {
+              "y": 4.0
+            },
+            "shakeRange": 3.0,
+            "shakeTime": 0.2,
+            "shakeType": "CustomVector",
+            "OFGBHFBAEKK": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "default",
+            "MALCHCIBBBC": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.0,
+              "y": 0.8,
+              "z": 0.0
+            }
+          },
+          "height": 2.0,
+          "radius": 4.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitAutoRedirect": false,
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieShaderData": "MonsterDie",
+      "useRagDoll": true,
+      "BEOKLIIJOBN": true,
+      "DJKFJDBFJJH": true,
+      "EDKPGLFDDLG": true,
+      "GCPBNALGGHJ": true,
+      "IGOFADFEMKB": true,
+      "PCAIDBJKFGA": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Other",
+      "weight": 1000.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "clearAnimatorOnSetLightDeactive": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 4.0,
+    "mass": 10000.0,
+    "modelHeight": 2.4,
+    "scale": 2.0,
+    "useGrassDisplacement": true,
+    "viewSize": 2.6,
+    "ABBHGCNJEHM": true,
+    "ICGECOIJGDL": true
+  },
+  "dither": {
+    "normalBetweenCamera": {
+      "detectDitherRange": 5.0
+    },
+    "showDitherDuration": 2.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR",
+      "equip02": "WeaponL"
+    },
+    "sheathPoint": ""
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby",
+      "NormalMove/WalkForward",
+      "NormalMove/WalkBack",
+      "NormalMove/WalkRight",
+      "NormalMove/WalkLeft",
+      "NormalMove/Run"
+    ],
+    "maxPitchDegree": 30.0,
+    "maxYawDegree": 45.0,
+    "speed": 10.0,
+    "useHeadControl": true,
+    "GDEBOPFMJAH": "Body",
+    "JAIHOPOKCIM": "Head",
+    "IGINLJPKIEG": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 111
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 111
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 113
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 114
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 140
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 131
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 402
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 1
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 1001
+    }
+  ],
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "monsterSizeType": "StrongHumanoidType",
+    "positionModifyState": "Walk",
+    "CHONNHALFOL": false,
+    "JOJNNLNKDGB": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Monster_Burte_Ice_WalkForwardEffect",
+              "Audio_Brute_Axe_WalkForward"
+            ],
+            "WalkBack": [
+              "Monster_Burte_Ice_WalkBackEffect",
+              "Audio_Brute_Axe_WalkForward"
+            ],
+            "WalkRight": [
+              "Monster_Burte_Ice_WalkRightEffect",
+              "Audio_Brute_Axe_WalkForward"
+            ],
+            "WalkLeft": [
+              "Monster_Burte_Ice_WalkLeftEffect",
+              "Audio_Brute_Axe_WalkForward"
+            ],
+            "Run": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Sit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Sit": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Brute_Axe_HitL"
+            ],
+            "Hit_H": [
+              "Audio_Brute_Shield_HitH"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": [],
+            "HitThrowToGround": [
+              "Audio_Brute_Ice_HitThrowToGround2"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die_01": [
+              "Monster_Brute_Ice_Die",
+              "Audio_Brute_Ice_Die"
+            ],
+            "Die_02": [
+              "Monster_Brute_Ice_Die",
+              "Audio_Brute_Ice_Die"
+            ],
+            "SwimDie": [
+              "Monster_Brute_Ice_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Die_RagDoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die_RagDoll_01": [],
+            "Die_RagDoll_02": [],
+            "AirDie": [
+              "Monster_Brute_Ice_Die",
+              "Audio_Brute_Ice_AirDie"
+            ]
+          },
+          "enableRagDoll": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "DoubleSmash": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "DoubleSmash": [
+              "Monster_Brute_Ice_DoubleSmash_AC",
+              "Audio_Brute_Ice_DoubleSmash",
+              "Activity_V5_2_MvM_CommonThreat"
+            ],
+            "DoubleSmashPower": [
+              "Monster_Brute_Ice_DoubleSmash_AC",
+              "Monster_Brute_Ice_PowerDoubleSmash_AC",
+              "Audio_Brute_Ice_DoubleSmash",
+              "Activity_V5_2_MvM_CommonThreat"
+            ]
+          },
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "SkillHitTrigger",
+            "NextSkillTrigger"
+          ]
+        },
+        "ThumpEarth": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ThumpEarthFirst": [
+              "Activity_V5_7_Brute_Ice_ThumpEarth_Attack",
+              "Audio_Brute_Ice_ThumpEarthFirst",
+              "Activity_V5_2_MvM_CommonThreat"
+            ],
+            "ThumpEarthOnce": [
+              "Activity_V5_7_Brute_Ice_ThumpEarth_Attack",
+              "Activity_V5_2_MvM_CommonThreat"
+            ]
+          },
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ThumpEarth2to4": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ThumpEarthFourth": [
+              "Activity_V5_7_Brute_Ice_ThumpAttackFinal",
+              "Audio_Brute_Ice_ThumpEarthFirst"
+            ]
+          },
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "PowerUp": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "PowerUp": [
+              "Activity_V5_7_Brute_Ice_PowerUp",
+              "Monster_Brute_Ice_PowerUpShakeCamera",
+              "Audio_Brute_Ice_ShowPowerBS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "PowerDown": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "PowerDown": [
+              "Monster_Brute_Ice_ExitPowerState",
+              "Audio_Brute_Ice_PowerDown"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "OGKAJIKILJG": ""
+    }
+  },
+  "uiSetting": {
+    "OPDKMMMNGLO": {
+      "KMOFMDKMAGO": {
+        "LGOHIGNFGPI": {
+          "LLDNDEKPGDK": 999.0
+        }
+      },
+      "GIDEOEGBLDL": {
+        "attachPointName": "BillboardAttach",
+        "OGCOMBHFBJA": true,
+        "FIOCJGABHIG": {
+          "y": 1.6
+        }
+      },
+      "DBDLAOMCDOA": {
+        "iconPath": "",
+        "prefabName": "InLevelAutoChessPage_HPBarBoard",
+        "type": "AutoChessUnit"
+      }
+    }
+  },
+  "OAGKOEFHMOM": ""
+}

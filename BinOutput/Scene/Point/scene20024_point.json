@@ -1,0 +1,121 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 72.70216,
+        "y": 3.306831,
+        "z": 176.1642
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 50.0,
+        "length": 500.0,
+        "useHeight": true,
+        "width": 500.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "forces": {
+    "1": {
+      "$type": "ConfigAirflowField",
+      "alias": "",
+      "enterEffect": "Eff_Windfield_Enter",
+      "gadgetId": 70610102,
+      "pos": {
+        "x": 188.4338,
+        "y": 23.79631,
+        "z": 201.4664
+      },
+      "stayEffect": "Eff_Windfield_Stay",
+      "velocity": 10.0,
+      "FMBOLMCMJLB": ""
+    },
+    "2": {
+      "$type": "ConfigAirflowField",
+      "alias": "",
+      "enterEffect": "Eff_Windfield_Enter",
+      "gadgetId": 70610102,
+      "pos": {
+        "x": 186.7867,
+        "y": 25.22279,
+        "z": 237.3767
+      },
+      "stayEffect": "Eff_Windfield_Stay",
+      "velocity": 10.0,
+      "FMBOLMCMJLB": ""
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": 191.4639,
+        "y": 58.91759,
+        "z": 399.7567
+      },
+      "unlocked": true
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "pos": {
+        "x": 203.2885,
+        "y": 58.47185,
+        "z": 351.1246
+      },
+      "size": {
+        "x": 60.0,
+        "y": 15.0,
+        "z": 10.0
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "pos": {
+        "x": 204.3994,
+        "y": 50.51635,
+        "z": 293.5313
+      },
+      "size": {
+        "x": 60.0,
+        "y": 15.0,
+        "z": 10.0
+      },
+      "unlocked": true
+    },
+    "5": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "pos": {
+        "x": 64.48459,
+        "y": 39.51643,
+        "z": 113.3795
+      },
+      "size": {
+        "x": 20.0,
+        "y": 15.0,
+        "z": 20.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

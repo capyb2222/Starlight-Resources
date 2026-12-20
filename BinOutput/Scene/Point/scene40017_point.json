@@ -1,0 +1,119 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -39.4192,
+        "y": 246.63,
+        "z": -96.2587
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 50.0,
+        "length": 150.0,
+        "useHeight": true,
+        "width": 500.0
+      },
+      "stringParam": "",
+      "triggerFlag": "ReturnRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -151.764,
+        "y": 246.63,
+        "z": -30.74242
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 50.0,
+        "length": 500.0,
+        "useHeight": true,
+        "width": 100.0
+      },
+      "stringParam": "",
+      "triggerFlag": "ReturnRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "3": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -32.51808,
+        "y": 246.63,
+        "z": 202.891
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 50.0,
+        "length": 150.0,
+        "useHeight": true,
+        "width": 500.0
+      },
+      "stringParam": "",
+      "triggerFlag": "ReturnRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "4": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 202.6629,
+        "y": 246.63,
+        "z": 63.16077
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 50.0,
+        "length": 500.0,
+        "useHeight": true,
+        "width": 150.0
+      },
+      "stringParam": "",
+      "triggerFlag": "ReturnRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": -29.07314,
+        "y": 246.1502,
+        "z": 24.9105
+      },
+      "size": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

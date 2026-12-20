@@ -1,0 +1,65 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "disableInteraction": true,
+      "dungeonEntryType": "DirectEnter",
+      "dungeonIds": [
+        1242
+      ],
+      "dungeonQuestConditionList": {},
+      "gadgetId": 70360286,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "isModelHidden": true,
+      "mapVisibility": "Never",
+      "portalShape": "",
+      "pos": {
+        "x": -1486.012,
+        "y": 55.4667,
+        "z": 62.93523
+      },
+      "removeEntityIfLocked": true,
+      "titleTextID": "UI_STC_Intee_DungeonEntry",
+      "tranPos": {
+        "x": -1486.0118,
+        "y": 55.4667,
+        "z": 62.935234
+      },
+      "LMOKCGJOCOJ": true
+    },
+    "2": {
+      "$type": "DungeonExit",
+      "alias": "",
+      "entryPointId": 1,
+      "gadgetId": 70360286,
+      "pos": {
+        "x": -1484.69,
+        "y": 55.46667,
+        "z": 71.89261
+      },
+      "tranPos": {
+        "x": -1484.6902,
+        "y": 55.466675,
+        "z": 71.89261
+      }
+    }
+  },
+  "EPMEPGDBHBN": {},
+  "AJJCMEIPEGH": {
+    "1": {
+      "MMKOFECHFHM": 8,
+      "OFLBFJIHKFI": 8,
+      "PBHFBGBEAHL": {
+        "x": 81.37857,
+        "y": 77.57,
+        "z": 42.08038
+      },
+      "LBNFOEHOKII": {
+        "x": 121.43408,
+        "y": 77.57,
+        "z": 82.13012
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 493.9278,
+        "y": 250.2735,
+        "z": 502.3569
+      },
+      "shape": {
+        "$type": "ConfigShapeCircle",
+        "height": 60.0,
+        "radius": 50.0
+      },
+      "stringParam": "",
+      "tag": 481120001,
+      "tranPos": {
+        "x": 504.4013,
+        "y": 250.2735,
+        "z": 502.3569
+      },
+      "triggerFlag": "LevelCamera",
+      "JPHBBJNFGNN": {},
+      "JCKKEKFGEJP": {
+        "EBFBPJCOLPN": {
+          "NJGJJMFKJPC": 1
+        },
+        "OJEMBNNOLOF": {
+          "NJGJJMFKJPC": 1
+        },
+        "EBOPOBLKJIN": {
+          "$type": "EJDFPOMIAHH",
+          "followOffset": {
+            "x": 1.0,
+            "y": 25.0,
+            "z": -19.6
+          },
+          "targetPosition": {
+            "y": -200.0,
+            "z": 175.43
+          },
+          "EAANLOMLKFI": false,
+          "OEGHCNKCNHG": true,
+          "PPFPBJOCPBE": true,
+          "ADPFAPPABLP": "FollowToTarget"
+        }
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

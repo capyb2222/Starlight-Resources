@@ -1,0 +1,1350 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_Controller",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_WeakState",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_SetElfAppear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_SetElfDisappear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_OpenArmor",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_CloseArmor",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_ClearThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_ElementBomb_Wave01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_ElementBomb_Wave02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_CoreSpire_Attack01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_CoreSpire_Attack02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stomp_Attack01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stomp_Attack02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stomp_Attack03",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_FistDrop01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_FistDrop02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_ElectricCircle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_BarrageArray",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Doom",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_TurnAtkL",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_TurnAtkR",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_BlinkBS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_FindBlinkPoint",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_FindBlinkPoint_Edge",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_FindBlinkPoint_Reborn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_FindBlinkPoint_Center",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_Blink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Nada_Stage02_BlinkAS",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "aiCombat": {},
+    "defendArea": {
+      "defendRange": 120.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "almostReachedDistanceRun": 5.0,
+      "almostReachedDistanceWalk": 5.0,
+      "navMeshAgentName": "Undead01",
+      "snakelikeMoveSetting": {
+        "maxCurvatrue": 0.5,
+        "minCurvature": 0.25,
+        "minSegmentDistance": 7.5,
+        "segmentCount": 2,
+        "segmentDistance": 8.0
+      },
+      "useNavMesh": false
+    },
+    "network": {
+      "resetHpOnSpawn": false,
+      "syncSkill": true
+    },
+    "profiling": {
+      "lodStrategy": "Best"
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 50.0,
+          "viewPanoramic": true,
+          "viewRange": 200.0
+        },
+        "Quest_Stage02": {
+          "feelRange": 66.5,
+          "viewPanoramic": true,
+          "viewRange": 200.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        },
+        "QuestTemplate": {
+          "DefaultPoses": "Quest_Stage02"
+        }
+      }
+    },
+    "skillGCD": 0.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 35.0
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 12.5
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 12.5
+      },
+      {
+        "skillGroupCDID": 4,
+        "skillGroupCDTime": 10.0
+      },
+      {
+        "skillGroupCDID": 5,
+        "skillGroupCDTime": 20.0
+      },
+      {
+        "skillGroupCDID": 6,
+        "skillGroupCDTime": 135.0
+      },
+      {
+        "skillGroupCDID": 7,
+        "skillGroupCDTime": 15.0
+      },
+      {
+        "skillGroupCDID": 8,
+        "skillGroupCDTime": 20.0
+      }
+    ],
+    "skills": {
+      "101": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 100.0,
+          "pose": [
+            201,
+            211,
+            221
+          ],
+          "skillAnchorRangeMax": 21.0
+        },
+        "cd": 35.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "ElementBomb",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ElementBomb"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "102": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 100.0,
+          "pose": [
+            201,
+            211,
+            221
+          ],
+          "skillAnchorRangeMax": 21.0
+        },
+        "cd": 75.0,
+        "cdUpperRange": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "ElementBomb",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ElementBomb"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "151": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 100.0,
+          "pose": [
+            201,
+            211,
+            221
+          ],
+          "skillAnchorRangeMin": 20.0
+        },
+        "cd": 35.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "ElementBomb",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ReturnToBorn",
+          "ElementBomb"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "152": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 100.0,
+          "pose": [
+            201,
+            211,
+            221
+          ],
+          "skillAnchorRangeMin": 20.0
+        },
+        "cd": 75.0,
+        "cdUpperRange": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "ElementBomb",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ReturnToBorn",
+          "ElementBomb"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 70.0,
+          "pose": [
+            201,
+            211,
+            221
+          ],
+          "skillAnchorRangeMax": 40.0
+        },
+        "cd": 12.5,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "Stomp",
+        "publicCDGroup": "",
+        "skillGroupCDID": 7,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "Stomp"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "251": {
+        "castCondition": {
+          "pickRangeMin": 40.0,
+          "pose": [
+            201,
+            211,
+            221
+          ],
+          "skillAnchorRangeMax": 40.0
+        },
+        "cd": 999999.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "Stomp",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 7,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ReturnToCenter",
+          "Stomp"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 42.5,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 22.5,
+        "initialCDUpperRange": 5.0,
+        "name": "FistDrop",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 4,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "FistDrop"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "maxTargetAngleXZ": 150.0,
+          "pickRangeMax": 40.0,
+          "pickRangeMin": 10.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 17.5,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "ElectricCircle",
+        "publicCDGroup": "",
+        "skillGroupCDID": 8,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ElectricCircle"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "402": {
+        "castCondition": {
+          "maxTargetAngleXZ": 150.0,
+          "pickRangeMax": 70.0,
+          "pickRangeMin": 40.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 17.5,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "ElectricCircle",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 8,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ElectricCircle"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "pickRangeMax": 25.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 12.5,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "CoreSpire",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 5,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "CoreSpire"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "502": {
+        "castCondition": {
+          "pickRangeMax": 40.0,
+          "pickRangeMin": 25.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 12.5,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "CoreSpire",
+        "publicCDGroup": "",
+        "skillGroupCDID": 5,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "CoreSpire"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "601": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 50.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 42.5,
+        "initialCDUpperRange": 7.5,
+        "name": "BarrageArray",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "BarrageArray"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "701": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            211
+          ]
+        },
+        "cd": 175.0,
+        "cdUpperRange": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "name": "Doom",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "Doom",
+          "Doom_BlinkEdge"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "752": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            221
+          ]
+        },
+        "cd": 175.0,
+        "cdUpperRange": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 175.0,
+        "initialCDUpperRange": 15.0,
+        "name": "Doom",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "Doom",
+          "Doom_BlinkEdge"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "901": {
+        "castCondition": {
+          "minTargetAngleXZ": 135.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 17.5,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.0,
+        "name": "TurnAtk180",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "TurnAtk180"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1001": {
+        "castCondition": {
+          "pose": [
+            201,
+            211,
+            221
+          ],
+          "skillAnchorAngle": {
+            "xzMin": 120.0
+          },
+          "skillAnchorRangeMin": 40.0
+        },
+        "cd": 12.5,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 12.5,
+        "name": "ReturnToBorn",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillGroupCDID": 4,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ReturnToBorn"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1101": {
+        "castCondition": {
+          "pose": [
+            901
+          ]
+        },
+        "cd": 999999.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "ReturnToEdge",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ReturnToEdge"
+        ],
+        "triggerCDOnFail": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "1": [
+          101,
+          151,
+          201,
+          251,
+          301,
+          401,
+          402,
+          501,
+          502,
+          601,
+          701,
+          752,
+          901,
+          1001
+        ],
+        "2": [
+          102,
+          152,
+          201,
+          251,
+          301,
+          401,
+          402,
+          501,
+          502,
+          901,
+          1001,
+          1101
+        ]
+      },
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatEdgeDistance": 10.0,
+      "clearThreatTargetDistance": 1000.0,
+      "clearThreatTimerByDistance": 10.0,
+      "resistTauntLevel": "Monster_TauntLevel_5",
+      "viewThreatGrow": 20.0,
+      "PCFOPJDNJFA": true,
+      "BCBKALJAIGL": ""
+    }
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Nada_weak_Loop"
+          },
+          "currentStateName": "Weak_Loop",
+          "otherStateNames": [
+            "Weak_Loop"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Nada_weak_Loop"
+          },
+          "currentStateName": "Weak_Loop",
+          "otherStateNames": [
+            "Weak_Loop"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 1.0
+    },
+    "radiusOffset": 1.0,
+    "showDistance": 200.0,
+    "showHPBar": true,
+    "size": "Grand",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "cameraAdjustMap": {
+    "default": {
+      "adjustSphericalXAtStart": true,
+      "autoTurnEndMax": 150.0,
+      "autoTurnEndMin": 150.0,
+      "autoTurnStartMax": 25.0,
+      "autoTurnStartMin": 25.0,
+      "enterRadius": 150.0,
+      "enterShape": "CircleR150",
+      "exitRadius": 150.0,
+      "exitShape": "CircleR150",
+      "fov": 50.0,
+      "heightAdjust": 3.0,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": -5.0,
+      "sphericalYDown": 45.0,
+      "sphericalYUp": 20.0,
+      "zoom": 13.5,
+      "DEKNDHFCJLN": true,
+      "PGBCPIHCPAH": true
+    },
+    "Doom": {
+      "$type": "ConfigContinuesLockCameraV2",
+      "enemyPosTolerateRange": 10.0,
+      "enemyWeight": 0.2,
+      "enterShape": "CircleR150",
+      "exitShape": "CircleR150",
+      "forwardAdjustMinSpeed": 15.0,
+      "forwardMaxAngle": 20.0,
+      "forwardMaxAngleExtra": 40.0,
+      "fov": 50.0,
+      "lockPoint": "LockPoint04",
+      "priority": 1.0,
+      "DDIGHBHHOBE": 15.0,
+      "DNCBMHHOGKP": 15.0,
+      "DEKNDHFCJLN": true,
+      "PGBCPIHCPAH": true
+    }
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Boss_Lv5"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 0.5,
+      "dieForceDisappearTime": 5.0,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 20000.0
+    }
+  },
+  "common": {
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "mass": 1000000000.0,
+    "shadowViewSizeRatio": 0.0,
+    "AOKPAJABCKP": true,
+    "PMGGLNFKGJD": true
+  },
+  "globalValue": {
+    "initServerGlobalValues": {
+      "SGV_MONSTER_NADA": 0.0,
+      "SGV_DungeonDifficulty": 0.0
+    },
+    "serverGlobalValues": [
+      "SGV_MONSTER_NADA",
+      "SGV_DungeonDifficulty"
+    ]
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 501
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 601
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 701
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 801
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 901
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 266,
+      "keyID": 1001
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "positionModifyState": "None",
+    "velocityForce": {
+      "muteAll": true
+    },
+    "yawSpeedRatio": 0.5,
+    "KAOGBOODNNO": false,
+    "OGKECGMENMN": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "specialPoint": {
+    "bulletAim": "LockPoint05",
+    "elementAbsorb": "RootNode",
+    "elementDrop": "RootNode",
+    "elementPendant": "",
+    "hitPoints": [
+      "LockPoint01",
+      "LockPoint02",
+      "LockPoint03",
+      "LockPoint04",
+      "LockPoint05",
+      "LockPoint06",
+      "LockPoint07",
+      "LockPoint08",
+      "LockPoint09",
+      "LockPoint10",
+      "LockPoint11",
+      "LockPoint12",
+      "LockPoint13",
+      "LockPoint14",
+      "LockPoint15",
+      "LockPoint16",
+      "LockPoint17",
+      "LockPoint18",
+      "LockPoint19",
+      "LockPoint20"
+    ],
+    "ignoreTransform": true,
+    "selectedPointRadius": 1.0,
+    "selectedPoints": [
+      "LockPoint01",
+      "LockPoint02",
+      "LockPoint03",
+      "LockPoint04",
+      "LockPoint05",
+      "LockPoint06",
+      "LockPoint07",
+      "LockPoint08",
+      "LockPoint09",
+      "LockPoint10",
+      "LockPoint11",
+      "LockPoint12",
+      "LockPoint13",
+      "LockPoint14",
+      "LockPoint15",
+      "LockPoint16",
+      "LockPoint17",
+      "LockPoint18",
+      "LockPoint19",
+      "LockPoint20"
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby_Stage02": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die_Normal": [
+              "Monster_Nada_Stage02_Die",
+              "Audio_Monster_Nada_Die"
+            ],
+            "Die_Weak": [
+              "Monster_Nada_Stage02_Die",
+              "Audio_Monster_Nada_Die"
+            ]
+          }
+        },
+        "Weak": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Weak_BS": [
+              "Audio_Monster_Nada_Weak_BS"
+            ],
+            "Weak_Start": [
+              "Audio_Monster_Nada_Weak_Start"
+            ],
+            "Weak_Loop": [
+              "Monster_Nada_DoomLoop"
+            ],
+            "Weak_AS": [
+              "Monster_Nada_Stage02_WeakAS",
+              "Audio_Monster_Nada_Weak_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "WeakStart"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "WeakEnd"
+          ]
+        },
+        "ShieldBroken": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldBroken": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "ShieldBroken"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "ElementBomb": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElementBomb": [
+              "Monster_Nada_ElementBomb",
+              "Audio_Monster_Nada_ElectricBomb"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Stomp": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Stomp": [
+              "Monster_Nada_Stomp",
+              "Audio_Monster_Nada_Stomp"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "OpenArmor"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "CloseArmor"
+          ]
+        },
+        "FistDrop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FistDrop_BlinkBS": [
+              "Monster_Nada_FistDrop_BlinkBS",
+              "Audio_Monster_Nada_Blink_BS"
+            ],
+            "FistDrop01": [
+              "Monster_Nada_FistDrop01",
+              "Audio_Monster_Nada_FistDrop_01"
+            ],
+            "FistDrop02": [
+              "Monster_Nada_FistDrop02",
+              "Audio_Monster_Nada_FistDrop_02"
+            ],
+            "FistDrop_AS": [
+              "Monster_Nada_BlinkAS",
+              "Audio_Monster_Nada_Blink_AS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "ElectricCircle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElectricCircle": [
+              "Monster_Nada_ElectricCircle",
+              "Audio_Monster_Nada_ElectricCircle"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "CoreSpire": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "CoreSpire": [
+              "Monster_Nada_CoreSpire",
+              "Audio_Monster_Nada_CoreSpire"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnEnter": [
+            "OpenArmor"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "CloseArmor"
+          ]
+        },
+        "BarrageArray": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BarrageArray_BlinkBS": [
+              "Monster_Nada_BlinkBS",
+              "Audio_Monster_Nada_Blink_BS"
+            ],
+            "BarrageArray_BlinkAS": [
+              "Monster_Nada_BlinkAS",
+              "Audio_Monster_Nada_Blink_AS"
+            ],
+            "BarrageArray_BS": [
+              "Monster_Nada_BarrageBS",
+              "Audio_Monster_Nada_BarrageArray_BS"
+            ],
+            "BarrageArray_Loop": [],
+            "BarrageArray_AS": [
+              "Monster_Nada_BarrageAS",
+              "Audio_Monster_Nada_BarrageArray_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "OpenArmor"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "CloseArmor"
+          ]
+        },
+        "Doom_BlinkBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Doom_BlinkBS": [
+              "Monster_Nada_DoomBlinkBS",
+              "Audio_Monster_Nada_Doom_Blink_BS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Doom_BlinkAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Doom_BlinkAS": [
+              "Monster_Nada_BlinkAS",
+              "Audio_Monster_Nada_Doom_Blink_AS"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Doom_BlinkEdge": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Doom_BlinkEdgeBS": [
+              "Monster_Nada_BlinkBS",
+              "Audio_Monster_Nada_Blink_BS"
+            ],
+            "Doom_BlinkEdgeAS": [
+              "Monster_Nada_BlinkAS",
+              "Audio_Monster_Nada_Blink_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Doom": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Doom_BS": [
+              "Monster_Nada_DoomBS",
+              "Audio_Monster_Nada_Doom_BS"
+            ],
+            "Doom_StandbyBS": [
+              "Audio_Monster_Nada_Doom_BS"
+            ],
+            "Doom_Loop": [
+              "Monster_Nada_DoomLoop"
+            ],
+            "Doom_Stop": [
+              "Monster_Nada_DoomStop",
+              "Audio_Monster_Nada_Doom_Stop"
+            ],
+            "Doom_AS": [
+              "Monster_Nada_DoomAS",
+              "Audio_Monster_Nada_Doom_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "OpenArmor",
+            "ShieldBrokenState"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "CloseArmor"
+          ]
+        },
+        "TurnAtk90": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnAtkL_90": [
+              "Audio_Monster_Nada_Turn"
+            ],
+            "TurnAtkR_90": [
+              "Audio_Monster_Nada_Turn"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "TurnAtk180": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnAtkL_180": [
+              "Monster_Nada_TurnAtkL",
+              "Audio_Monster_Nada_TurnAtk"
+            ],
+            "TurnAtkR_180": [
+              "Monster_Nada_TurnAtkR",
+              "Audio_Monster_Nada_TurnAtk"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "ReturnToBorn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ReturnToBorn_BS": [
+              "Monster_Nada_ReturnToBornBS",
+              "Audio_Monster_Nada_Blink_BS"
+            ],
+            "ReturnToBorn_AS": [
+              "Monster_Nada_BlinkAS",
+              "Audio_Monster_Nada_Blink_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "ReturnToCenter": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ReturnToCenter_BS": [
+              "Monster_Nada_ReturnToBornBS",
+              "Audio_Monster_Nada_Blink_BS"
+            ],
+            "ReturnToCenter_AS": [
+              "Monster_Nada_BlinkAS",
+              "Audio_Monster_Nada_Blink_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "ReturnToEdge": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ReturnToEdge_BS": [
+              "Monster_Nada_BlinkBS",
+              "Audio_Monster_Nada_Blink_BS"
+            ],
+            "ReturnToEdge_AS": [
+              "Monster_Nada_BlinkAS",
+              "Audio_Monster_Nada_Blink_AS"
+            ],
+            "ReturnToEdge_Barrage": [
+              "Audio_Monster_Nada_BarrageArray_BS"
+            ],
+            "ReturnToEdge_Loop": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

@@ -1,0 +1,34 @@
+{
+  "points": {
+    "1": {
+      "$type": "PersonalSceneJumpPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -7.530964,
+        "y": 0.03000116,
+        "z": 1.06749
+      },
+      "rot": {
+        "y": 358.8834
+      },
+      "titleTextID": "UI_SCENE_ENTRY_EXIT_XTLLHome",
+      "tranPos": {
+        "x": -2004.541,
+        "y": 176.9454,
+        "z": 9640.824
+      },
+      "tranRot": {
+        "y": 132.48668
+      },
+      "tranSceneId": 3,
+      "triggerSize": {
+        "x": 4.0,
+        "y": 9.0,
+        "z": 4.7116404
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

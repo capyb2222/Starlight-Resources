@@ -1,0 +1,18 @@
+{
+  "TestLevel_Cold": {
+    "teamAbilities": [
+      {
+        "abilityID": "",
+        "abilityName": "Team_Cold_WhiteBox",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Cold_WhiteBox",
+        "abilityName": "Avatar_Cold_WhiteBox",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

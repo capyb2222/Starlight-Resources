@@ -1,0 +1,55 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "isActive": true,
+      "pos": {
+        "x": 3530.868,
+        "y": 470.2977,
+        "z": 3599.153
+      },
+      "rot": {
+        "y": 317.9299
+      },
+      "tranPos": {
+        "x": 3528.6487,
+        "y": 470.29767,
+        "z": 3599.1526
+      }
+    },
+    "2": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "dungeonIds": [
+        1188
+      ],
+      "dungeonQuestConditionList": {},
+      "gadgetId": 70010006,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "mapVisibility": "Never",
+      "portalShape": "",
+      "pos": {
+        "x": 3413.742,
+        "y": 463.0205,
+        "z": 3723.098
+      },
+      "removeEntityIfLocked": true,
+      "rot": {
+        "y": 321.4039
+      },
+      "titleTextID": "UI_STC_Intee_DungeonEntry",
+      "tranPos": {
+        "x": 3414.6006,
+        "y": 463.02054,
+        "z": 3722.589
+      },
+      "tranRot": {
+        "y": 309.13666
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

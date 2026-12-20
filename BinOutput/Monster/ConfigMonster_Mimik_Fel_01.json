@@ -1,0 +1,1448 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Fel_Giant_GiantStateManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Mimik_Fel_RecoverGiantStateShield",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Fel_FruitManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_ReduceFruit",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Add3Fruit",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Mimik_Ice_AbsorbFruit_DoFruitMoveEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_FruitPartControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Mimik_Ice_AbsorbFruit_DoFruitMoveEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Mimik_Fel_CountAvatar",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Mimik_Fel_SummonFruit",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Underground",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_RemoveUnderground",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_GetDigOutPosChase",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_GetDigOutPosRandom",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_BlinkToDigOutPos",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Fel_SteerAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Mimik_Fel_FireSnowBall",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Fel_UpperBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Fel_Shrink_FireUpperBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Fel_Shrink_FireForwardBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Fel_Move",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Mimik_Fel_Giant_FireForwardBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Mimik_Fel_Watcher",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {},
+    "enable": true,
+    "network": {
+      "syncSkill": true
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 25.0
+        },
+        "Sacrifice": {
+          "viewRange": 10.0
+        }
+      }
+    },
+    "skillGCD": 0.5,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 0.0
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 10.0
+      }
+    ],
+    "skills": {
+      "201": {
+        "castCondition": {
+          "castRangeMax": 50.0,
+          "castRangeMin": 9.0,
+          "needReInitCD": true,
+          "pickRangeMax": 50.0,
+          "pickRangeMin": 9.0,
+          "pose": [
+            1010
+          ],
+          "skillAnchorRangeMax": 20.0
+        },
+        "cd": 20.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 10.0,
+        "name": "SnowBall",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SnowBall_BS",
+          "SnowBall_Shoot",
+          "SnowBall_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "202": {
+        "castCondition": {
+          "castRangeMax": 9.0,
+          "needReInitCD": true,
+          "pickRangeMax": 9.0,
+          "pose": [
+            1010
+          ],
+          "skillAnchorRangeMax": 20.0
+        },
+        "cd": 10.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "MeleeAttack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAttack01_BS",
+          "MeleeAttack01_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "204": {
+        "castCondition": {
+          "pose": [
+            1010
+          ],
+          "skillAnchorRangeMax": 20.0
+        },
+        "cd": 60.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 60.0,
+        "name": "FruitAttack",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "AbsorbFruit",
+          "AbsorbFruit_Loop",
+          "ForwardShoot02",
+          "UpperShoot01"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "205": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            1010
+          ],
+          "skillAnchorRangeMax": 20.0
+        },
+        "cd": 20.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 25.0,
+        "name": "UpperShoot",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "UpperShoot01"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "pose": [
+            1010
+          ]
+        },
+        "cd": 19.5,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 1.0,
+        "name": "SummonFruit",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SummonFruit"
+        ],
+        "triggerCDOnStart": true,
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "castRangeMax": 50.0,
+          "pickRangeMax": 50.0,
+          "pose": [
+            1020
+          ]
+        },
+        "cd": 15.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 1.0,
+        "name": "ForwardShoot01_Shrink",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "ForwardShoot01_Shrink"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "402": {
+        "castCondition": {
+          "castRangeMax": 50.0,
+          "pickRangeMax": 50.0,
+          "pose": [
+            1020
+          ]
+        },
+        "cd": 15.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 1.0,
+        "name": "UpperShoot02_Shrink",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "UpperShoot02_Shrink"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "404": {
+        "castCondition": {
+          "castRangeMax": 7.0,
+          "pickRangeMax": 5.0,
+          "pose": [
+            1020
+          ]
+        },
+        "cd": 15.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 1.0,
+        "name": "MeleeAttack_Shrink",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAttack01_Shrink_BS",
+          "MeleeAttack01_Shrink_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "405": {
+        "castCondition": {
+          "castRangeMax": 50.0,
+          "needReInitCD": true,
+          "pickRangeMax": 50.0,
+          "pose": [
+            1020
+          ]
+        },
+        "cd": 15.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 1.0,
+        "name": "DigOutAttack_Shrink",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "DigInAttack_Shrink"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "601": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            1012
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "RecoverFruits_Giant",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RecoverFruit"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "701": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            1010,
+            1012
+          ],
+          "skillAnchorRangeMin": 5.0
+        },
+        "cd": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 2.0,
+        "name": "MoveSkill",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Move"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatEdgeDistance": 7.5,
+      "clearThreatTimerByDistance": 1.5,
+      "feelThreatGrow": 1000.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "threatDecreaseSpeed": 10.0,
+      "viewThreatGrow": 1000.0,
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "NMOFDCOJNPG",
+        "ILGCJHFAKKK": {
+          "AFCPOGCGABN": 0.5,
+          "EGHMNHHBKDM": 0.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 0,
+          "DLCGFKOLIOL": 1.0,
+          "DKGALPOKBNL": 4.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            100,
+            300
+          ]
+        },
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.2,
+          "GPPKOANMLLD": 7.5,
+          "CGLJIIMPDOA": 25.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_mimik_ice_forwardShoot_01_shoot"
+          },
+          "currentStateName": "ForwardShoot01_Shoot"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_mimik_ice_absorbFruit"
+          },
+          "currentStateName": "AbsorbFruit_Loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_mimik_fel_giant_down_Loop"
+          },
+          "currentStateName": "Break_Loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_mimik_fel_giant_down_Loop"
+          },
+          "currentStateName": "Down_Loop"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_mimik_ice_forwardShoot_01_shoot"
+          },
+          "currentStateName": "ForwardShoot01_Shoot"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_mimik_ice_absorbFruit"
+          },
+          "currentStateName": "AbsorbFruit_Loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_mimik_fel_giant_down_Loop"
+          },
+          "currentStateName": "Break_Loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_mimik_fel_giant_down_Loop"
+          },
+          "currentStateName": "Down_Loop"
+        }
+      ]
+    },
+    "destroyEvent": {
+      "text": ""
+    },
+    "disableEvent": {
+      "text": ""
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 1.5
+    },
+    "radiusOffset": 0.2,
+    "showHPBar": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "cameraAdjustMap": {
+    "default": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "enterRadius": 30.0,
+      "enterShape": "CircleR30",
+      "exitRadius": 35.0,
+      "exitShape": "CircleR35",
+      "fov": 45.0,
+      "heightAdjust": 1.45,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 99.0,
+      "sphericalYUp": 79.0,
+      "zoom": 8.0
+    }
+  },
+  "combat": {
+    "animEvents": {
+      "DigOutAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Ice",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Mimik_Fel_DigOutAttack",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 25.0,
+            "shakeRange": 0.12,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 6.0,
+          "radius": 6.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "DigOutAtkS": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Ice",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Mimik_Fel_DigOutAttack",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 25.0,
+            "shakeRange": 0.12,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 6.0,
+          "radius": 2.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Atk02": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Ice",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 25.0,
+            "shakeRange": 0.12,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 6.0,
+          "radius": 8.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Atk02S": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Ice",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 25.0,
+            "shakeRange": 0.12,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 2.0,
+          "radius": 7.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": "",
+      "ignoreMinHitVY": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Boss_Lv5"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Common",
+      "dieEndTime": 1.0,
+      "dieForceDisappearTime": 1.0,
+      "dieShaderData": "MonsterDie",
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Grunt_Humanoid",
+      "weight": 150.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "mass": 100000.0,
+    "modelHeight": 1.7,
+    "viewSize": 2.5,
+    "ALNEIFEIBAK": true,
+    "CEGGKBLICCM": true
+  },
+  "equipController": {
+    "attachPoints": {
+      "fruit01": "fruit01",
+      "fruit02": "fruit02",
+      "fruit03": "fruit03"
+    },
+    "sheathPoint": ""
+  },
+  "initialPoses": {
+    "Default": {},
+    "BornAboveGround": {
+      "initialPoseID": 2,
+      "initialPoseParams": {
+        "boolParams": {
+          "BornAboveGround": "true"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 202
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 205
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 204
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 701
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 402
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 404
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 266,
+      "keyID": 405
+    }
+  ],
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "monsterSizeType": "StrongHumanoidType",
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "partControl": {
+    "parts": [
+      {
+        "angularSpeed": 3600.0,
+        "forwardByTransName": "",
+        "limitHorizontal": 360.0,
+        "limitVertical": 0.0,
+        "partRootName": "Fruit01",
+        "FLCACLGFODK": ""
+      },
+      {
+        "angularSpeed": 3600.0,
+        "forwardByTransName": "",
+        "limitHorizontal": 360.0,
+        "limitVertical": 0.0,
+        "partRootName": "Fruit02",
+        "FLCACLGFODK": ""
+      },
+      {
+        "angularSpeed": 3600.0,
+        "forwardByTransName": "",
+        "limitHorizontal": 360.0,
+        "limitVertical": 0.0,
+        "partRootName": "Fruit03",
+        "FLCACLGFODK": ""
+      }
+    ]
+  },
+  "specialPoint": {
+    "bulletAim": "LockPointChest",
+    "elementAbsorb": "RootNode",
+    "elementDrop": "Chest",
+    "elementPendant": "",
+    "hitPoints": [
+      "LockPointBody",
+      "RootNode",
+      "Chest"
+    ],
+    "selectedPoints": [
+      "LockPointBody",
+      "RootNode",
+      "Chest"
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [],
+            "Born_AS01": [
+              "Monster_Mimik_Fel_Born",
+              "Audio_Monster_Mimik_Fel_Born_AS"
+            ],
+            "Born_AS02": [
+              "Monster_Mimik_Fel_Born_AS"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "ShrinkedStandby": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "DigInAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "DigInAttack_BS": [
+              "Monster_Mimik_Fel_Giant_UnderGround_DigIn",
+              "Audio_Monster_Mimik_Fel_DigAttack_BS"
+            ],
+            "DigInAttack_Delay": [
+              "Monster_Mimik_Fel_DigInChase",
+              "Monster_Mimik_Fel_Giant_DigOut_Wait"
+            ],
+            "DigInAttack_Attack": [
+              "Monster_Mimik_Fel_Giant_DigOutAttack",
+              "Audio_Monster_Mimik_Fel_DigAttack_Attack"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "DigInFarTrigger"
+          ]
+        },
+        "DigInAttack_Shrink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "DigInAttack_Shrink_BS": [
+              "Monster_Mimik_Fel_Shrinked_UnderGround_DigIn",
+              "Audio_Monster_Mimik_Fel_DigAttack_BS"
+            ],
+            "DigInAttack_Shrink_Delay": [
+              "Monster_Mimik_Fel_DigInChase",
+              "Monster_Mimik_Fel_Shrinked_DigOut_Wait"
+            ],
+            "DigInAttack_Shrink_Attack": [
+              "Monster_Mimik_Fel_Shrinked_DigOutAttack",
+              "Audio_Monster_Mimik_Fel_DigAttack_Attack"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "DigInFarTrigger"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_H": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "DigInFarTrigger"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "InterruptTrigger"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "HitThrow": [
+              "Monster_Mimik_HitThrow"
+            ],
+            "HitThrowDrop": [],
+            "HitThrowToGround": [
+              "Monster_Mimik_HitThrowToGround",
+              "Audio_Monster_Mimik_Fel_HitThrowToGround"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "InterruptTrigger"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "InterruptTrigger"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die1": [
+              "Audio_Monster_Mimik_Fel_Die"
+            ],
+            "Die2": [
+              "Audio_Monster_Mimik_Fel_Die"
+            ],
+            "FallingDie": [
+              "Audio_Monster_Mimik_Fel_Die"
+            ],
+            "SwimDie": [
+              "Audio_Monster_Mimik_Fel_Die"
+            ],
+            "AirDie": [
+              "Audio_Monster_Mimik_Fel_Die"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true
+        },
+        "Life_Warning": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Alert": [],
+            "Warning": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SnowBall_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.75,
+          "animatorStates": {
+            "SnowBall_BS": [
+              "Audio_Monster_Mimik_Fel_Giant_SnowBall_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SnowBall_Shoot": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.75,
+          "animatorStates": {
+            "SnowBall_Shoot": [
+              "Monster_Mimik_Fel_SnowBall",
+              "Audio_Monster_Mimik_Fel_Giant_SnowBall_Shoot"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SnowBall_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.75,
+          "animatorStates": {
+            "SnowBall_AS": [
+              "Audio_Monster_Mimik_Fel_Giant_SnowBall_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.75,
+          "animatorStates": {
+            "MeleeAttack01_BS": [
+              "Monster_Mimik_Fel_Giant_MeleeAttack01_BS",
+              "Audio_Monster_Mimik_Fel_MeleeAttack_Shrink_BS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.75,
+          "animatorStates": {
+            "MeleeAttack01_AS": [
+              "Monster_Mimik_Fel_Giant_MeleeAttack01_AS",
+              "Audio_Monster_Mimik_Fel_MeleeAttack_BS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01_Shrink_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.75,
+          "animatorStates": {
+            "MeleeAttack01_Shrink_BS": [
+              "Monster_Mimik_Fel_Shrink_MeleeAttack01_BS",
+              "Audio_Monster_Mimik_Fel_MeleeAttack_Shrink_BS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01_Shrink_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.75,
+          "animatorStates": {
+            "MeleeAttack01_Shrink_AS": [
+              "Monster_Mimik_Fel_Shrink_MeleeAttack01_AS",
+              "Audio_Monster_Mimik_Fel_MeleeAttack_Shrink_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SummonFruit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "Summon": [
+              "Monster_Mimik_Fel_Summon",
+              "Audio_Monster_Mimik_Fel_Giant_Summon"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SummonFruit_Shrink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "Summon_Shrink": [
+              "Audio_Monster_Mimik_Fel_Giant_Summon"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "AbsorbFruit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "AbsorbFruit_BS": [
+              "Monster_Mimik_Fel_AbsorbFruit_BS",
+              "Audio_Monster_Mimik_Fel_AbsorbFruit_BS"
+            ],
+            "AbsorbFruit_AS": [
+              "Monster_Mimik_Fel_AbsorbFruit_AS",
+              "Audio_Monster_Mimik_Fel_AbsorbFruit_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "AbsorbFruit_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "AbsorbFruit_Loop": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ForwardShoot02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "ForwardShoot02_BS": [
+              "Audio_Monster_Mimik_Fel_Giant_ForwardShoot02_BS"
+            ],
+            "ForwardShoot02_Shoot": [
+              "Monster_Mimik_Fel_ForwardShoot",
+              "Audio_Monster_Mimik_Fel_Giant_ForwardShoot02_Shoot"
+            ],
+            "ForwardShoot02_AS": [
+              "Audio_Monster_Mimik_Fel_Giant_ForwardShoot02_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "UpperShoot01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "UpperShoot01_BS": [
+              "Audio_Monster_Mimik_Fel_Giant_UpperShoot01_BS"
+            ],
+            "UpperShoot01_Shoot": [
+              "Monster_Mimik_Fel_UpperShoot",
+              "Audio_Monster_Mimik_Fel_Giant_UpperShoot01_Shoot"
+            ],
+            "UpperShoot01_AS": [
+              "Audio_Monster_Mimik_Fel_Giant_UpperShoot01_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ForwardShoot01_Shrink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "ForwardShoot01_Shrink_BS": [
+              "Audio_Monster_Mimik_Fel_Shrink_ForwardShoot01_BS"
+            ],
+            "ForwardShoot01_Shrink_Shoot": [
+              "Monster_Mimik_Fel_Shrink_ForwardShoot",
+              "Audio_Monster_Mimik_Fel_Shrink_ForwardShoot01_Shoot"
+            ],
+            "ForwardShoot01_Shrink_AS": [
+              "Audio_Monster_Mimik_Fel_Shrink_ForwardShoot01_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "UpperShoot02_Shrink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.05,
+          "animatorStates": {
+            "UpperShoot02_Shrink_BS": [
+              "Audio_Monster_Mimik_Fel_Shrink_UpperShoot02_BS"
+            ],
+            "UpperShoot02_Shrink_Shoot": [
+              "Monster_Mimik_Fel_Shrink_UpperShoot",
+              "Audio_Monster_Mimik_Fel_Shrink_UpperShoot02_Shoot"
+            ],
+            "UpperShoot02_Shrink_AS": [
+              "Audio_Monster_Mimik_Fel_Shrink_UpperShoot02_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Down": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 10.0,
+          "animatorStates": {
+            "Down_BS": [
+              "Monster_Mimik_Ice_AbsorbFruit_Break",
+              "Audio_Monster_Mimik_Fel_Giant_Down_BS",
+              "Audio_Monster_Mimik_Fel_Giant_Shrink"
+            ],
+            "Down_Loop": [],
+            "Down_AS": [
+              "Audio_Monster_Mimik_Fel_Giant_Down_AS"
+            ],
+            "ShrinkedDown_BS": [
+              "Audio_Monster_Mimik_Fel_Shrink_Down_BS"
+            ],
+            "ShrinkedDown_AS": [
+              "Audio_Monster_Mimik_Fel_Shrink_Down_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BreakTrigger"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BreakTrigger"
+          ]
+        },
+        "Break": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 10.0,
+          "animatorStates": {
+            "Break_BS": [
+              "Audio_Monster_Mimik_Fel_Giant_Down_BS"
+            ],
+            "Break_Loop": [],
+            "Break_AS": [
+              "Audio_Monster_Mimik_Fel_Giant_Down_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BreakTrigger"
+          ]
+        },
+        "Shrink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 10.0,
+          "animatorStates": {
+            "Shrink": [
+              "Audio_Monster_Mimik_Fel_Giant_Shrink"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Move": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 10.0,
+          "animatorStates": {
+            "Move_BS": [
+              "Audio_Monster_Mimik_Fel_Giant_Move_BS"
+            ],
+            "Move_BS02": [
+              "Audio_Monster_Mimik_Fel_Giant_Move_BS"
+            ],
+            "Move_Loop": [],
+            "Move_AS": [
+              "Audio_Monster_Mimik_Fel_Giant_Move_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "MoveTrigger"
+          ]
+        },
+        "ReturnToBorn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ReturnToBorn": [
+              "Monster_Mimik_Ice_ReturnToBorn",
+              "Monster_Mimik_UnderGround_DigIn",
+              "Audio_Monster_Mimik_Fel_Giant_RecoverFruits"
+            ],
+            "ReturnToBorn_AS_Wait": [
+              "Monster_Mimik_Fel_DigOut_Wait"
+            ],
+            "ReturnToBorn_AS": [
+              "Monster_Mimik_DigOutEffect",
+              "Monster_Mimik_UnderGround_DigOut"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RecoverFruit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RecoverFruits_Giant": [
+              "Monster_Mimik_Fel_RecoverFruits_Giant",
+              "Audio_Monster_Mimik_Fel_Giant_RecoverFruits"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "PJHGPOIFFNE": false,
+  "EKOIGEJIPBI": ""
+}

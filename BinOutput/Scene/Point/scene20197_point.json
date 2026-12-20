@@ -1,0 +1,107 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 151.76,
+        "y": 14.5,
+        "z": 205.9
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 80.0,
+        "length": 70.0,
+        "useHeight": true,
+        "width": 70.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 151.76,
+        "y": 14.5,
+        "z": 205.9
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 90.0,
+        "length": 70.0,
+        "useHeight": true,
+        "width": 70.0
+      },
+      "stringParam": "",
+      "triggerFlag": "NoReviveRegion",
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonSlipRevivePoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 167.4538,
+        "y": 61.949,
+        "z": 221.84
+      },
+      "rot": {
+        "y": 225.0
+      }
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 151.616,
+        "y": 65.5911,
+        "z": 183.7348
+      },
+      "rot": {
+        "y": 90.0
+      }
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 118.0168,
+        "y": 80.94,
+        "z": 206.1074
+      },
+      "rot": {
+        "y": 270.0
+      }
+    },
+    "4": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 129.3878,
+        "y": 65.5911,
+        "z": 205.9911
+      },
+      "rot": {
+        "y": 90.0
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

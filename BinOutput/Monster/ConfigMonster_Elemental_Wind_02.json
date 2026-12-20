@@ -1,0 +1,811 @@
+{
+  "abilities": [
+    {
+      "abilityID": "ResistStruggle",
+      "abilityName": "AbilityResistStruggle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "WindEffect",
+      "abilityName": "Elemental_Wind_WindEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "RandomWalk",
+      "abilityName": "Elemental_Wind_RandomWalk",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "FlyState",
+      "abilityName": "Elemental_Wind_FlyState",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Die",
+      "abilityName": "Elemental_Wind_Die",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "WeakStart",
+      "abilityName": "Elemental_Wind_WeakStart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "WeakTimer",
+      "abilityName": "Elemental_Wind_WeakTimer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "HurricaneRush_Drop",
+      "abilityName": "Elemental_Wind_HurricaneRush_Drop",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "HurricaneRush",
+      "abilityName": "Elemental_Wind_HurricaneRush",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Shock_BS",
+      "abilityName": "Elemental_Wind_Shock_BS_MvM",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Shock_AS",
+      "abilityName": "Elemental_Wind_Shock_AS_MvM",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "EarthWrath_BS",
+      "abilityName": "Elemental_Wind_EarthWrath_BS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "EarthWrath_Over",
+      "abilityName": "Elemental_Wind_EarthWrath_Over",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "EarthWrath_Burst",
+      "abilityName": "Elemental_Wind_EarthWrath_Burst",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Common_WindMuteHurt",
+      "abilityName": "Monster_Common_WindMuteHurt",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_2_MvM_CommonThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_2_MvM_FlyMonsterThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "MvM_Monster_Wind_Element_Monster",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "command": {
+      "enable": true,
+      "PFIPJNDKFMG": true
+    },
+    "decisionArchetype": "MvM",
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        100,
+        101,
+        102,
+        103,
+        104
+      ]
+    },
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 50.0,
+          "viewPanoramic": true,
+          "viewRange": 15.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 0.0,
+    "skills": {
+      "3": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            100,
+            101,
+            102,
+            109
+          ]
+        },
+        "cd": 6.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "Shock",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Shock_BS",
+          "Shock_Fall",
+          "Shock_AS"
+        ],
+        "triggerCDOnStart": true,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "COMMAND",
+        "THREAT"
+      ]
+    },
+    "threat": {
+      "auxScoreChangeTargetCD": 0.5,
+      "clearThreatEdgeDistance": 3.5,
+      "clearThreatTargetDistance": 100.0,
+      "clearThreatTimerByDistance": 1.75,
+      "feelThreatGrow": 1000.0,
+      "targetDistanceScoreSystem": {
+        "enable": true,
+        "max": 100.0,
+        "value": 100.0,
+        "weight": 100
+      },
+      "threatBroadcastRange": 0.0,
+      "threatDecreaseSpeed": 5.0,
+      "viewAttenuation": [
+        {
+          "x": 15.0,
+          "y": 10.0
+        },
+        {
+          "x": 200.0
+        }
+      ],
+      "viewThreatGrow": 35.0,
+      "GKGMHKOCHJL": true,
+      "OOHPOBHNHCN": true,
+      "BCBKALJAIGL": "",
+      "CKHELGDLHIC": [
+        "_MVM_WIND_ELEMENT_MONSTER"
+      ]
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "LPHIFBOJEDG",
+        "condition": {
+          "pose": [
+            100,
+            101,
+            102,
+            103,
+            109
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "NJBBMEMCHEN": 3.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "DEBBAECGHNG",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "AFCPOGCGABN": 1.0,
+          "EGHMNHHBKDM": 1.0,
+          "FILIPJDLOPK": "",
+          "GGMPHGOBMPE": "",
+          "KBJKBHJPOCG": "",
+          "MHJPFLEKFKD": "",
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": "",
+          "NMOJNKPOCAC": "Spacial"
+        }
+      },
+      {
+        "$type": "MDOAFOELMEA",
+        "condition": {
+          "pose": [
+            101,
+            102,
+            109
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "EFNOIDPNODC": 0.0,
+          "BEOCLDNAGLJ": 3.0,
+          "OKPKMIPBDOF": 3.1,
+          "OOEMLJKMKLB": 5.0,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_born"
+          },
+          "currentStateName": "Born"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_die"
+          },
+          "currentStateName": "Die"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_die"
+          },
+          "currentStateName": "SwimDie"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_earthWrath_strike"
+          },
+          "currentStateName": "EarthWrath_Burst"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_hurricaneRush_BS"
+          },
+          "currentStateName": "HurricaneRush_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_hurricaneRush_loop"
+          },
+          "currentStateName": "HurricaneRush_Loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_hurricaneRush_AS"
+          },
+          "currentStateName": "HurricaneRush_AS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_shock_BS"
+          },
+          "currentStateName": "Shock_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_shock_fall"
+          },
+          "currentStateName": "Shock_Fall"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_shock_AS"
+          },
+          "currentStateName": "Shock_AS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_weak_start"
+          },
+          "currentStateName": "Weak_Start"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_weak_loop"
+          },
+          "currentStateName": "Weak_loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_weak_end"
+          },
+          "currentStateName": "Weak_ToGround"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_weak_end"
+          },
+          "currentStateName": "Weak_ToGround"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_weak_end"
+          },
+          "currentStateName": "HitThrowToGround"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_born"
+          },
+          "currentStateName": "WeakEnd"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_born"
+          },
+          "currentStateName": "Shock_Up"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_weak_loop"
+          },
+          "currentStateName": "Ani_Monster_Elemental_Wind_WeakLoop"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_walk_loop"
+          },
+          "currentStateName": "Walk"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "Standby"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_hurricaneRush_loop"
+          },
+          "currentStateName": "HurricaneRush_Loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_weak_loop"
+          },
+          "currentStateName": "Weak_loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_weak_loop"
+          },
+          "currentStateName": "Ani_Monster_Elemental_Wind_WeakLoop"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_walk_loop"
+          },
+          "currentStateName": "Walk"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "Standby",
+          "otherStateNames": [
+            "Walk",
+            "Turn",
+            "Run",
+            "RandomWalk_Left",
+            "RandomWalk_Right",
+            "RandomWalk_Back",
+            "HurricaneRush_Drop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "Walk",
+          "otherStateNames": [
+            "Standby",
+            "Turn",
+            "Run",
+            "RandomWalk_Left",
+            "RandomWalk_Right",
+            "RandomWalk_Back",
+            "HurricaneRush_Drop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "Turn",
+          "otherStateNames": [
+            "Walk",
+            "Standby",
+            "Run",
+            "RandomWalk_Left",
+            "RandomWalk_Right",
+            "RandomWalk_Back",
+            "HurricaneRush_Drop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "Run",
+          "otherStateNames": [
+            "Standby",
+            "Turn",
+            "Walk",
+            "RandomWalk_Left",
+            "RandomWalk_Right",
+            "RandomWalk_Back",
+            "HurricaneRush_Drop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "RandomWalk_Left",
+          "otherStateNames": [
+            "Walk",
+            "Turn",
+            "Run",
+            "Standby",
+            "RandomWalk_Right",
+            "RandomWalk_Back",
+            "HurricaneRush_Drop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "RandomWalk_Right",
+          "otherStateNames": [
+            "Standby",
+            "Turn",
+            "Run",
+            "RandomWalk_Left",
+            "Walk",
+            "RandomWalk_Back",
+            "HurricaneRush_Drop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "RandomWalk_Back",
+          "otherStateNames": [
+            "Walk",
+            "Turn",
+            "Run",
+            "RandomWalk_Left",
+            "RandomWalk_Right",
+            "Standby",
+            "HurricaneRush_Drop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_elemental_wind_idle"
+          },
+          "currentStateName": "HurricaneRush_Drop",
+          "otherStateNames": [
+            "Standby",
+            "Turn",
+            "Run",
+            "RandomWalk_Left",
+            "RandomWalk_Right",
+            "RandomWalk_Back",
+            "Walk"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "enableSelfAdapt": true,
+    "forceShowDistance": 50.0,
+    "offset": {
+      "y": 1.5
+    },
+    "radiusOffset": 1.0,
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitAutoRedirect": false,
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Common",
+      "dieEndTime": 2.0,
+      "dieForceDisappearTime": 4.0,
+      "dieShaderData": "MonsterDie",
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 150.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "Body"
+    },
+    "height": 3.0,
+    "mass": 100.0,
+    "viewSize": 1.75
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR",
+      "equip02": "WeaponL"
+    },
+    "sheathPoint": ""
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 101
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 1
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 3
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 5
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "airFacingMove": "AirBlend3D",
+    "facingMove": "ForwardBackward",
+    "landStates": [
+      "Walk"
+    ],
+    "launchStates": [
+      "Walk"
+    ],
+    "monsterSizeType": "SlimeType",
+    "positionModifyExtra": true,
+    "raycasts": [
+      {
+        "raycastLength": 10.0,
+        "raycastType": "DownToGroundAndWaterOnlyInAir",
+        "startPoint": ""
+      }
+    ],
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [
+              "Monster_Elemental_Wind_Born"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Turn": []
+          },
+          "autoSteer": true,
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [],
+            "Run": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": [
+              "Audio_Element_Wind_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": [],
+            "HitThrowToGround": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Elemental_Wind_Die",
+              "Audio_Element_Wind_Die"
+            ],
+            "SwimDie": []
+          }
+        },
+        "Shock_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Shock_BS": [
+              "Activity_V5_2_MvM_CommonThreat"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Shock_Fall": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Shock_Drop": [],
+            "Shock_Fall": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Shock_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Shock_AS": [
+              "Monster_Elemental_Wind_Shock_AS_MvM"
+            ],
+            "Shock_OnGround": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Shock_Up": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Shock_Up": [
+              "Monster_Elemental_Wind_Shock_Up"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

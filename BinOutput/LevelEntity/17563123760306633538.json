@@ -1,0 +1,65 @@
+{
+  "Level_Monster_Dotorre_Moon_Handler": {
+    "teamAbilities": [
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Dotorre_Moon_EspSwitchTeam",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Dotorre_Moon_GrabSkill_TeamHandler",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "Avatar_QuestAbility_ClearFollowPet02",
+        "abilityName": "Avatar_QuestAbility_ClearFollowPet02",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "ActivityAbility_BanShow_Team_LevelEntity",
+        "abilityName": "ActivityAbility_BanShow_Team_LevelEntity",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Dotorre_Moon_Gate_Listener",
+        "abilityOverride": ""
+      }
+    ],
+    "KMLNOGPMNJG": {
+      "MEBDKHPDBHP": {
+        "onCreate": [
+          "2542325546364027002",
+          "16616662993873952017"
+        ]
+      }
+    }
+  },
+  "Level_Monster_Dotorre_Moon_General_Handler": {
+    "teamAbilities": [
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Dotorre_Moon_EspSwitchTeam",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Dotorre_Moon_Gate_Listener",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "TeamAbility_ForceSync_Threat_V6_3",
+        "abilityName": "TeamAbility_ForceSync_Threat_V6_3",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Dotorre_Moon_ProtectLoadingAvatar",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

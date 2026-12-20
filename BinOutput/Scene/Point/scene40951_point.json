@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 3.93135,
+        "y": -17.11724,
+        "z": -80.15497
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "height": 30.0,
+        "length": 120.0,
+        "useHeight": true,
+        "width": 200.0
+      },
+      "stringParam": "",
+      "triggerFlag": "NoReviveRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": -0.03273355,
+        "y": 2.509365,
+        "z": -56.57371
+      },
+      "size": {
+        "x": 2.0,
+        "y": 2.0,
+        "z": 2.0
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

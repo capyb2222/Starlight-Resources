@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 150.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 719.9167,
+        "y": 84.03388,
+        "z": 782.0892
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 3.0,
+        "length": 150.0,
+        "useHeight": true,
+        "width": 150.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": 719.9167,
+        "y": 90.180954,
+        "z": 782.08923
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

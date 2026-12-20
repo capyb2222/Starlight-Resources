@@ -1,0 +1,586 @@
+{
+  "abilities": [
+    {
+      "abilityID": "AIStateInitial",
+      "abilityName": "Animal_Boar_Small_AIStateInitial",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Disappear",
+      "abilityName": "Animal_Boar_Small_Disappear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Animal_Boar_Small_ToRun",
+      "abilityName": "Animal_Boar_Small_ToRun",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Animal_Boar_Small_ToWander",
+      "abilityName": "Animal_Boar_Small_ToWander",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Boar_Hunt_BeCaptured_Disappear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Hunt_Sneak_Attract_Effect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Hunt_AlertHideBillboard",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Boar_Hunt_SmallBoar_Mark",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "neurons": {
+      "DefaultSetting": [
+        "HIT",
+        "WEATHER_BAD",
+        "FEAR"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 8.0,
+          "hearAttractionRange": 8.0,
+          "horizontalFov": 60.0,
+          "viewRange": 10.0
+        },
+        "HuntSneak": {
+          "hearAttractionRange": 8.0,
+          "horizontalFov": 60.0,
+          "viewRange": 7.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting",
+          "1001": "HuntSneak"
+        }
+      }
+    },
+    "skillGCD": 2.5,
+    "skills": {
+      "2": {
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAware",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAware",
+        "stateIDs": [
+          "Aware"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "3": {
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "101": {
+        "cd": 9.0,
+        "cdUpperRange": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "initialCDUpperRange": 15.0,
+        "name": "Personality_101",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality_101"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "102": {
+        "cd": 9.0,
+        "cdUpperRange": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "initialCDUpperRange": 15.0,
+        "name": "Personality_102",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality_102"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 24.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 15.0,
+        "initialCDUpperRange": 24.0,
+        "name": "ToRun",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "ToRun"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "202": {
+        "castCondition": {
+          "pose": [
+            2
+          ]
+        },
+        "cd": 3.0,
+        "cdUpperRange": 6.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 3.0,
+        "initialCDUpperRange": 6.0,
+        "name": "ToWander",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "ToWander"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "feelThreatGrow": 70.0,
+      "threatDecreaseSpeed": 500.0,
+      "viewAttenuation": [
+        {
+          "x": 3.5,
+          "y": 1.0
+        },
+        {
+          "x": 7.0,
+          "y": 0.75
+        }
+      ],
+      "viewThreatGrow": 70.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "KMOOICEMNBB",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "cd": 3.0,
+          "IDHILJJBJMC": 2.5,
+          "AJKFOAHHAML": 4,
+          "LELKLINGIGN": 4.0,
+          "ALGEMNBHIDB": 6.0,
+          "HENFBLPMDCD": 6,
+          "OPOJJLMJLNO": 60.0,
+          "GLFCIDDEPLH": 100.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "BLKJBHJOPLI",
+        "condition": {
+          "pose": [
+            1001
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "CCCMAEAFKCL": 1.5,
+          "LKNMBGHDFLG": true,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1,
+            2,
+            1001
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.5,
+          "GPPKOANMLLD": 3.0,
+          "LFPJHFGPPGF": 4.5,
+          "ELKFELJHJNA": 6.0,
+          "NBHNFHJIPPJ": 7.5,
+          "CGLJIIMPDOA": 10.0,
+          "NJICLOPJHIC": ""
+        },
+        "MIGMAAGAGIL": {
+          "2": {
+            "LFPJHFGPPGF": 0.25,
+            "NBHNFHJIPPJ": 0.5,
+            "HFFPNGLFAHB": 2,
+            "IDHILJJBJMC": 2.5,
+            "GPPKOANMLLD": 3.0,
+            "ELKFELJHJNA": 6.0,
+            "CGLJIIMPDOA": 12.5,
+            "NJICLOPJHIC": ""
+          }
+        }
+      }
+    ]
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 0.7
+    },
+    "offsetType": "Character",
+    "showDistance": 50.0,
+    "showHPBar": true,
+    "size": "Small",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "captureGroup": {
+    "defaultConfig": {
+      "captureEffect": "Eff_SceneObj_CatchAnimal_CaughtSuccess"
+    }
+  },
+  "combat": {
+    "animEvents": {
+      "RushAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "retreatType": "ByTangent",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackSphere",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.25,
+              "y": 0.5,
+              "z": 0.0
+            }
+          },
+          "radius": 0.6,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Animal_Lv2"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 2.0,
+      "dieForceDisappearTime": 10.0
+    },
+    "property": {
+      "endureType": "Monster_Minion",
+      "weight": 50.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 1.0,
+    "mass": 40.0,
+    "scale": 0.5,
+    "useGrassDisplacement": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0
+  },
+  "globalValue": {
+    "initServerGlobalValues": {
+      "SGV_STAGE": 1.0
+    },
+    "serverGlobalValues": [
+      "SGV_STAGE"
+    ]
+  },
+  "initialPoses": {
+    "Default": {},
+    "Hunt_Sneak": {
+      "initialPoseID": 1001,
+      "initialPoseParams": {
+        "boolParams": {
+          "HuntSneak": "true"
+        }
+      }
+    }
+  },
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType",
+        "RetreatType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [
+              "Audio_Boar_Small_Walk"
+            ],
+            "Run": [
+              "Audio_Boar_Run_Hunt"
+            ],
+            "Disappear": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Boar_Small_Hit_L"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Animal_BoarHunt_Die",
+              "Audio_Boar_Small_Die"
+            ],
+            "Die_Disappear": [
+              "Animal_Boar_Disappear"
+            ]
+          }
+        },
+        "Aware": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Aware": [
+              "Audio_Boar_Small_Aware"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Animal_Boar_Alert"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality_101": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality_101": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality_102": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality_102": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ToRun": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ToRun": [
+              "Animal_Boar_Small_ToRun"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ToWander": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ToWander": [
+              "Animal_Boar_Small_ToWander"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Flee": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Flee": [
+              "Animal_Boar_Small_ToRun",
+              "Audio_Boar_Run_Hunt"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Attract": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Attract": [
+              "Audio_Boar_Small_Aware"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Search": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Search": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

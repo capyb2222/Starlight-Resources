@@ -1,0 +1,62 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "disableInteraction": true,
+      "dungeonIds": [
+        1322
+      ],
+      "dungeonQuestConditionList": {},
+      "forbidSimpleUnlock": true,
+      "gadgetId": 70010001,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "portalShape": "",
+      "pos": {
+        "x": -12.75711,
+        "y": 6.016893,
+        "z": 30.68038
+      },
+      "removeEntityIfLocked": true,
+      "rot": {
+        "y": 265.6302
+      },
+      "titleTextID": "UI_STC_Intee_DungeonEntry",
+      "tranPos": {
+        "x": -10.620501,
+        "y": 6.000654,
+        "z": 30.968163
+      },
+      "tranRot": {
+        "y": 262.31696
+      }
+    },
+    "2": {
+      "$type": "PersonalSceneJumpPoint",
+      "alias": "",
+      "gadgetId": 70010002,
+      "pos": {
+        "x": 0.07188444,
+        "y": 2.003623E-09,
+        "z": 0.4384098
+      },
+      "titleTextID": "UI_SCENE_ENTRY_EXIT_ZDCT",
+      "tranPos": {
+        "x": 9562.617,
+        "y": 396.8203,
+        "z": 6631.728
+      },
+      "tranRot": {
+        "y": 90.437
+      },
+      "tranSceneId": 3,
+      "triggerSize": {
+        "x": 5.0,
+        "y": 8.058012,
+        "z": 3.0847268
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

@@ -1,0 +1,503 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Boltbug_CrystalCore_01_Activate",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Boltbug_CrystalCore_01_Forage",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "decisionArchetype": "Animal_NodKrai",
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        11,
+        21,
+        101,
+        200,
+        201,
+        301,
+        401
+      ]
+    },
+    "friendliness": 1,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT",
+        "WEATHER_BAD",
+        "FEAR",
+        "HUNGRY"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false
+        },
+        "ForageType": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 10.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting",
+          "11": "ForageType",
+          "200": "ForageType",
+          "201": "ForageType",
+          "401": "ForageType"
+        }
+      }
+    },
+    "skills": {
+      "9001": {
+        "castCondition": {
+          "pose": [
+            301,
+            401
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 10.0,
+        "name": "Activate",
+        "publicCDGroup": "",
+        "skillType": "ActionPoint",
+        "stateIDs": [
+          "Activate"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "9011": {
+        "castCondition": {
+          "pose": [
+            11
+          ]
+        },
+        "cd": 1.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "Forage",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Forage_BS",
+          "Forage_Loop",
+          "Forage_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "feelThreatGrow": 1000.0,
+      "threatBroadcastRange": 5.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "MAKAPPLALPP",
+        "condition": {
+          "pose": [
+            11,
+            21,
+            101,
+            200,
+            201,
+            301,
+            401
+          ]
+        },
+        "enable": true,
+        "nerveTrigger": [
+          "HIT",
+          "WEATHER_BAD",
+          "FEAR"
+        ],
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 2.0,
+          "EMPNDCMPHLA": "",
+          "NJICLOPJHIC": "FastMove"
+        },
+        "MIGMAAGAGIL": {
+          "11": {
+            "GLFCIDDEPLH": 0.0,
+            "IDHILJJBJMC": 2.0,
+            "EMPNDCMPHLA": "",
+            "NJICLOPJHIC": "FastMove"
+          },
+          "200": {
+            "GLFCIDDEPLH": 0.0,
+            "IDHILJJBJMC": 2.0,
+            "EMPNDCMPHLA": "",
+            "NJICLOPJHIC": "FastMove"
+          },
+          "201": {
+            "GLFCIDDEPLH": 0.0,
+            "IDHILJJBJMC": 2.0,
+            "EMPNDCMPHLA": "",
+            "NJICLOPJHIC": "FastMove"
+          }
+        }
+      },
+      {
+        "$type": "HJNBCDHHFBM",
+        "condition": {
+          "pose": [
+            301,
+            401
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 2.0,
+          "NJICLOPJHIC": "SearchMove",
+          "PACLGFGKKLL": [
+            {
+              "abilityName": "",
+              "nerveTrigger": [
+                "HUNGRY"
+              ],
+              "pointType": "BoltbugForagePoint",
+              "pose": [
+                301
+              ],
+              "skillID": 9001,
+              "HFFPNGLFAHB": 2,
+              "DKAGCLIHGMG": 10.0
+            },
+            {
+              "abilityName": "",
+              "nerveTrigger": [
+                "HUNGRY"
+              ],
+              "pointType": "BoltbugForagePoint",
+              "pose": [
+                401
+              ],
+              "skillID": 9001,
+              "HFFPNGLFAHB": 2,
+              "DKAGCLIHGMG": 90.0
+            }
+          ]
+        }
+      },
+      {
+        "$type": "LPHIFBOJEDG",
+        "condition": {
+          "pose": [
+            21,
+            101,
+            201,
+            301,
+            401
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "NJBBMEMCHEN": 1.0,
+          "FLDHHPMAKPA": 2.7,
+          "NJICLOPJHIC": "Default"
+        }
+      },
+      {
+        "$type": "ONAGBCEJFHB",
+        "condition": {
+          "pose": [
+            21,
+            101,
+            301,
+            401
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.75,
+          "LDGABHCKCKJ": 1.0,
+          "DBFDBLDHOIP": 2.7,
+          "GPPKOANMLLD": 3.0,
+          "ELKFELJHJNA": 5.0,
+          "CGLJIIMPDOA": 30.0,
+          "PLAHINAJEOO": "",
+          "NJICLOPJHIC": "Default"
+        }
+      }
+    ],
+    "KBMKHMBNIEL": {
+      "Default": {
+        "ACKEFPBBONJ": 0.3,
+        "EFCEAAPHMDG": 0.4,
+        "GIADHDAPJMC": 0.4,
+        "CNBFFEHONGB": 2.0,
+        "EGEBEPCEBBB": 4.0,
+        "EPEGGFNEBPL": 4.0,
+        "GJLBHJAFODB": 4.0
+      },
+      "FastMove": {
+        "EFCEAAPHMDG": 0.4,
+        "GIADHDAPJMC": 0.4,
+        "ACKEFPBBONJ": 1.6,
+        "CNBFFEHONGB": 4.0,
+        "EGEBEPCEBBB": 8.0,
+        "EPEGGFNEBPL": 8.0,
+        "GJLBHJAFODB": 8.0
+      },
+      "SearchMove": {
+        "EFCEAAPHMDG": 0.4,
+        "GIADHDAPJMC": 0.4,
+        "ACKEFPBBONJ": 1.0,
+        "CNBFFEHONGB": 3.0,
+        "EGEBEPCEBBB": 6.0,
+        "EPEGGFNEBPL": 6.0,
+        "GJLBHJAFODB": 6.0
+      }
+    }
+  },
+  "animal": {
+    "tickAbilityElement": false,
+    "CDDNIMDGKPC": false,
+    "NPPOANLMFIL": true
+  },
+  "captureGroup": {
+    "defaultConfig": {
+      "captureEffect": "Eff_SceneObj_CatchAnimal_CaughtSuccess"
+    }
+  },
+  "combat": {
+    "beHit": {
+      "hitAutoRedirect": false,
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "denyLockOn": true,
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Default"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Animal_Boltbug_CrystalCore_01_Die",
+      "fallWhenAirDie": false,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Minion",
+      "weight": 20.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "enableCrashDamage": false,
+    "height": 0.5,
+    "mass": 10.0,
+    "modelHeight": 0.5,
+    "scale": 1.5,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0,
+    "JILAEHGKJNK": true
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "101"
+        }
+      }
+    },
+    "ForageType_A": {
+      "initialPoseID": 301,
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "301"
+        }
+      }
+    },
+    "ForageType_B": {
+      "initialPoseID": 201,
+      "initialPoseParams": {
+        "boolParams": {
+          "ActiveState": "true",
+          "ForageState": "true"
+        },
+        "intParams": {
+          "FreePoseMark": "201"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 9001
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 9011
+    }
+  ],
+  "model": {
+    "attachEffect": "Eff_Animal_Boltbug_CrystalCore_01_Glow",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatType",
+        "RetreatAirType",
+        "WindZoneType",
+        "AirflowType"
+      ]
+    },
+    "yawSpeedRatio": 0.75,
+    "KAOGBOODNNO": false,
+    "LDEEKMLHCKN": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ],
+          "ELDFMOLGLPO": true
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [],
+            "Run": [],
+            "Disappear": [
+              "Animal_Boltbug_CrystalCore_Disappear"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ],
+          "ELDFMOLGLPO": true
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Wisp_Wind_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Activate": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Activate": [
+              "Audio_Animal_CrystalCore_01_Activate"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Forage_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Forage_BS": [
+              "Audio_Animal_CrystalCore_01_Forage_BS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Forage_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Forage_Loop": [],
+            "BornForage_Loop": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Forage_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Forage_AS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "FKJGIFMBPME": true,
+  "EKOIGEJIPBI": ""
+}

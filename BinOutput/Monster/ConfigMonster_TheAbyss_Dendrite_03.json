@@ -1,0 +1,3532 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Centaur_Attack08_TheAbyss",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Centaur_Attack03",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Centaur_Attack05_TheAbyss",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Centaur_Attack05",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Centaur_SteerAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "FauneAbyssale_SeaHorse_Primo_FishBarrage",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "FauneAbyssale_SeaHorse_Primo_FlyPoseManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "FauneAbyssale_SeaHorse_Primo_PushCollider_TheAbyss",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet_TheAbyss",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Natsaurus_Hookwalker_Primo_TriggerPowerBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop_TheAbyss",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Natsaurus_Hookwalker_Primo_Earthquake",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Natsaurus_Hookwalker_Primo_FootAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Natsaurus_Hookwalker_Primo_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Natsaurus_Hookwalker_Primo_PushColliderManager_TheAbyss",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_BlinkToBornPos",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_StateControl3",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_ShieldManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_SteerAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_Blink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_DistanceCheck",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_ImitationBurst",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_PoleControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_EnhanceSkill",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_Alert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_LoseHp",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_CDManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_DieDither",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_ReturnToBorn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_WeakAS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Dendrite_SubHurtDeltaManager",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 45.0
+    },
+    "enable": true,
+    "network": {
+      "syncSkill": true
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "NeverCombat": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 12.5
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 4.0,
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "Alert_TheAbyss",
+          "Alert_Standby"
+        ],
+        "triggerGCD": false,
+        "OLKDKCIGILJ": false,
+        "OHOAMOAFBCA": true,
+        "FLIBAPAEACB": ""
+      },
+      "102": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "Alert_TheAbyss",
+          "ImitationBurst_BS",
+          "ImitationBurst_Loop",
+          "ImitationBurst_AS"
+        ],
+        "triggerGCD": false,
+        "OHOAMOAFBCA": true,
+        "FLIBAPAEACB": ""
+      },
+      "111": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            203
+          ]
+        },
+        "cd": 12.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 12.0,
+        "name": "WeakAS",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Weak_AS",
+          "Weak_AS2"
+        ],
+        "triggerCDOnFail": false,
+        "triggerGCD": false,
+        "OHOAMOAFBCA": true,
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 40.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "10",
+        "initialCD": 25.0,
+        "name": "ImitationBurst",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "BlinkToBornPos",
+          "ImitationBurst_BS",
+          "ImitationBurst_Loop",
+          "ImitationBurst_AS"
+        ],
+        "triggerGCD": false,
+        "OLKDKCIGILJ": false,
+        "FLIBAPAEACB": ""
+      },
+      "402": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 40.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "ImitationBurst",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "BlinkToBornPos",
+          "ImitationBurst_BS",
+          "ImitationBurst_Loop",
+          "ImitationBurst_AS"
+        ],
+        "triggerGCD": false,
+        "OLKDKCIGILJ": false,
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ],
+          "skillAnchorRangeMin": 22.0
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Blink_ToCenter",
+        "priority": 6,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "BlinkToBornPos"
+        ],
+        "triggerGCD": false,
+        "OLKDKCIGILJ": false,
+        "OHOAMOAFBCA": true,
+        "FLIBAPAEACB": ""
+      },
+      "30111": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ],
+          "skillAnchorRangeMax": 22.0
+        },
+        "cd": 10.0,
+        "cdUpperRange": 6.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "11",
+        "name": "TheAbyss_Skill1",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "MeleeSkill_Start",
+          "RangeSkill_Start",
+          "Blink_ToMelee",
+          "Blink_ToRange",
+          "HiddenNear",
+          "HiddenFar",
+          "HiddenEnd",
+          "Attack03",
+          "Attack05",
+          "FishBarrage",
+          "TailWhip01",
+          "TailWhipTrans",
+          "TailWhip02",
+          "LfootAttack",
+          "RfootAttack",
+          "TailAttack",
+          "TailAttack02",
+          "Whirl_BS",
+          "Whirl_Loop",
+          "Whirl_AS",
+          "ImitationEnd"
+        ],
+        "OLKDKCIGILJ": false,
+        "OHOAMOAFBCA": true,
+        "FLIBAPAEACB": ""
+      },
+      "30211": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ],
+          "skillAnchorRangeMax": 22.0
+        },
+        "cd": 10.0,
+        "cdUpperRange": 6.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "TheAbyss_Skill1",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "MeleeSkill_Start",
+          "RangeSkill_Start",
+          "Blink_ToMelee",
+          "Blink_ToRange",
+          "HiddenNear",
+          "HiddenFar",
+          "HiddenEnd",
+          "Attack03",
+          "Attack05",
+          "FishBarrage",
+          "TailWhip01",
+          "TailWhipTrans",
+          "TailWhip02",
+          "LfootAttack",
+          "RfootAttack",
+          "TailAttack",
+          "TailAttack02",
+          "Whirl_BS",
+          "Whirl_Loop",
+          "Whirl_AS",
+          "ImitationEnd"
+        ],
+        "OLKDKCIGILJ": false,
+        "OHOAMOAFBCA": true,
+        "FLIBAPAEACB": ""
+      },
+      "30311": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ],
+          "skillAnchorRangeMax": 22.0
+        },
+        "cd": 1.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "11",
+        "initialCD": 30.0,
+        "name": "TheAbyss_Skill1",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "MeleeSkill_Start",
+          "RangeSkill_Start",
+          "Blink_ToMelee",
+          "Blink_ToRange",
+          "HiddenNear",
+          "HiddenFar",
+          "HiddenEnd",
+          "Attack03",
+          "Attack05",
+          "FishBarrage",
+          "TailWhip01",
+          "TailWhipTrans",
+          "TailWhip02",
+          "LfootAttack",
+          "RfootAttack",
+          "TailAttack",
+          "TailAttack02",
+          "Whirl_BS",
+          "Whirl_Loop",
+          "Whirl_AS",
+          "Attack08_AS",
+          "LeapingStab_01",
+          "LeapingStab_02",
+          "LeapingStab_03",
+          "LeapingStab_AS",
+          "MultiFireBullet01",
+          "MultiFireBullet02",
+          "MultiFireBullet03",
+          "ImitationEnd"
+        ],
+        "OLKDKCIGILJ": false,
+        "OHOAMOAFBCA": true,
+        "FLIBAPAEACB": ""
+      },
+      "30312": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 1.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "name": "TheAbyss_Skill1",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "MeleeSkill_Start",
+          "RangeSkill_Start",
+          "Blink_ToMelee",
+          "Blink_ToRange",
+          "HiddenNear",
+          "HiddenFar",
+          "HiddenEnd",
+          "Attack03",
+          "Attack05",
+          "FishBarrage",
+          "TailWhip01",
+          "TailWhipTrans",
+          "TailWhip02",
+          "LfootAttack",
+          "RfootAttack",
+          "TailAttack",
+          "TailAttack02",
+          "Whirl_BS",
+          "Whirl_Loop",
+          "Whirl_AS",
+          "Attack08_AS",
+          "LeapingStab_01",
+          "LeapingStab_02",
+          "LeapingStab_03",
+          "LeapingStab_AS",
+          "MultiFireBullet01",
+          "MultiFireBullet02",
+          "MultiFireBullet03",
+          "ImitationEnd"
+        ],
+        "OLKDKCIGILJ": false,
+        "OHOAMOAFBCA": true,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "0": [
+          101,
+          111,
+          401,
+          501,
+          30111,
+          30211,
+          30311
+        ],
+        "1": [
+          102,
+          111,
+          402,
+          30312
+        ]
+      },
+      "LCNIDPHIFBD": "",
+      "EILFMBLEKHA": {
+        "enable": true,
+        "IMCFLGILCNL": 40.0,
+        "JIODGDBMKAL": 40.0
+      }
+    },
+    "threat": {
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatEdgeDistance": 25.0,
+      "clearThreatTargetDistance": 60.0,
+      "clearThreatTimerByDistance": 2.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.8
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        },
+        {
+          "x": 25.0,
+          "y": 0.3
+        },
+        {
+          "x": 30.0,
+          "y": 0.2
+        }
+      ],
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "IDHILJJBJMC": 1.0,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_TheAbyss_Dendrite_01_ImitationBurst_Loop_LP"
+          },
+          "currentStateName": "ImitationBurst_Loop",
+          "otherStateNames": [
+            "ImitationBurst_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop",
+          "otherStateNames": [
+            "Whirl_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C21",
+          "otherStateNames": [
+            "Whirl_Loop_C21"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C23",
+          "otherStateNames": [
+            "Whirl_Loop_C23"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C24",
+          "otherStateNames": [
+            "Whirl_Loop_C24"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C27",
+          "otherStateNames": [
+            "Whirl_Loop_C27"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C31",
+          "otherStateNames": [
+            "Whirl_Loop_C31"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C33",
+          "otherStateNames": [
+            "Whirl_Loop_C33"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C34",
+          "otherStateNames": [
+            "Whirl_Loop_C34"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C37",
+          "otherStateNames": [
+            "Whirl_Loop_C37"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_TheAbyss_Dendrite_OtherMonster"
+          },
+          "currentStateName": "Standby_TheAbyss"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_TheAbyss_Dendrite_01_ImitationBurst_Loop_LP"
+          },
+          "currentStateName": "ImitationBurst_Loop",
+          "otherStateNames": [
+            "ImitationBurst_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop",
+          "otherStateNames": [
+            "Whirl_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C21",
+          "otherStateNames": [
+            "Whirl_Loop_C21"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C23",
+          "otherStateNames": [
+            "Whirl_Loop_C23"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C24",
+          "otherStateNames": [
+            "Whirl_Loop_C24"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C27",
+          "otherStateNames": [
+            "Whirl_Loop_C27"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C31",
+          "otherStateNames": [
+            "Whirl_Loop_C31"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C33",
+          "otherStateNames": [
+            "Whirl_Loop_C33"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C34",
+          "otherStateNames": [
+            "Whirl_Loop_C34"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_Loop_LP"
+          },
+          "currentStateName": "Whirl_Loop_C37",
+          "otherStateNames": [
+            "Whirl_Loop_C37"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offsetType": "Character",
+    "radiusOffset": 0.4,
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "cameraAdjustMap": {
+    "default": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "dieDelayExitTime": 0.01,
+      "enterRadius": 40.0,
+      "enterShape": "CircleLockEnemyR50H30HC",
+      "exitRadius": 50.0,
+      "exitShape": "CircleLockEnemyR50H30HC",
+      "fov": 45.0,
+      "heightAdjust": 0.8,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": -10.0,
+      "sphericalYDown": 99.0,
+      "sphericalYUp": 79.0,
+      "zoom": 8.5,
+      "ICJHDLCCHPN": 3.0,
+      "LIMKBNGMBFK": 13,
+      "PGBCPIHCPAH": true
+    }
+  },
+  "combat": {
+    "animEvents": {
+      "AtkNo": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 60.0,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Atk08_4": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 2.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Fire",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 300.0,
+              "hitImpulseY": 1200.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -8.0,
+              "y": 0.0,
+              "z": 1.0
+            }
+          },
+          "fanAngle": 29.0,
+          "height": 4.0,
+          "innerRadius": 8.5,
+          "radius": 35.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Atk08_4_TheAbyss": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 2.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Fire",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Dendrite_LoseHP_Tag_30",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 300.0,
+              "hitImpulseY": 1200.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -8.0,
+              "y": 0.0,
+              "z": 1.0
+            }
+          },
+          "fanAngle": 29.0,
+          "height": 4.0,
+          "innerRadius": 8.5,
+          "radius": 35.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_TailWhip01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.6,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 120.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTime": 0.06,
+            "hitHaltTimeScale": 0.07,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 500.0,
+              "hitLevel": "Heavy"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -0.77,
+              "y": 0.0,
+              "z": 0.85
+            }
+          },
+          "fanAngle": 220.0,
+          "height": 2.4,
+          "radius": 6.2,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_TailWhip02_1": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.6,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 120.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "SeaHorse_Primo_HitProtection",
+          "attenuationTag": "SeaHorse_Primo_HitProtection",
+          "hitPattern": {
+            "hitHaltTime": 0.05,
+            "hitHaltTimeScale": 0.08,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 450.0,
+              "hitImpulseY": 620.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffsetCorrect": {
+                "x": 8.835,
+                "y": -25.519,
+                "z": 54.122
+              }
+            },
+            "offset": {
+              "x": -2.44,
+              "y": 5.7,
+              "z": -0.63
+            }
+          },
+          "size": {
+            "x": 8.84,
+            "y": 2.9,
+            "z": 10.08
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_TailWhip02_2": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 180.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "SeaHorse_Primo_HitProtection",
+          "attenuationTag": "SeaHorse_Primo_HitProtection",
+          "hitPattern": {
+            "hitHaltTime": 0.04,
+            "hitHaltTimeScale": 0.08,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 500.0,
+              "hitImpulseY": 100.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffsetCorrect": {
+                "x": -49.207,
+                "y": -18.462,
+                "z": 19.938
+              }
+            },
+            "offset": {
+              "x": -3.04,
+              "y": 3.18,
+              "z": 2.25
+            }
+          },
+          "size": {
+            "x": 8.84,
+            "y": 2.57,
+            "z": 7.205
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_LeapingStab_1": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.95,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 250.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "baseCycle": 0.15
+            },
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 35.0,
+            "shakeRange": 1.6,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 300.0,
+              "hitImpulseY": 1050.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "height": 2.0,
+          "radius": 8.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_LeapingStab_1_TheAbyss": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.95,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 250.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Dendrite_LoseHP_Tag_15",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "baseCycle": 0.15
+            },
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 35.0,
+            "shakeRange": 1.6,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 300.0,
+              "hitImpulseY": 1050.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "height": 2.0,
+          "radius": 8.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_LeapingStab_2": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 250.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "SeaHorse_Primo_HitProtection",
+          "attenuationTag": "SeaHorse_Primo_HitProtection",
+          "cameraShake": {
+            "extension": {
+              "baseCycle": 0.24,
+              "cycleDamping": 0.4
+            },
+            "shakeDir": {
+              "y": 1.0
+            },
+            "shakeDistance": 35.0,
+            "shakeRange": 1.2,
+            "shakeTime": 0.2,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 300.0,
+              "hitImpulseY": 560.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "height": 0.5,
+          "radius": 8.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_LeapingStab_2_TheAbyss": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 250.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Dendrite_LoseHP_Tag_15",
+          "attenuationGroup": "SeaHorse_Primo_HitProtection",
+          "attenuationTag": "SeaHorse_Primo_HitProtection",
+          "cameraShake": {
+            "extension": {
+              "baseCycle": 0.24,
+              "cycleDamping": 0.4
+            },
+            "shakeDir": {
+              "y": 1.0
+            },
+            "shakeDistance": 35.0,
+            "shakeRange": 1.2,
+            "shakeTime": 0.2,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 300.0,
+              "hitImpulseY": 560.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "height": 0.5,
+          "radius": 8.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "WhirlAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.35,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "HookWalker_Primo_Whirl",
+          "attenuationTag": "HookWalker_Primo_Whirl",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV8",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 2.0,
+          "radius": 4.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "LFootAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "attachPointName": "Bone_Feet01_L",
+            "attachPointTargetType": "TargetImitation",
+            "useRotation": true
+          },
+          "height": 2.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "LFootAtk_TheAbyss": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Dendrite_LoseHP_Tag_10",
+          "attenuationGroup": "FauneAbyssale_HermitCrab_Primo_NormalAttack",
+          "attenuationTag": "FauneAbyssale_HermitCrab_Primo_NormalAttack",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "attachPointName": "Bone_Feet01_L",
+            "attachPointTargetType": "TargetImitation",
+            "useRotation": true
+          },
+          "height": 2.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RFootAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "attachPointName": "Bone_Feet01_R",
+            "attachPointTargetType": "TargetImitation",
+            "useRotation": true
+          },
+          "height": 2.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RFootAtk_TheAbyss": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Dendrite_LoseHP_Tag_10",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "attachPointName": "Bone_Feet01_R",
+            "attachPointTargetType": "TargetImitation",
+            "useRotation": true
+          },
+          "height": 2.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "LTailAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.65,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.5,
+              "y": 0.0,
+              "z": -0.5
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 2.0,
+          "radius": 5.25,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "LTailAtk_TheAbyss": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.65,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Dendrite_LoseHP_Tag_10",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.5,
+              "y": 0.0,
+              "z": -0.5
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 2.0,
+          "radius": 5.25,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RTailAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.65,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.5,
+              "y": 0.0,
+              "z": 0.5
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 2.0,
+          "radius": 5.25,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RTailAtk_TheAbyss": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.65,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Grass",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Dendrite_LoseHP_Tag_10",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.4,
+            "shakeTime": 0.15,
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.5,
+              "y": 0.0,
+              "z": 0.5
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 2.0,
+          "radius": 5.25,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 1.3,
+      "dieForceDisappearTime": 0.48,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 300.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 10000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 4.0,
+    "mass": 10000.0,
+    "modelHeight": 3.0,
+    "muteElementStickUI": true,
+    "scale": 1.5,
+    "useGrassDisplacement": true,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 7101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 7201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 7301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 8101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 8201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 8301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 9101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 9201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 9301
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "canBakeMesh": false,
+    "DHICIDKBPND": true,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "facingMove": "FourDirection",
+    "handleCombatTaskImmediately": true,
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "specialPoint": {
+    "bulletAim": "Fx_ChestNode",
+    "elementAbsorb": "RootNode",
+    "elementDrop": "RootNode",
+    "elementPendant": ""
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Standby_TheAbyss": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby_TheAbyss": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "StandbyFree": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "StandbyFree": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Weak_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0001,
+          "animatorStates": {
+            "Weak_BS": [
+              "Audio_Monster_TheAbyss_Dendrite_01_Weak_BS"
+            ]
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Weak_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0001,
+          "animatorStates": {
+            "Weak_Loop": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Weak_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0001,
+          "animatorStates": {
+            "Weak_AS": [
+              "Monster_TheAbyss_Dendrite_WeakAS",
+              "Audio_Monster_TheAbyss_Dendrite_01_Weak_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Weak_AS2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0001,
+          "animatorStates": {
+            "Weak_AS2": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_TheAbyss_Dendrite_Die",
+              "Audio_Monster_TheAbyss_Dendrite_01_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "OriginDie": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "OriginDie": [
+              "Monster_TheAbyss_Dendrite_OriginDie",
+              "Audio_Monster_TheAbyss_Dendrite_01_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Centaur_Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Centaur_Die": [
+              "Monster_TheAbyss_Dendrite_Die_Appear_Centaur",
+              "Audio_Monster_Golem_Centaur_01_Die_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SeaHorse_Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SeaHorse_Die": [
+              "Monster_TheAbyss_Dendrite_Die_Appear_SeaHorse",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_Die_Land_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Hookwalker_Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hookwalker_Die": [
+              "Monster_TheAbyss_Dendrite_Die_Appear_Hookwalker",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Die_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Alert_TheAbyss": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert_TheAbyss": [
+              "Audio_Monster_TheAbyss_Dendrite_01_Alert"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Alert_Standby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert_Standby": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ImitationBurst_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ImitationBurst_BS": [
+              "Audio_Monster_TheAbyss_Dendrite_01_ImitationBurst_BS"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ImitationBurst_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ImitationBurst_Loop": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ImitationBurst_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ImitationBurst_AS": [
+              "Monster_TheAbyss_Dendrite_ImitationBurst_AS"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BlinkToBornPos": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BlinkToBornPos": [],
+            "BlinkToBornPos2": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BlinkToBornPos3": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BlinkToBornPos3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeSkill_Start": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MeleeSkill_Start": [],
+            "MeleeSkill_Start_A1": [],
+            "MeleeSkill_Start_A2": [],
+            "MeleeSkill_Start_A3": [],
+            "MeleeSkill_Start_B1": [],
+            "MeleeSkill_Start_B2": [],
+            "MeleeSkill_Start_B3": [],
+            "MeleeSkill_Start_C1": [],
+            "MeleeSkill_Start_C2": [],
+            "MeleeSkill_Start_C3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeSkill_Start": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeSkill_Start": [],
+            "RangeSkill_Start_A1": [],
+            "RangeSkill_Start_A2": [],
+            "RangeSkill_Start_A3": [],
+            "RangeSkill_Start_B1": [],
+            "RangeSkill_Start_B2": [],
+            "RangeSkill_Start_B3": [],
+            "RangeSkill_Start_C1": [],
+            "RangeSkill_Start_C2": [],
+            "RangeSkill_Start_C3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Blink_ToMelee": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Blink_ToMelee": [],
+            "Blink_ToMelee_A2": [],
+            "Blink_ToMelee_A3": [],
+            "Blink_ToMelee_A31": [],
+            "Blink_ToMelee_A33": [],
+            "Blink_ToMelee_A34": [],
+            "Blink_ToMelee_A36": [],
+            "Blink_ToMelee_B2": [],
+            "Blink_ToMelee_B3": [],
+            "Blink_ToMelee_B3E": [],
+            "Blink_ToMelee_C2": [],
+            "Blink_ToMelee_C3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Blink_ToMelee_Start": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Blink_ToMelee_Start": [],
+            "Blink_ToMelee_Start_A2": [],
+            "Blink_ToMelee_Start_A3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Blink_ToRange": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Blink_ToRange": [],
+            "Blink_ToRange_A2": [],
+            "Blink_ToRange_A3": [],
+            "Blink_ToRange_B2": [],
+            "Blink_ToRange_B3": [],
+            "Blink_ToRange_C2": [],
+            "Blink_ToRange_C3": [],
+            "Blink_ToRange_C3E": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HiddenNear": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HiddenNear": [],
+            "HiddenNear_A2": [],
+            "HiddenNear_A3": [],
+            "HiddenNear_B2": [],
+            "HiddenNear_B3": [],
+            "HiddenNear_C2": [],
+            "HiddenNear_C3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HiddenFar": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HiddenFar": [],
+            "HiddenFar_A2": [],
+            "HiddenFar_A3": [],
+            "HiddenFar_B2": [],
+            "HiddenFar_B3": [],
+            "HiddenFar_C2": [],
+            "HiddenFar_C3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HiddenEnd": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HiddenEnd": [],
+            "HiddenEnd_A31": [],
+            "HiddenEnd_A32": [],
+            "HiddenEnd_A33": [],
+            "HiddenEnd_A34": [],
+            "HiddenEnd_A35": [],
+            "HiddenEnd_A36": [],
+            "HiddenEnd_A37": [],
+            "HiddenEnd_B3": [],
+            "HiddenEnd_C3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ImitationEnd": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ImitationEnd1": [],
+            "ImitationEnd1_A1": [],
+            "ImitationEnd1_B1": [],
+            "ImitationEnd1_C1": [],
+            "ImitationEnd2": [],
+            "ImitationEnd2_A2": [],
+            "ImitationEnd2_B2": [],
+            "ImitationEnd2_C2": [],
+            "ImitationEnd3": [],
+            "ImitationEnd3_A3": [],
+            "ImitationEnd3_B3": [],
+            "ImitationEnd3_C3": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Attack08_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Attack08_AS": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_NormalSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_TheAbyss": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_EnhanceSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_C31": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_NormalSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_TheAbyss_C31": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_EnhanceSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_C32": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_NormalSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_TheAbyss_C32": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_EnhanceSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_C34": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_NormalSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_TheAbyss_C34": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_EnhanceSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_C35": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_NormalSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ],
+            "Attack08_AS_TheAbyss_C35": [
+              "Monster_Golem_Centaur_Attack08_AS_TheAbyss_EnhanceSkill",
+              "Audio_Monster_Golem_Centaur_01_Attack08_AS_Abyss"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Attack03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Attack03": [
+              "Monster_Golem_Centaur_Attack03"
+            ],
+            "Attack03_C21": [
+              "Monster_Golem_Centaur_Attack03"
+            ],
+            "Attack03_C22": [
+              "Monster_Golem_Centaur_Attack03"
+            ],
+            "Attack03_C24": [
+              "Monster_Golem_Centaur_Attack03"
+            ],
+            "Attack03_C25": [
+              "Monster_Golem_Centaur_Attack03"
+            ],
+            "Attack03_C31": [
+              "Monster_Golem_Centaur_Attack03"
+            ],
+            "Attack03_C32": [
+              "Monster_Golem_Centaur_Attack03"
+            ],
+            "Attack03_C34": [
+              "Monster_Golem_Centaur_Attack03"
+            ],
+            "Attack03_C35": [
+              "Monster_Golem_Centaur_Attack03"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Attack05": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Attack05": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_TheAbyss": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ],
+            "Attack05_C21": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_C22": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_C24": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_C25": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_C31": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_C32": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_C34": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_C35": [
+              "Monster_Golem_Centaur_Attack05"
+            ],
+            "Attack05_TheAbyss_C21": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ],
+            "Attack05_TheAbyss_C22": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ],
+            "Attack05_TheAbyss_C24": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ],
+            "Attack05_TheAbyss_C25": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ],
+            "Attack05_TheAbyss_C31": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ],
+            "Attack05_TheAbyss_C32": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ],
+            "Attack05_TheAbyss_C34": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ],
+            "Attack05_TheAbyss_C35": [
+              "Monster_Golem_Centaur_Attack05_TheAbyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FishBarrage": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FishBarrage": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ],
+            "FishBarrage_C21": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ],
+            "FishBarrage_C22": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ],
+            "FishBarrage_C23": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ],
+            "FishBarrage_C26": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ],
+            "FishBarrage_C31": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ],
+            "FishBarrage_C32": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ],
+            "FishBarrage_C33": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ],
+            "FishBarrage_C36": [
+              "FauneAbyssale_SeaHorse_Primo_FishBarrage_Trigger",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_FishBarrage_Abyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TailWhip01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TailWhip01": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ],
+            "TailWhip01_C21": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ],
+            "TailWhip01_C22": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ],
+            "TailWhip01_C23": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ],
+            "TailWhip01_C26": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ],
+            "TailWhip01_C31": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ],
+            "TailWhip01_C32": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ],
+            "TailWhip01_C33": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ],
+            "TailWhip01_C36": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip01",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip01_Abyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TailWhipTrans": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TailWhipTrans": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ],
+            "TailWhipTrans_C21": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ],
+            "TailWhipTrans_C22": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ],
+            "TailWhipTrans_C23": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ],
+            "TailWhipTrans_C26": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ],
+            "TailWhipTrans_C31": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ],
+            "TailWhipTrans_C32": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ],
+            "TailWhipTrans_C33": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ],
+            "TailWhipTrans_C36": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhipTrans_Abyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TailWhip02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TailWhip02": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ],
+            "TailWhip02_C21": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ],
+            "TailWhip02_C22": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ],
+            "TailWhip02_C23": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ],
+            "TailWhip02_C26": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ],
+            "TailWhip02_C31": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ],
+            "TailWhip02_C32": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ],
+            "TailWhip02_C33": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ],
+            "TailWhip02_C36": [
+              "FauneAbyssale_SeaHorse_Primo_TailWhip02_TheAbyss",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_TailWhip02_Abyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LeapingStab_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "LeapingStab_01": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_TheAbyss": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_C31": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_C32": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_C33": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_C36": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_TheAbyss_C31": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_TheAbyss_C32": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_TheAbyss_C33": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ],
+            "LeapingStab_01_TheAbyss_C36": [
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_01_Abyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LeapingStab_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "LeapingStab_02": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_TheAbyss": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_C31": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_C32": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_C33": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_C36": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_TheAbyss_C31": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_TheAbyss_C32": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_TheAbyss_C33": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ],
+            "LeapingStab_02_TheAbyss_C36": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_02_VFX",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_02_Abyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LeapingStab_03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "LeapingStab_03": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_TheAbyss": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_C31": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_C32": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_C33": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_C36": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_TheAbyss_C31": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_TheAbyss_C32": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_TheAbyss_C33": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ],
+            "LeapingStab_03_TheAbyss_C36": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_03_Abyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LeapingStab_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "LeapingStab_AS": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssNormalSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_TheAbyss": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssEnhanceSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_C31": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssNormalSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_C32": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssNormalSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_C33": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssNormalSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_C36": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssNormalSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_TheAbyss_C31": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssEnhanceSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_TheAbyss_C32": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssEnhanceSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_TheAbyss_C33": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssEnhanceSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ],
+            "LeapingStab_AS_TheAbyss_C36": [
+              "FauneAbyssale_SeaHorse_Primo_LeapingStab_Attack_TheAbyssEnhanceSkill",
+              "Audio_Monster_FauneAbyssale_SeaHorse_Primo_Electric_LeapingStab_AS_Abyss"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LfootAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "LfootAttack": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ],
+            "LfootAttack_TheAbyss_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_LFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_LfootAttack_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RfootAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RfootAttack": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ],
+            "RfootAttack_TheAbyss_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_RFootAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_RfootAttack_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TailAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TailAttack": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack_TheAbyss_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_LTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TailAttack02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TailAttack02": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ],
+            "TailAttack02_TheAbyss_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_RTailAttack_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_TailAttack02_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Whirl_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Whirl_BS": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ],
+            "Whirl_BS_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ],
+            "Whirl_BS_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ],
+            "Whirl_BS_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ],
+            "Whirl_BS_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ],
+            "Whirl_BS_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ],
+            "Whirl_BS_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ],
+            "Whirl_BS_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ],
+            "Whirl_BS_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlBS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_BS_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Whirl_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Whirl_Loop": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ],
+            "Whirl_Loop_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ],
+            "Whirl_Loop_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ],
+            "Whirl_Loop_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ],
+            "Whirl_Loop_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ],
+            "Whirl_Loop_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ],
+            "Whirl_Loop_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ],
+            "Whirl_Loop_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ],
+            "Whirl_Loop_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlLoop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Whirl_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Whirl_AS": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ],
+            "Whirl_AS_C21": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ],
+            "Whirl_AS_C23": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ],
+            "Whirl_AS_C24": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ],
+            "Whirl_AS_C27": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ],
+            "Whirl_AS_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ],
+            "Whirl_AS_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ],
+            "Whirl_AS_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ],
+            "Whirl_AS_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_WhirlAS_TheAbyss",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_Whirl_AS_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MultiFireBullet01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MultiFireBullet01": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_TheAbyss": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_TheAbyss_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_TheAbyss_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_TheAbyss_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ],
+            "MultiFireBullet01_TheAbyss_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet01_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet01_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MultiFireBullet02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MultiFireBullet02": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_TheAbyss": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_TheAbyss_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_TheAbyss_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_TheAbyss_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ],
+            "MultiFireBullet02_TheAbyss_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet02_TheAbyss_NormalSkill",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet02_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MultiFireBullet03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MultiFireBullet03": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_TheAbyss": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_TheAbyss_C31": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_TheAbyss_C33": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_TheAbyss_C34": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ],
+            "MultiFireBullet03_TheAbyss_C37": [
+              "Monster_Natsaurus_Hookwalker_Primo_TriggerBullet03",
+              "Audio_Monster_Natsaurus_Hookwalker_Primo_01_MultiFireBullet03_Abyss"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": "",
+  "HFNMAFAAJJD": {
+    "OMCKAPOACEK": 2,
+    "CGINICMKBDP": 8,
+    "HJOIOPJJDLO": [
+      "EffectMesh"
+    ],
+    "GIPHMFMHHDF": [
+      "Eff_Monster_TheAbyss_Dendrite_PoleEffect",
+      "Eff_Monster_TheAbyss_Dendrite_Imitation_Disappear",
+      "Eff_Monster_TheAbyss_Dendrite_Imitation_Appear",
+      "Eff_Monster_TheAbyss_Dendrite_Origin_Disappear",
+      "Eff_Monster_TheAbyss_Dendrite_Origin_Appear",
+      "Eff_Monster_TheAbyss_Dendrite_Imitation_BlinkTrail",
+      "Eff_Monster_TheAbyss_Dendrite_Imitation_Warn",
+      "Eff_Monster_TheAbyss_Dendrite_Imitation_Arm",
+      "Eff_Monster_TheAbyss_Dendrite_Imitation_Ground",
+      "Eff_Monster_TheAbyss_Dendrite_Imitation_Sphere",
+      "Eff_Monster_TheAbyss_Dendrite_Imitation_Burst",
+      "Eff_Monster_TheAbyss_Dendrite_PoleEffect_LeftDown_Disappear",
+      "Eff_Monster_TheAbyss_Dendrite_PoleEffect_LeftUp_Disappear",
+      "Eff_Monster_TheAbyss_Dendrite_PoleEffect_RightDown_Disappear",
+      "Eff_Monster_TheAbyss_Dendrite_PoleEffect_RightUp_Disappear"
+    ],
+    "AJIGELNHFDO": [
+      {
+        "die": {
+          "dieDisappearEffect": "",
+          "dieEndTime": 4.5,
+          "dieForceDisappearTime": 3.5,
+          "hasAnimatorDie": true,
+          "CCELFGDCMHO": true,
+          "HHNHPEFHGMC": true,
+          "MEDGIMGHNOO": true,
+          "MOLOJHMBCNG": true,
+          "OHHNIPKDOCB": true,
+          "PDAJLIMEONN": true
+        },
+        "dither": {
+          "GFJMNKKJBLE": 0.2,
+          "KHIJHCOAEFK": 0.25
+        },
+        "effectName": "Eff_Monster_TheAbyss_Dendrite_Centaur",
+        "scale": 1.1,
+        "CKBOOLGIHJL": "EffectMesh_TheAbyss_Centaur",
+        "FFCFHAKMKLB": [
+          "Eff_Monster_Golem_Centaur_Excalibur_BladeHit",
+          "Eff_Monster_Golem_Centaur_Excalibur_Blade_Trail",
+          "Eff_Monster_Golem_Centaur_Excalibur_Blade_Warning",
+          "Eff_Monster_Golem_Centaur_Excalibur_Blade",
+          "Eff_Monster_Golem_Centaur_Excalibur_Blade_BS",
+          "Eff_Monster_Golem_Centaur_Excalibur_Blade_BS_Ground",
+          "Eff_Monster_Golem_Centaur_MultiBladeWind_Blade",
+          "Eff_Monster_Golem_Centaur_Violin_Disappear",
+          "Eff_Monster_Golem_Centaur_FeetHitGround_Dust02",
+          "Eff_Monster_Golem_Centaur_MultiBladeWind_BS",
+          "Eff_Monster_Golem_Centaur_MultiBladeWind_BS_L",
+          "Eff_Monster_Golem_Centaur_MeleeMusicAttack_SwordBS",
+          "Eff_Monster_Golem_Centaur_MeleeMusicAttack_BulletBS",
+          "Eff_Monster_Golem_Centaur_MeleeMusicAttack_SwordAS",
+          "Eff_Monster_Golem_Centaur_Excalibur_BS_R",
+          "Eff_Monster_Golem_Centaur_Excalibur_BS_Ground",
+          "Eff_Monster_Golem_Centaur_MeleeMusicAttack_Bullet",
+          "Eff_Monster_Golem_Centaur_MeleeMusicAttack_BulletExplode",
+          "Eff_Monster_TheAbyss_Dendrite_Imitation_SpecialHit"
+        ]
+      },
+      {
+        "die": {
+          "dieDisappearEffect": "",
+          "dieEndTime": 4.45,
+          "dieForceDisappearTime": 3.45,
+          "hasAnimatorDie": true,
+          "CCELFGDCMHO": true,
+          "HHNHPEFHGMC": true,
+          "MEDGIMGHNOO": true,
+          "MOLOJHMBCNG": true,
+          "OHHNIPKDOCB": true,
+          "PDAJLIMEONN": true
+        },
+        "dither": {
+          "GFJMNKKJBLE": 0.2,
+          "KHIJHCOAEFK": 0.25
+        },
+        "effectName": "Eff_Monster_TheAbyss_Dendrite_SeaHorsePrimo",
+        "GHOCCCJOBJA": 1.6,
+        "CKBOOLGIHJL": "EffectMesh_TheAbyss_SeaHorse",
+        "FFCFHAKMKLB": [
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_LeapingStab_2",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_LeapingStab_1",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_LeapingStab_Rush",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_TailWhip02_2",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_TailWhip02_1",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_TailWhip02_1BS",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_TailWhip01",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_FishBarrage_BS",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_FishBarrage",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_Common_Trail",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_Annihilation_Ripple_SingleF",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_Annihilation_Ripple_SingleB",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_LeapingStab_BS",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_FishBarrage_Hit",
+          "Eff_Monster_FauneAbyssale_SeaHorse_Primo_FishBarrage_HitScene",
+          "Eff_Monster_TheAbyss_Dendrite_Imitation_SpecialHit"
+        ]
+      },
+      {
+        "die": {
+          "dieDisappearEffect": "",
+          "dieEndTime": 4.33,
+          "dieForceDisappearTime": 3.33,
+          "hasAnimatorDie": true,
+          "CCELFGDCMHO": true,
+          "HHNHPEFHGMC": true,
+          "MEDGIMGHNOO": true,
+          "MOLOJHMBCNG": true,
+          "OHHNIPKDOCB": true,
+          "PDAJLIMEONN": true
+        },
+        "dither": {
+          "GFJMNKKJBLE": 0.2,
+          "KHIJHCOAEFK": 0.25
+        },
+        "effectName": "Eff_Monster_TheAbyss_Dendrite_HookwalkerPrimo",
+        "scale": 1.3,
+        "GHOCCCJOBJA": 2.5,
+        "CKBOOLGIHJL": "EffectMesh_TheAbyss_Hookwalker",
+        "FFCFHAKMKLB": [
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_WhirlLoop",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_FootAttackEarthquake",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_Bubble",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_MultiFireBullet02_AS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_MultiFireBulletBS_03",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_PowerBullet_BS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_PowerBullet_LFace",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_PowerBullet_Rface",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_MultiFireBulletBS_02",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_MultiFireBulletBS_01",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_MultiFireBulletBS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_RFootAttack",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_LFootAttack",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_WhirlAS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_WhirlBS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_RTailAttackAS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_RTailAttack",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_RTailAttackBS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_LTailAttackAS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_LTailAttack",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_LTailAttackBS",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_FruitUponGround",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_FruitBorn",
+          "Eff_Monster_Natsaurus_Hookwalker_Primo_FireBallExplode",
+          "Eff_Monster_TheAbyss_Dendrite_Imitation_SpecialHit"
+        ]
+      }
+    ]
+  }
+}

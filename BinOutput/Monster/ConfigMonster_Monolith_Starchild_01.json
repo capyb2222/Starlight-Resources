@@ -1,0 +1,1687 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_Hide",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_PartController",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ReleaseLance",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ResetPart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ReleaseShield",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ReleaseDrone",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_Alert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_OutOfBattle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ClearPart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_OverCharge",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ShieldLaserAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_SpearLaserAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ShieldLanceAtk_ChargeDamage",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_SpearShieldAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_Weak",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_Initial",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_PoseControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_HideChargeBar",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_PartCharge",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ShieldLanceAtk",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_FireAngryLance",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_ReleaseShieldPush",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_PartRotateAlways",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_OverCharge_Attack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_FullPowerAttack_FireAreaAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_Starchild_FullPowerAttack_ReleaseBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Monolith_ShieldPush_WindZone",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Test_MAni",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "network": {
+      "syncSkill": true
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "NeverCombat": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 10.0,
+          "viewRange": 25.0
+        },
+        "NeverCombat": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0
+        },
+        "LowAlert": {
+          "viewRange": 10.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting",
+          "1001": "DefaultSetting",
+          "1002": "LowAlert",
+          "1003": "DefaultSetting"
+        },
+        "NeverCombatTemplate": {
+          "DefaultPoses": "NeverCombat"
+        }
+      }
+    },
+    "skillGCD": 0.1,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 0,
+        "skillGroupCDTime": 5.0
+      },
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 10.0
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 15.0
+      }
+    ],
+    "skills": {
+      "1": {
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert",
+          "Alert_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "101": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            101,
+            201
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "SpearAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "SpearAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "102": {
+        "castCondition": {
+          "pickRangeMax": 7.0,
+          "pose": [
+            101,
+            201
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "ShieldPush",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ShieldPush"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "103": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pickRangeMin": 5.0,
+          "pose": [
+            101,
+            201
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "LaserAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "LaserAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 50.0,
+          "pose": [
+            102
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "ReleaseSpear",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "SpearSeperate"
+        ],
+        "triggerCDOnFail": false,
+        "FLIBAPAEACB": ""
+      },
+      "202": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 50.0,
+          "pose": [
+            102
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "ShieldSeperate",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ShieldSeperate_BS",
+          "ShieldSeperate_Loop",
+          "ShieldSeperate_AS"
+        ],
+        "triggerCDOnFail": false,
+        "FLIBAPAEACB": ""
+      },
+      "203": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 50.0,
+          "pose": [
+            102
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "DroneSeperate",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "DroneSeperate"
+        ],
+        "triggerCDOnFail": false,
+        "FLIBAPAEACB": ""
+      },
+      "104": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 30.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 30.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "FullPowerAttack",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "FullPowerAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "105": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            103
+          ]
+        },
+        "cd": 90.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 90.0,
+        "name": "OverCharge",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "OverCharge_BS",
+          "OverCharge_Loop",
+          "OverCharge_AS"
+        ],
+        "triggerCDOnFail": false,
+        "FLIBAPAEACB": ""
+      },
+      "106": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pickRangeMin": 5.0,
+          "pose": [
+            104
+          ]
+        },
+        "cd": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "ShieldLaserAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ShieldLaserAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "107": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            104
+          ]
+        },
+        "cd": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "SpearLaserAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "SpearLaserAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "108": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            104
+          ]
+        },
+        "cd": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "SpearShieldAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "SpearShieldAttack",
+          "SpearShieldAttack_BS",
+          "SpearShieldAttack_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "109": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            999
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Charge",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "Charge_BS",
+          "Charge_Loop",
+          "Charge_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "9001": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            999
+          ]
+        },
+        "cd": 10.0,
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "ResetPart",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ResetPart"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "10001": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            99999
+          ]
+        },
+        "cd": 10.0,
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "ResetPart",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ResetPart"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "10002": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            99999
+          ]
+        },
+        "cd": 10.0,
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "ResetPart",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ResetPart"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "10003": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            99999
+          ]
+        },
+        "cd": 10.0,
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "ResetPart",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ResetPart"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "10004": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            99999
+          ]
+        },
+        "cd": 10.0,
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "ResetPart",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ResetPart"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "10005": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            99999
+          ]
+        },
+        "cd": 10.0,
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "ResetPart",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "ResetPart"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "1": [
+          106,
+          203
+        ],
+        "2": [
+          107,
+          203
+        ],
+        "3": [
+          201,
+          202
+        ],
+        "4": [
+          201,
+          202,
+          203
+        ]
+      },
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "BCBKALJAIGL": "DefaultTemplate"
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101,
+            102,
+            103,
+            201
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "KBGEGEDNLED": 0.0,
+          "HFFPNGLFAHB": 1,
+          "COGIPAALLPM": 15.0,
+          "NFMJLCDMOEO": 30.0,
+          "EPBJILKKBMM": 99.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "DLCGFKOLIOL": 0.0,
+          "DKGALPOKBNL": 3.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      }
+    ],
+    "LLKLAOAJBJG": {
+      "settings": {
+        "Default": {
+          "clearThreatByTargetOutOfZone": true,
+          "clearThreatTimerByTargetOutOfZone": 4.0,
+          "resistTauntLevel": "Monster_TauntLevel_5",
+          "viewAttenuation": [
+            {
+              "x": 10.0,
+              "y": 2.0
+            },
+            {
+              "x": 15.0,
+              "y": 0.8
+            },
+            {
+              "x": 20.0,
+              "y": 0.5
+            },
+            {
+              "x": 25.0,
+              "y": 0.3
+            },
+            {
+              "x": 30.0,
+              "y": 0.2
+            }
+          ],
+          "BCBKALJAIGL": ""
+        },
+        "ForceAlert": {
+          "clearThreatByTargetOutOfZone": true,
+          "clearThreatTimerByTargetOutOfZone": 4.0,
+          "resistTauntLevel": "Monster_TauntLevel_5",
+          "viewAttenuation": [
+            {
+              "x": 10.0,
+              "y": 2.0
+            },
+            {
+              "x": 15.0,
+              "y": 0.8
+            },
+            {
+              "x": 20.0,
+              "y": 0.5
+            },
+            {
+              "x": 25.0,
+              "y": 0.3
+            },
+            {
+              "x": 30.0,
+              "y": 0.2
+            }
+          ],
+          "PCFOPJDNJFA": true,
+          "BCBKALJAIGL": ""
+        }
+      },
+      "LMKLPJJCOHH": {
+        "DefaultTemplate": {
+          "DefaultPoses": "Default"
+        },
+        "ForceAlert": {
+          "DefaultPoses": "ForceAlert"
+        }
+      }
+    }
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Monolith_Starchild_walk_Loop"
+          },
+          "currentStateName": "WalkForward",
+          "otherStateNames": [
+            "WalkForward"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Monolith_Starchild_walk_Loop"
+          },
+          "currentStateName": "RandomMove",
+          "otherStateNames": [
+            "RandomMove"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Monolith_Starchild_walk_Loop"
+          },
+          "currentStateName": "Run",
+          "otherStateNames": [
+            "Run"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Monolith_Starchild_walk_Loop"
+          },
+          "currentStateName": "RunFree",
+          "otherStateNames": [
+            "RunFree"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Monolith_Starchild_walk_Loop"
+          },
+          "currentStateName": "WalkForward",
+          "otherStateNames": [
+            "WalkForward"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Monolith_Starchild_walk_Loop"
+          },
+          "currentStateName": "RandomMove",
+          "otherStateNames": [
+            "RandomMove"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Monolith_Starchild_walk_Loop"
+          },
+          "currentStateName": "Run",
+          "otherStateNames": [
+            "Run"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Monolith_Starchild_walk_Loop"
+          },
+          "currentStateName": "RunFree",
+          "otherStateNames": [
+            "RunFree"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "destroyEvent": {
+      "text": ""
+    },
+    "disableEvent": {
+      "text": ""
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "forceShowDistance": 50.0,
+    "offsetType": "Character",
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "cameraAdjustMap": {
+    "default": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "enterRadius": 25.0,
+      "enterShape": "CircleR25",
+      "exitRadius": 30.0,
+      "exitShape": "CircleR30",
+      "fov": 47.5,
+      "heightAdjust": 0.75,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 50.0,
+      "sphericalYUp": 50.0,
+      "zoom": 8.0
+    }
+  },
+  "combat": {
+    "animEvents": {
+      "LaserAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.7,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "enBreak": 50.0,
+            "strikeType": "Pierce",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "z": 1.0
+            },
+            "shakeRange": 0.3,
+            "shakeTime": 0.1,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "Eff_Monster_Monolith_Starchild_Lance_LinkAtk_Damage",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 3.0,
+              "y": 1.5,
+              "z": 0.0
+            }
+          },
+          "ignoreMassive": true,
+          "size": {
+            "x": 42.0,
+            "y": 3.0,
+            "z": 2.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Boss_Lv5"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 3.2,
+      "dieForceDisappearTime": 3.2,
+      "hasAnimatorDie": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Other",
+      "weight": 200.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 7.0,
+    "mass": 10000.0,
+    "muteElementStickUI": true,
+    "useGrassDisplacement": true,
+    "viewSize": 2.0,
+    "AOKPAJABCKP": true,
+    "CEGGKBLICCM": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR",
+      "equip02": "WeaponL"
+    },
+    "sheathPoint": ""
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 102
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 103
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 104
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 105
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 106
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 107
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 108
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 109
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 266,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 267,
+      "keyID": 202
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 268,
+      "keyID": 203
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 269,
+      "keyID": 10001
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 270,
+      "keyID": 10002
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 271,
+      "keyID": 10003
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 272,
+      "keyID": 10004
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 273,
+      "keyID": 10005
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 274,
+      "keyID": 9001
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "none",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "facingMove": "FourDirection",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType",
+        "RetreatType",
+        "WindZoneType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "StandbyFree": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "StandbyFree": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "RandomMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RandomMove": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn_Left": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Turn_Left": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn_Right": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Turn_Right": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Run": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Run": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "RunFree": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RunFree": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": [],
+            "HitThrowToGround": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Monolith_Starchild_Die",
+              "Audio_Monster_Monolith_Starchild_Die"
+            ]
+          }
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Alert_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert_AS": [
+              "Audio_Monster_Monolith_Starchild_Alert"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Test1": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Test1": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Test2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Test2": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SpearAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpearAttack": [
+              "Monster_Monolith_Starchild_LanceAttack",
+              "Audio_Monster_Monolith_Starchild_SpearAttack"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ShieldPush": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldPush": [
+              "Monster_Monolith_Starchild_ShieldPush",
+              "Audio_Monster_Monolith_Starchild_ShieldPush"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "LaserAttack": [
+              "Monster_Monolith_Starchild_LaserAttack",
+              "Audio_Monster_Monolith_Starchild_Laser"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FullPowerAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FullPowerAttack": [
+              "Monster_Monolith_Starchild_FullPowerAttack_BS",
+              "Monster_Monolith_Starchild_FullPowerAttack",
+              "Audio_Monster_Monolith_Starchild_FullPowerAttack"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Charge_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Charge_BS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Charge_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Charge_Loop": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Charge_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Charge_AS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "OverCharge_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "OverCharge_BS": [
+              "Monster_Monolith_Starchild_OverCharge_BS",
+              "Audio_Monster_Monolith_Starchild_OverCharge_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "OverCharge_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "OverCharge_Loop": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "OverCharge_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "OverCharge_AS": [
+              "Monster_Monolith_Starchild_OverCharge_Attack",
+              "Audio_Monster_Monolith_Starchild_OverCharge_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ShieldLaserAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldLaserAttack": [
+              "Monster_Monolith_Starchild_ShieldLaserAttack",
+              "Audio_Monster_Monolith_Starchild_ShieldLaserAttack"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SpearLaserAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpearLaserAttack": [
+              "Monster_Monolith_Starchild_SpearLaserAttack",
+              "Audio_Monster_Monolith_Starchild_SpearLaserAttack"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SpearShieldAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpearShieldAttack": [
+              "Audio_Monster_Monolith_Starchild_SpearShieldAttack"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SpearShieldAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpearShieldAttack_BS": [
+              "Audio_Monster_Monolith_Starchild_SpearShieldAttack_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SpearShieldAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpearShieldAttack_AS": [
+              "Audio_Monster_Monolith_Starchild_SpearShieldAttack_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ResetPart": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ResetPart": [
+              "Monster_Monolith_Starchild_ResetPart"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SpearSeperate": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpearSeperate": [
+              "Monster_Monolith_Starchild_ReleaseLance",
+              "Audio_Monster_Monolith_Starchild_SpearSeperate"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ShieldSeperate_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldSeperate_BS": [
+              "Monster_Monolith_Starchild_ReleaseShield_BS",
+              "Audio_Monster_Monolith_Starchild_ShieldSeperate_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ShieldSeperate_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldSeperate_Loop": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ShieldSeperate_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldSeperate_AS": [
+              "Monster_Monolith_Starchild_ReleaseShield"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "DroneSeperate": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DroneSeperate": [
+              "Monster_Monolith_Starchild_ReleaseDrone"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Test_AllHide": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Test_AllHide": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Test_LanceHide": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Test_LanceHide": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Test_ShieldHide": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Test_ShieldHide": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Test_DroneHide": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Test_DroneHide": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Weak_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Weak_BS": [
+              "Audio_Monster_Monolith_Starchild_Weak_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Weak_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Weak_Loop": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Weak_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Weak_AS": [
+              "Audio_Monster_Monolith_Starchild_Weak_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

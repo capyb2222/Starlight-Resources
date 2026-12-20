@@ -1,0 +1,234 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": 376.877,
+        "y": -0.424015,
+        "z": -0.02994776
+      },
+      "rot": {
+        "y": 262.9681
+      },
+      "tranPos": {
+        "x": 376.87698,
+        "y": -0.42401505,
+        "z": -0.029947758
+      }
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -0.1752289,
+        "y": -60.13507,
+        "z": 301.6938
+      },
+      "rot": {
+        "y": 180.0002
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "x": -0.1752289,
+        "y": -60.13507,
+        "z": 301.69382
+      },
+      "tranRot": {
+        "y": 180.0002
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -0.1757098,
+        "y": -62.81553,
+        "z": 161.2169
+      },
+      "rot": {
+        "y": 180.0002
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "x": -0.1752289,
+        "y": -62.81553,
+        "z": 161.2169
+      },
+      "tranRot": {
+        "y": 180.0002
+      },
+      "unlocked": true
+    },
+    "4": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 56.37354,
+        "y": 0.1712632,
+        "z": 25.72342
+      },
+      "rot": {
+        "y": 180.0002
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "x": 56.37354,
+        "y": 0.1712632,
+        "z": 25.72342
+      },
+      "tranRot": {
+        "y": 180.0002
+      },
+      "unlocked": true
+    },
+    "5": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 0.07670438,
+        "y": -61.02078,
+        "z": -145.792
+      },
+      "rot": {
+        "y": 180.0002
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "x": 0.07670438,
+        "y": -61.02078,
+        "z": -145.792
+      },
+      "tranRot": {
+        "y": 180.0002
+      },
+      "unlocked": true
+    },
+    "6": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 0.2098883,
+        "y": -10.43228,
+        "z": -212.9078
+      },
+      "rot": {
+        "y": 180.0002
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "x": -0.09233034,
+        "y": -39.8587,
+        "z": -211.2915
+      },
+      "tranRot": {
+        "y": 180.0002
+      },
+      "unlocked": true
+    },
+    "7": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -0.0004262922,
+        "z": 177.2392
+      },
+      "rot": {
+        "y": 180.0002
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "z": 177.0
+      },
+      "tranRot": {
+        "y": 180.0002
+      },
+      "unlocked": true
+    },
+    "8": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -0.001056843,
+        "z": -6.84811
+      },
+      "rot": {
+        "y": 180.0002
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "z": -6.84811
+      },
+      "tranRot": {
+        "y": 180.0002
+      },
+      "unlocked": true
+    },
+    "9": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -0.001612715,
+        "z": -169.1332
+      },
+      "rot": {
+        "y": 180.0002
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "z": -169.1332
+      },
+      "tranRot": {
+        "y": 180.0002
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

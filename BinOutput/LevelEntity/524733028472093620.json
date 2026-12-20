@@ -1,0 +1,73 @@
+{
+  "LevelEntity_Activity_V6_2_Durin": {
+    "teamAbilities": [
+      {
+        "abilityID": "V4_8_FairyBook_ActivitySkill_Team_Handler",
+        "abilityName": "V4_8_FairyBook_ActivitySkill_Team_Handler",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_Default_TSkill_Team_Handler",
+        "abilityName": "V4_8_FairyBook_Default_TSkill_Team_Handler",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_Common_CancelAll",
+        "abilityName": "V4_8_FairyBook_Common_CancelAll",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_ToyBrick_Team_Entrance",
+        "abilityName": "V4_8_FairyBook_ToyBrick_Team_Entrance",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_ToyBrick_Shoot_AutoExit_Entrance",
+        "abilityName": "V4_8_FairyBook_ToyBrick_Shoot_AutoExit_Entrance",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_ToyBrick_Shoot_ManualExit_Entrance",
+        "abilityName": "V4_8_FairyBook_ToyBrick_Shoot_ManualExit_Entrance",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_ToyBrick_Out_Of_Region",
+        "abilityName": "V4_8_FairyBook_ToyBrick_Out_Of_Region",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "V4_8_FairyBook_ScanEntity_Avatar_Handler",
+        "abilityName": "V4_8_FairyBook_ScanEntity_Avatar_Handler",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_ToyBrick_Avatar_ExtraSkillHandler_Ability",
+        "abilityName": "V4_8_FairyBook_ToyBrick_Avatar_ExtraSkillHandler_Ability",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_ToyBrick_Change_Avatar_ExtraSkillHandler_Ability",
+        "abilityName": "V4_8_FairyBook_ToyBrick_Change_Avatar_ExtraSkillHandler_Ability",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "V4_8_FairyBook_ToyBrick_Shoot",
+        "abilityName": "V4_8_FairyBook_ToyBrick_Shoot",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "Avatar_Trampoline_Jump_Controller_ToyBrick",
+        "abilityName": "Avatar_Trampoline_Jump_Controller_ToyBrick",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "Avatar_Trampoline_Jump_Controller_FloatingBlock",
+        "abilityName": "Avatar_Trampoline_Jump_Controller_FloatingBlock",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

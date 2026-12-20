@@ -1,0 +1,15 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "y": 2.527471,
+        "z": -45.66863
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

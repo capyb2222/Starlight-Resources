@@ -1,0 +1,47 @@
+{
+  "Level_Monster_Shougun_Setting": {
+    "teamAbilities": [
+      {
+        "abilityID": "Monster_Shougun_Tachi_Revive",
+        "abilityName": "Monster_Shougun_Tachi_Revive",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Monster_Shougun_Avatar_SkillInfo",
+        "abilityName": "Monster_Shougun_Avatar_SkillInfo",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Monster_Shougun_Tachi_Revive": {
+    "teamAbilities": [
+      {
+        "abilityID": "Monster_Shougun_Tachi_Revive",
+        "abilityName": "Monster_Shougun_Tachi_Revive",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Monster_Shougun_Avatar_SkillInfo",
+        "abilityName": "Monster_Shougun_Avatar_SkillInfo",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Monster_Shougun_Mitakenarukami_AvatarRevive": {
+    "KEMCGJIDPME": [
+      29060201,
+      29060202
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Shougun_Mitakenarukami_AvatarRevive_QuestDungeon",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

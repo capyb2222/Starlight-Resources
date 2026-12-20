@@ -1,0 +1,11 @@
+{
+  "Level_Dahaka_CameraSetting": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Monster_Dahaka_CameraSetting",
+        "abilityName": "Monster_Dahaka_CameraSetting",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

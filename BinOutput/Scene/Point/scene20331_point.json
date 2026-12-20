@@ -1,0 +1,53 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 200.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -0.485409,
+        "y": -21.54844,
+        "z": -5.200523
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 10.0,
+        "length": 240.0,
+        "useHeight": true,
+        "width": 240.0
+      },
+      "stringParam": "Dvalin_S04_DeadRegion",
+      "triggerFlag": "LevelAbility",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 200.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 1.348892,
+        "y": -56.40726,
+        "z": -6.711201
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 100.0,
+        "length": 240.0,
+        "useHeight": true,
+        "width": 240.0
+      },
+      "stringParam": "Dvalin_S04_DeadRegion",
+      "triggerFlag": "NoReviveRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

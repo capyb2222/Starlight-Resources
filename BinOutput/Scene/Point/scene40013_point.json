@@ -1,0 +1,100 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -122.9815,
+        "y": -24.90737,
+        "z": 71.50101
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 10.0,
+        "length": 300.0,
+        "useHeight": true,
+        "width": 300.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": -147.2836,
+        "y": 17.96649,
+        "z": 45.77346
+      },
+      "unlocked": true
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "pos": {
+        "x": -178.2241,
+        "y": -12.62882,
+        "z": 94.21866
+      },
+      "rot": {
+        "y": 90.0
+      },
+      "size": {
+        "x": 15.0,
+        "y": 5.0,
+        "z": 20.0
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "pos": {
+        "x": -123.6366,
+        "y": -12.63348,
+        "z": 108.3022
+      },
+      "rot": {
+        "y": 90.0
+      },
+      "size": {
+        "x": 15.0,
+        "y": 5.0,
+        "z": 20.0
+      },
+      "unlocked": true
+    },
+    "4": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "pos": {
+        "x": -152.5206,
+        "y": 14.5165,
+        "z": 67.55918
+      },
+      "rot": {
+        "y": 90.0
+      },
+      "size": {
+        "x": 28.0,
+        "y": 5.0,
+        "z": 14.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

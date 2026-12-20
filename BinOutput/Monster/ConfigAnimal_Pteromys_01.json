@@ -1,0 +1,607 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Common_Initial",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Ptromys_StartServerRoute",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Ptromys_ServerRouteManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Ptromys_LandingToRoutePoint",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Ptromys_DecidingLandingPose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Ptromys_Glide",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Ptromys_Flee",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "decisionArchetype": "Animal_Pteromys",
+    "defendArea": {
+      "defendRange": 250.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        1030,
+        30,
+        1040,
+        40
+      ]
+    },
+    "friendliness": 1,
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "VolcanoReact": [
+        "VOLCANO_ACTIVE",
+        "VOLCANO_DEACTIVE",
+        "WEATHER_VOLCANO_OUTSIDE"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 3.5,
+          "horizontalFov": 90.0,
+          "verticalFov": 45.0,
+          "viewRange": 10.0
+        },
+        "NoSensing": {
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0,
+          "viewRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        },
+        "NoSensingTemplate": {
+          "DefaultPoses": "NoSensing"
+        }
+      }
+    },
+    "skillGCD": 5.0,
+    "skills": {
+      "1": {
+        "castCondition": {
+          "pose": [
+            1010,
+            1020
+          ]
+        },
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "901": {
+        "castCondition": {
+          "pose": [
+            1010,
+            1011,
+            1020,
+            1031,
+            1032
+          ]
+        },
+        "cd": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Personality1",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality1"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "902": {
+        "castCondition": {
+          "pose": [
+            1010,
+            1011,
+            1020,
+            1031,
+            1032
+          ]
+        },
+        "cd": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Personality2",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality2"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatTargetDistance": 15.0,
+      "clearThreatTimerByDistance": 1.0,
+      "threatDecreaseSpeed": 500.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "KMOOICEMNBB",
+        "condition": {
+          "pose": [
+            1020,
+            20
+          ]
+        },
+        "enable": true,
+        "nerveTrigger": [
+          "HIT",
+          "WEATHER_VOLCANO_OUTSIDE"
+        ],
+        "ILGCJHFAKKK": {
+          "cd": 0.0,
+          "HFFPNGLFAHB": 1,
+          "IDHILJJBJMC": 1.0,
+          "LELKLINGIGN": 7.5,
+          "ALGEMNBHIDB": 10.0,
+          "OPOJJLMJLNO": 75.0,
+          "GLFCIDDEPLH": 200.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "NMOFDCOJNPG",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "AFCPOGCGABN": 1.0,
+          "EGHMNHHBKDM": 1.0,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "DEBBAECGHNG",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "AFCPOGCGABN": 0.5,
+          "EGHMNHHBKDM": 0.5,
+          "MMFADHADHIO": 1.5,
+          "NMCFHADJKMF": 1.8,
+          "CIDDJJJAION": 3.0,
+          "CMIGCGAPHKM": true,
+          "LBKOCCMLDOC": true,
+          "PLAHINAJEOO": "",
+          "NJICLOPJHIC": "Default",
+          "NMOJNKPOCAC": "Spacial",
+          "MHJPFLEKFKD": "_AIGV_SERVERROUTE_BLOCKFLAG_",
+          "KBJKBHJPOCG": "_AIGV_SERVERROUTE_CLOSEFLAG_",
+          "GGMPHGOBMPE": "_AIGV_SERVERROUTE_REACHFLAG_",
+          "FILIPJDLOPK": "_AIGV_SERVERROUTE_STARTFLAG_"
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM"
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.75,
+          "GPPKOANMLLD": 5.0,
+          "ELKFELJHJNA": 7.5,
+          "LFPJHFGPPGF": 7.5,
+          "NBHNFHJIPPJ": 12.5,
+          "CGLJIIMPDOA": 15.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ],
+    "KBMKHMBNIEL": {
+      "Default": {
+        "ACKEFPBBONJ": 7.0
+      }
+    }
+  },
+  "animal": {
+    "tickAbilityElement": false,
+    "CDDNIMDGKPC": false
+  },
+  "captureGroup": {
+    "defaultConfig": {
+      "captureEffect": "Eff_SceneObj_CatchAnimal_CaughtSuccess"
+    }
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "denyLockOn": true,
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Animal_Lv2"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 2.0,
+      "dieForceDisappearTime": 2.0
+    },
+    "property": {
+      "endureType": "Monster_Minion",
+      "weight": 101.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 1.0,
+    "mass": 9999999.0,
+    "scale": 1.5,
+    "useGrassDisplacement": true,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0
+  },
+  "globalValue": {
+    "serverGlobalValues": [
+      "SGV_SERVERROUTE_STOPWAITINGFLAG_"
+    ]
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1,
+      "initialPoseParams": {
+        "intParams": {
+          "PoseFlag": "10"
+        }
+      }
+    },
+    "OnTreeWaiting": {
+      "initialPoseID": 1011,
+      "initialPoseParams": {
+        "intParams": {
+          "PoseFlag": "11"
+        }
+      }
+    },
+    "onGround": {
+      "initialPoseID": 1020,
+      "initialPoseParams": {
+        "intParams": {
+          "PoseFlag": "20"
+        }
+      }
+    },
+    "OnTreeNeedGVToGlide": {
+      "initialPoseID": 1032,
+      "initialPoseParams": {
+        "intParams": {
+          "PoseFlag": "32"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 901
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 902
+    },
+    {
+      "abilityCD": 1.0,
+      "abilityName": "Animal_Ptromys_GlideTest_StartGlide",
+      "inputKeyCode": 259
+    },
+    {
+      "abilityCD": 1.0,
+      "abilityName": "Animal_Ptromys_GlideTest_StopGlideToGround",
+      "inputKeyCode": 260
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "airFacingMove": "AirBlend3D",
+    "facingMove": "ForwardBackward",
+    "landStates": [
+      "GlideToAS"
+    ],
+    "launchStates": [
+      "Glide_BSToGlide"
+    ],
+    "monsterSizeType": "SlimeType",
+    "positionModifyExtra": true,
+    "raycasts": [
+      {
+        "raycastLength": 5.0,
+        "raycastType": "DownToGroundAndWaterOnlyInAir",
+        "startPoint": ""
+      }
+    ],
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Run": [
+              "Audio_Animal_Pteromys_Run"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Flee": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Flee": [
+              "Audio_Animal_Pteromys_Run"
+            ],
+            "Flee_Disappear": [
+              "Audio_Animal_Pteromys_Run"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "GlideFlee": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "GlideFlee": [
+              "Audio_Animal_Pteromys_Glide"
+            ],
+            "GlideFlee_Disappear": [
+              "Audio_Animal_Pteromys_Glide"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Animal_Pteromys_Alert",
+              "Audio_Animal_Pteromys_Alert"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Glide_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Glide_BS": [
+              "Audio_Animal_Pteromys_Glide_BS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Glide_BSToGlide": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Glide_BSToGlide": [
+              "Audio_Animal_Pteromys_Glide"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ],
+          "ELDFMOLGLPO": true
+        },
+        "Glide": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Glide": [
+              "Audio_Animal_Pteromys_Glide"
+            ],
+            "GlideToAS": [
+              "Audio_Animal_Pteromys_Glide"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ],
+          "ELDFMOLGLPO": true
+        },
+        "Glide_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Glide_AS_Ditching": [
+              "Audio_Animal_Pteromys_Glide_AS"
+            ],
+            "Glide_AS_Landing": [
+              "Animal_Pteromys_Glide_AS_Landing",
+              "Audio_Animal_Pteromys_Glide_AS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "Land",
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "Land"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Animal_Pteromys_Die",
+              "Audio_Animal_Pteromys_Die"
+            ],
+            "Die_Flee": [
+              "Animal_Pteromys_Die_Flee",
+              "Audio_Animal_Pteromys_Run"
+            ],
+            "Die_GlideFlee": [
+              "Animal_Pteromys_Die_Flee",
+              "Audio_Animal_Pteromys_Glide"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Personality1": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality1": [
+              "Audio_Animal_Pteromys_Personality1"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnEnter": [
+            "Land",
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "Land"
+          ]
+        },
+        "Personality2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality2": [
+              "Audio_Animal_Pteromys_Personality2"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnEnter": [
+            "Land",
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "Land"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

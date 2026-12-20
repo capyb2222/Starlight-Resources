@@ -1,0 +1,828 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_Initialize",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_StateSwitch",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_SkillMonitor",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_SkillManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_SkillPosition_Manager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_DiveIn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_MainHead_NewRoundBlink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_DiveOut",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_Gnaw",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_WaterJet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_WaterImpulse",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_WaterBall",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_Alert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Eldritch_Minor_Alert_BulletManager",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "network": {
+      "resetHpOnSpawn": false,
+      "syncSkill": true
+    },
+    "profiling": {
+      "lodStrategy": "Best"
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 200.0,
+          "viewPanoramic": true,
+          "viewRange": 200.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 1.5,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 15.0
+      }
+    ],
+    "skills": {
+      "221": {
+        "castCondition": {
+          "pose": [
+            102,
+            201
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "initialCDUpperRange": 2.0,
+        "name": "Gnaw",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Gnaw"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "222": {
+        "castCondition": {
+          "pose": [
+            102,
+            201
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "initialCDUpperRange": 2.0,
+        "name": "Gnaw",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Gnaw"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "231": {
+        "castCondition": {
+          "pose": [
+            201
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "initialCDUpperRange": 1.0,
+        "name": "WaterJet",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SkillDiveOut",
+          "WaterJet"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "232": {
+        "castCondition": {
+          "pose": [
+            201
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "initialCDUpperRange": 1.0,
+        "name": "WaterJet",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SkillDiveOut",
+          "WaterJet"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "233": {
+        "castCondition": {
+          "pose": [
+            102,
+            201
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "initialCDUpperRange": 1.0,
+        "name": "WaterJet",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SkillDiveOut",
+          "WaterJet"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "241": {
+        "castCondition": {
+          "pose": [
+            102,
+            201,
+            202
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "initialCDUpperRange": 2.0,
+        "name": "WaterImpulse",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SkillDiveOut",
+          "WaterImpulse",
+          "SkillStandby",
+          "SkillDiveIn"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "242": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 12.0,
+        "name": "WaterImpulse",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "WaterImpulse",
+          "SkillStandby",
+          "SkillDiveIn"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "251": {
+        "castCondition": {
+          "pose": [
+            102,
+            201,
+            202
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "initialCDUpperRange": 2.0,
+        "name": "WaterBall",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SkillDiveOut",
+          "WaterBall",
+          "SkillStandby",
+          "SkillDiveIn"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "252": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.0,
+        "name": "WaterBall",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "WaterBall"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "0": [
+          241,
+          251
+        ],
+        "1": [
+          221,
+          231,
+          241,
+          251
+        ],
+        "2": [
+          231,
+          241,
+          251
+        ],
+        "3": [
+          221,
+          241,
+          251
+        ],
+        "4": [
+          221,
+          231,
+          251
+        ],
+        "5": [
+          221,
+          231,
+          241
+        ],
+        "6": [
+          222
+        ],
+        "7": [
+          233
+        ],
+        "8": [
+          242,
+          252
+        ]
+      },
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatEdgeDistance": 999.0,
+      "clearThreatTargetDistance": 999.0,
+      "clearThreatTimerByTargetOutOfZone": 999.0,
+      "resistTauntLevel": "Monster_TauntLevel_5",
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "AMBEGNKNHAK",
+        "condition": {
+          "pose": [
+            104
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "ANIEJLGBILJ": 0.0,
+          "HFFPNGLFAHB": 2,
+          "IMAACDJOIBC": 2.0,
+          "JGJLMCKLAPN": 30.5,
+          "BEKGBIJPMIP": 36.0,
+          "IDHILJJBJMC": 50.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "enableSelfAdapt": true,
+    "offset": {
+      "y": 1.5
+    },
+    "radiusOffset": 1.0,
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "cameraAdjustMap": {
+    "default": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "enterRadius": 150.0,
+      "enterShape": "CircleR150",
+      "exitRadius": 150.0,
+      "exitShape": "CircleR150",
+      "fov": 48.5,
+      "heightAdjust": 0.5,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 45.0,
+      "sphericalYUp": 30.0,
+      "zoom": 10.0
+    }
+  },
+  "combat": {
+    "beHit": {
+      "blendShake": {
+        "$type": "ConfigBeHitBlendShakeByAinmator",
+        "shakeFlagMap": [
+          {
+            "hitBoxNames": [
+              "BodyBox01",
+              "BodyBox02",
+              "BodyBox03",
+              "BodyBox04",
+              "BodyBox05",
+              "BodyBox06",
+              "BodyBox07",
+              "BodyBox08",
+              "BodyBox09"
+            ],
+            "shakeFlag": 0.33
+          },
+          {
+            "hitBoxNames": [
+              "BodyBox09",
+              "BodyBox10",
+              "BodyBox11"
+            ],
+            "shakeFlag": 0.66
+          },
+          {
+            "hitBoxNames": [
+              "BodyBox12",
+              "HeadBox"
+            ],
+            "shakeFlag": 1.0
+          }
+        ]
+      },
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Boss_Lv5"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieDisappearEffectDelay": 4.0,
+      "dieEndTime": 4.0,
+      "dieForceDisappearTime": 4.0,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 20000.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 10000.0,
+    "height": 50.0,
+    "mass": 10000.0,
+    "viewSize": 3.0,
+    "ALNEIFEIBAK": true,
+    "CEGGKBLICCM": true
+  },
+  "dither": {
+    "normalBetweenCamera": {
+      "detectDitherRange": 25.0
+    },
+    "showDitherDuration": 2.0
+  },
+  "globalValue": {
+    "serverGlobalValues": [
+      "SGV_Mini_Osial"
+    ]
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby"
+    ],
+    "maxPitchDegree": 360.0,
+    "maxYawDegree": 360.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 101,
+      "initialPoseParams": {
+        "boolParams": {
+          "UnderWater": "false"
+        }
+      }
+    },
+    "PowerOff": {
+      "initialPoseID": 102,
+      "initialPoseParams": {
+        "boolParams": {
+          "UnderWater": "true"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 211
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 221
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 231
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 241
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 251
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "moveOnWater": true,
+    "moveOnWaterDepth": 20.77,
+    "positionModifyState": "None",
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "specialPoint": {
+    "bulletAim": "AimPoint",
+    "elementAbsorb": "RootNode",
+    "elementDrop": "RootNode",
+    "elementPendant": "",
+    "hitPoints": [
+      "SelectedPoint1",
+      "SelectedPoint2",
+      "SelectedPoint3",
+      "SelectedPoint4",
+      "SelectedPoint5",
+      "SelectedPoint6"
+    ],
+    "selectedPoints": [
+      "SelectedPoint1",
+      "SelectedPoint2",
+      "SelectedPoint3",
+      "SelectedPoint4",
+      "SelectedPoint5",
+      "SelectedPoint6"
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "UnderWater": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Moving": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Moving": []
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DieMain": [
+              "Monster_Eldritch_Minor_DieMain",
+              "Audio_Monster_Eldritch_Minor_Die"
+            ],
+            "DieSub": [
+              "Monster_Eldritch_Minor_DieSub",
+              "Audio_Monster_Eldritch_Minor_Die"
+            ]
+          }
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AlertL": [
+              "Monster_Eldritch_Minor_AlertL"
+            ],
+            "AlertM": [
+              "Monster_Eldritch_Minor_AlertM"
+            ],
+            "AlertR": [
+              "Monster_Eldritch_Minor_AlertR"
+            ],
+            "AlertUnderWater": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "DiveIn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DiveIn": [
+              "Monster_Eldritch_Minor_DiveIn",
+              "Audio_Monster_Eldritch_Minor_DiveIn"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "DiveOut": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DiveOut": [
+              "Monster_Eldritch_Minor_DiveOut",
+              "Audio_Monster_Eldritch_Minor_DiveOut"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SkillDiveIn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SkillDiveIn": [
+              "Monster_Eldritch_Minor_DiveIn",
+              "Audio_Monster_Eldritch_Minor_DiveIn"
+            ],
+            "SkillDiveInAS": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SkillDiveOut": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SkillDiveOut": [
+              "Monster_Eldritch_Minor_DiveOut",
+              "Audio_Monster_Eldritch_Minor_DiveOut"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SkillStandby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SkillStandby": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Gnaw": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Gnaw_DiveOut": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_DiveOut"
+            ],
+            "Gnaw_BS": [],
+            "Gnaw_Attack": [
+              "Monster_Eldritch_Minor_Gnaw_Attack",
+              "Audio_Monster_Eldritch_Minor_Gnaw_Attack"
+            ],
+            "Gnaw_OnBoard01": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_OnBoard"
+            ],
+            "Gnaw_OnBoard02": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_OnBoard"
+            ],
+            "Gnaw_OnBoard01_Fast": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_OnBoard"
+            ],
+            "Gnaw_OnBoard02_Fast": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_OnBoard"
+            ],
+            "Gnaw_AS": [
+              "Audio_Monster_Eldritch_Minor_DiveIn"
+            ],
+            "Gnaw_UnderWater": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WaterJet": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WaterJet_Move": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_WaterJet"
+            ],
+            "WaterJet_Laser": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_WaterJet"
+            ],
+            "WaterJet_AS": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_WaterJet"
+            ],
+            "WaterJet_DiveIn": [
+              "Audio_Monster_Eldritch_Minor_Gnaw_WaterJet"
+            ],
+            "WaterJet_UnderWater": []
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WaterImpulse": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WaterImpulse": [
+              "Monster_Eldritch_Minor_WaterImpulse",
+              "Audio_Monster_Eldritch_Minor_Gnaw_WaterImpulse"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WaterBall": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WaterBall": [
+              "Monster_Eldritch_Minor_WaterBall",
+              "Audio_Monster_Eldritch_Minor_Gnaw_WaterBall"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

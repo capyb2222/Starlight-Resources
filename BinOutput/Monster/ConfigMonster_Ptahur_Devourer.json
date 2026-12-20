@@ -1,0 +1,2690 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_StateManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_Transition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_ScaleManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_RigidbodyManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_RockBreakerManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTargetManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_WaterPoint01_SetActive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_WaterPoint01_Deactive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_WaterPoint02_SetActive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_WaterPoint02_Deactive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_Body_SetActive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_Body_Deactive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_Rise_SetActive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_Rise_Deactive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_Fall_SetActive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_LockTarget_Fall_Deactive",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_SelectNodeState_SetToIdle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_SelectNodeState_SetToRise",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_SelectNodeState_SetToFall",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_SelectNodeState_SetToRiseAndFall",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_SelectNodeState_SetToWideRangeAttack_01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_SelectNodeState_SetToWideRangeAttack_02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_CameraStateController",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToAlert01Position",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToAlert02Position",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToCenter",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToDevourPosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToWanderPosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToRisePosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToFallPosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToBackFirePosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToFaintPosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToWideRangeAttackPosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToIceBreakerPosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToRiseAndFallPosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BlinkToIceBreaker_RiseEndPosition",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_SkillDimensionGateManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_DimensionGate_ToBS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_DimensionGate_ToLoop",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_DimensionGate_ToAS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_SummonClear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_EnterDevour",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_IceBreakerEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_BackFireEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_WideRangeAttackEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_Summon_Test",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_Faint_End",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_Rise_TriggerMultibullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_Fall_TriggerMultibullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_RetriggerSkillCD",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_RiseAndFallEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_RiseEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Ptahur_Devourer_FallEffect",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "enable": false
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        1,
+        101,
+        102,
+        201,
+        202,
+        301
+      ]
+    },
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "network": {
+      "resetHpOnSpawn": false,
+      "syncSkill": true
+    },
+    "profiling": {
+      "lodStrategy": "Best"
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 9999.0
+        }
+      }
+    },
+    "skillGCD": 0.0,
+    "skills": {
+      "1": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 99999.0,
+        "cdUpperRange": 99999.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "WideRangeAttack",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TransitionBS",
+          "TransitionAS",
+          "RiseAndFall"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "1011": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101,
+            201,
+            202
+          ]
+        },
+        "cd": 40.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 20.0,
+        "initialCDUpperRange": 1.0,
+        "name": "I-R-W",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TransitionBS",
+          "TransitionAS",
+          "Rise",
+          "Fall",
+          "WideRangeAttack",
+          "BackFire"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1012": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101,
+            201,
+            202
+          ]
+        },
+        "cd": 40.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 20.0,
+        "initialCDUpperRange": 1.0,
+        "name": "R-B-W",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TransitionBS",
+          "TransitionAS",
+          "Rise",
+          "Fall",
+          "WideRangeAttack",
+          "BackFire"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1013": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101,
+            201,
+            202
+          ]
+        },
+        "cd": 40.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 40.0,
+        "initialCDUpperRange": 1.0,
+        "name": "R-B-W",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TransitionBS",
+          "TransitionAS",
+          "RiseAndFall"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1014": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101,
+            201,
+            202
+          ]
+        },
+        "cd": 40.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 40.0,
+        "initialCDUpperRange": 1.0,
+        "name": "R-B-W",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TransitionBS",
+          "TransitionAS",
+          "IceBreaker",
+          "IceBreaker_RiseEnd"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 40.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 40.0,
+        "name": "Devour",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TransitionBS",
+          "TransitionAS",
+          "Devour"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            301
+          ]
+        },
+        "cd": 24.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 24.0,
+        "name": "Faint_AS",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TransitionBS",
+          "TransitionAS",
+          "Faint"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatTargetDistance": 9999.0,
+      "resistTauntLevel": "Monster_TauntLevel_5",
+      "PCFOPJDNJFA": true,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "OBENIEKONGJ": "DevourPoint"
+    }
+  },
+  "audio": {
+    "destroyEvent": {
+      "text": "Reset_Ptahur_LimitInstances_01"
+    },
+    "disableEvent": {
+      "text": "Reset_Ptahur_LimitInstances_01"
+    },
+    "enableEvent": {
+      "text": "Set_Ptahur_LimitInstances_01"
+    },
+    "overrideEmitterName": "",
+    "randomVariantSwitchGroup": {
+      "text": ""
+    },
+    "randomVariantSwitchValues": [
+      {
+        "text": ""
+      }
+    ]
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offsetType": "Character",
+    "radiusOffset": 0.35,
+    "showHPBar": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "cameraAdjustMap": {
+    "default": {
+      "autoTurnEndMax": 0.0,
+      "autoTurnEndMin": 0.0,
+      "autoTurnStartMax": 0.0,
+      "autoTurnStartMin": 0.0,
+      "enterShape": "CircleR2000",
+      "exitShape": "CircleR2000",
+      "fov": 45.0,
+      "heightAdjust": 0.3,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 99.0,
+      "sphericalYUp": 79.0,
+      "zoom": 10.0,
+      "ICJHDLCCHPN": 1.0,
+      "LIMKBNGMBFK": 14,
+      "PGBCPIHCPAH": true
+    },
+    "RangedAttack": {
+      "autoTurnEndMax": 0.0,
+      "autoTurnEndMin": 0.0,
+      "autoTurnStartMax": 0.0,
+      "autoTurnStartMin": 0.0,
+      "enterShape": "CircleR2000",
+      "exitShape": "CircleR2000",
+      "fov": 45.0,
+      "heightAdjust": 5.5,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 99.0,
+      "sphericalYUp": 79.0,
+      "zoom": 24.0,
+      "ICJHDLCCHPN": 1.0,
+      "PGBCPIHCPAH": true
+    },
+    "NoLockSkill": {
+      "autoTurnEndMax": 0.0,
+      "autoTurnEndMin": 0.0,
+      "autoTurnStartMax": 0.0,
+      "autoTurnStartMin": 0.0,
+      "enterShape": "CircleR2000",
+      "exitShape": "CircleR2000",
+      "fov": 45.0,
+      "heightAdjust": 1.2,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 99.0,
+      "sphericalYUp": 79.0,
+      "zoom": 16.0,
+      "ICJHDLCCHPN": 1.0,
+      "LIMKBNGMBFK": 14,
+      "PGBCPIHCPAH": true
+    },
+    "Devour": {
+      "$type": "ConfigContinuesLockCameraV2",
+      "enemyPosTolerateRange": 2.0,
+      "enemyWeight": 0.3,
+      "enterShape": "CircleR2000",
+      "exitShape": "CircleR2000",
+      "forwardAdjustMinSpeed": 15.0,
+      "forwardMaxAngle": 5.0,
+      "forwardMaxAngleExtra": 20.0,
+      "fov": 45.0,
+      "heightAdjust": 1.5,
+      "lockPoint": "DevourPoint",
+      "priority": 1.0,
+      "sphericalY": 6.0,
+      "DDIGHBHHOBE": 14.0,
+      "DNCBMHHOGKP": 14.0,
+      "LIMKBNGMBFK": 14,
+      "DEKNDHFCJLN": true
+    },
+    "LockSkill": {
+      "$type": "ConfigContinuesLockCameraV2",
+      "enemyPosTolerateRange": 2.0,
+      "enemyWeight": 0.001,
+      "enterShape": "CircleR2000",
+      "exitShape": "CircleR2000",
+      "forwardAdjustMinSpeed": 15.0,
+      "forwardMaxAngle": 5.0,
+      "forwardMaxAngleExtra": 20.0,
+      "fov": 45.0,
+      "heightAdjust": 1.2,
+      "lockPoint": "DevourPoint",
+      "priority": 1.0,
+      "ELEBJOAELCC": 2.0,
+      "LIMKBNGMBFK": 14,
+      "DDIGHBHHOBE": 16.0,
+      "DNCBMHHOGKP": 16.0,
+      "CLGLCJPPNIK": true,
+      "DEKNDHFCJLN": true
+    },
+    "TempZoomOut01": {
+      "autoTurnEndMax": 0.0,
+      "autoTurnEndMin": 0.0,
+      "autoTurnStartMax": 0.0,
+      "autoTurnStartMin": 0.0,
+      "enterShape": "CircleR2000",
+      "exitShape": "CircleR2000",
+      "fov": 45.0,
+      "heightAdjust": 2.5,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 99.0,
+      "sphericalYUp": 79.0,
+      "zoom": 20.0
+    }
+  },
+  "combat": {
+    "animEvents": {
+      "RiseAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Ptahur_Devourer_RiseAttack",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "retreatType": "ByHitDirection",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 10.0,
+          "radius": 15.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "FallAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Ptahur_Devourer_FallAttack",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "retreatType": "ByHitDirection",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 10.0,
+          "radius": 15.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RiseAndFallAtk_Rise": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "retreatType": "ByHitDirection",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -49.8,
+              "y": 0.0,
+              "z": -3.3
+            }
+          },
+          "height": 16.0,
+          "radius": 16.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RiseAndFallAtk_Fall": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "retreatType": "ByHitDirection",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -14.94,
+              "y": 0.0,
+              "z": -3.5
+            }
+          },
+          "height": 16.0,
+          "radius": 16.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreakerAtk01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "retreatType": "ByHitDirection",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -27.4,
+              "y": 0.0,
+              "z": 2.65
+            }
+          },
+          "height": 10.0,
+          "radius": 15.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreakerAtk02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "retreatType": "ByHitDirection",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 21.5,
+              "y": 0.0,
+              "z": -1.6
+            }
+          },
+          "height": 10.0,
+          "radius": 15.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -66.5
+              }
+            },
+            "offset": {
+              "x": -18.0,
+              "y": 3.0,
+              "z": -5.8
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 66.5
+              }
+            },
+            "offset": {
+              "x": -17.7,
+              "y": 3.0,
+              "z": 6.7
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk03": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -90.0
+              }
+            },
+            "offset": {
+              "x": -28.0,
+              "y": 3.0,
+              "z": -9.0
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk04": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 90.0
+              }
+            },
+            "offset": {
+              "x": -28.0,
+              "y": 3.0,
+              "z": 10.0
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk05": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -116.0
+              }
+            },
+            "offset": {
+              "x": -36.5,
+              "y": 3.0,
+              "z": -7.3
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk06": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 116.0
+              }
+            },
+            "offset": {
+              "x": -36.8,
+              "y": 3.0,
+              "z": 8.3
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk07": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -66.5
+              }
+            },
+            "offset": {
+              "x": 33.5,
+              "y": 3.0,
+              "z": -6.5
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk08": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 66.5
+              }
+            },
+            "offset": {
+              "x": 31.5,
+              "y": 3.0,
+              "z": 6.5
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk09": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -90.0
+              }
+            },
+            "offset": {
+              "x": 21.0,
+              "y": 3.0,
+              "z": -9.0
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk10": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 90.0
+              }
+            },
+            "offset": {
+              "x": 21.0,
+              "y": 3.0,
+              "z": 9.0
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk11": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -116.0
+              }
+            },
+            "offset": {
+              "x": 10.0,
+              "y": 3.0,
+              "z": -7.0
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "IceBreaker_AfterAtk12": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 116.0
+              }
+            },
+            "offset": {
+              "x": 11.0,
+              "y": 3.0,
+              "z": 7.0
+            }
+          },
+          "size": {
+            "x": 32.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RiseAndFall_AfterAtk01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 65.0
+              }
+            },
+            "offset": {
+              "x": 2.91,
+              "y": 3.0,
+              "z": -3.82
+            }
+          },
+          "size": {
+            "x": 28.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RiseAndFall_AfterAtk02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -69.05
+              }
+            },
+            "offset": {
+              "x": 0.84,
+              "y": 3.0,
+              "z": -13.57
+            }
+          },
+          "size": {
+            "x": 28.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RiseAndFall_AfterAtk03": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 89.27
+              }
+            },
+            "offset": {
+              "x": -14.7,
+              "y": 3.0,
+              "z": 0.76
+            }
+          },
+          "size": {
+            "x": 28.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RiseAndFall_AfterAtk04": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -90.552
+              }
+            },
+            "offset": {
+              "x": -14.03,
+              "y": 3.0,
+              "z": -14.49
+            }
+          },
+          "size": {
+            "x": 28.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RiseAndFall_AfterAtk05": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": 108.305
+              }
+            },
+            "offset": {
+              "x": -29.01,
+              "y": 3.0,
+              "z": 0.57
+            }
+          },
+          "size": {
+            "x": 28.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "RiseAndFall_AfterAtk06": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "rangeAttenuation": 0.0
+            },
+            "shakeDir": {
+              "y": 2.0
+            },
+            "shakeDistance": 80.0,
+            "shakeRange": 1.0,
+            "shakeTime": 2.0,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffsetCorrect": {
+                "y": -114.798
+              }
+            },
+            "offset": {
+              "x": -28.23,
+              "y": 3.0,
+              "z": -13.6
+            }
+          },
+          "size": {
+            "x": 28.0,
+            "y": 10.0,
+            "z": 10.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "blendShake": {
+        "$type": "ConfigBeHitBlendShakeByAinmator",
+        "shakeFlagMap": [
+          {
+            "hitBoxNames": [
+              "HitBox_ColliderNode01_L"
+            ],
+            "shakeFlag": 0.1
+          },
+          {
+            "hitBoxNames": [
+              "HitBox_ColliderNode01_R"
+            ],
+            "shakeFlag": 0.2
+          },
+          {
+            "hitBoxNames": [
+              "HitBox_ColliderNode02_L"
+            ],
+            "shakeFlag": 0.3
+          },
+          {
+            "hitBoxNames": [
+              "HitBox_ColliderNode02_R"
+            ],
+            "shakeFlag": 0.4
+          },
+          {
+            "hitBoxNames": [
+              "HitBox_ColliderNode03_L"
+            ],
+            "shakeFlag": 0.5
+          },
+          {
+            "hitBoxNames": [
+              "HitBox_ColliderNode03_R"
+            ],
+            "shakeFlag": 0.6
+          },
+          {
+            "hitBoxNames": [
+              "HitBox_ColliderNode04_M"
+            ],
+            "shakeFlag": 0.7
+          }
+        ]
+      },
+      "hitBloodEffect": "",
+      "OCGJBIGENPK": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Boss_Lv5"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 3.0,
+      "dieForceDisappearTime": 3.01,
+      "fallWhenAirDie": false,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 20000.0
+    },
+    "summon": {
+      "summonTags": [
+        {
+          "copyOwnerThreatList": true,
+          "name": "Ptahur_Phantom",
+          "summonTag": 29090201,
+          "PJCOIOJCBJB": true
+        },
+        {
+          "copyOwnerThreatList": true,
+          "maxNum": 2,
+          "name": "Ptahur_Phantom",
+          "summonTag": 29090301,
+          "PJCOIOJCBJB": true
+        },
+        {
+          "copyOwnerThreatList": true,
+          "maxNum": 2,
+          "name": "Ptahur_Phantom",
+          "summonTag": 29090302,
+          "PJCOIOJCBJB": true
+        },
+        {
+          "copyOwnerThreatList": true,
+          "maxNum": 3,
+          "name": "Ptahur_Phantom",
+          "summonTag": 29090303,
+          "PJCOIOJCBJB": true
+        }
+      ]
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh01"
+    },
+    "height": 2.5,
+    "mass": 100000000.0,
+    "meshEffectNodeList": [
+      {
+        "attachMeshName": "EffectMesh01",
+        "followTargetPath": "Bone_ChestScale01_M"
+      },
+      {
+        "attachMeshName": "EffectMesh02",
+        "followTargetPath": "Bone_SpineScale07_M"
+      },
+      {
+        "attachMeshName": "EffectMesh03",
+        "followTargetPath": "Bone_SpineScale08_M"
+      }
+    ],
+    "muteElementStickUI": true,
+    "viewSize": 1.5,
+    "AOKPAJABCKP": true,
+    "CEGGKBLICCM": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "normalBetweenCamera": {
+      "detectDitherRange": 100.0
+    },
+    "showDitherDuration": 1.0,
+    "LMBNMHBEAKA": 0.3,
+    "JBEPOIIGGEA": [
+      "LockablePoint_WaterTouchPoint01_M",
+      "LockablePoint_WaterTouchPoint02_M",
+      "LockablePoint_WaterTouchPoint03_M",
+      "HitBox_ColliderNode01_L",
+      "HitBox_ColliderNode01_R",
+      "HitBox_ColliderNode03_L",
+      "HitBox_ColliderNode03_R",
+      "HitBox_ColliderNode02_L",
+      "HitBox_ColliderNode02_R"
+    ]
+  },
+  "globalValue": {
+    "serverGlobalValues": [
+      "SGV_DungeonDifficulty",
+      "SGV_EnterDevour_Count"
+    ]
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 104
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 105
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 106
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 107
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 108
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 109
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 110
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 1
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 266,
+      "keyID": 1011
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 267,
+      "keyID": 1012
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 268,
+      "keyID": 1013
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 269,
+      "keyID": 1014
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "airFacingMove": "AirBlend",
+    "destroyRockWhenInit": true,
+    "facingMove": "AirBlend",
+    "handleCombatTaskImmediately": true,
+    "moveOnWater": true,
+    "positionModifyExtra": true,
+    "raycasts": [
+      {
+        "raycastLength": 5.0,
+        "startPoint": ""
+      }
+    ],
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatType",
+        "RetreatAirType"
+      ]
+    },
+    "yawSpeedRatio": 2.0,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "specialPoint": {
+    "bulletAim": "SelectNode_Spine01_M",
+    "elementAbsorb": "RootNode",
+    "elementDrop": "RootNode",
+    "elementPendant": "",
+    "hitPoints": [
+      "SelectNode_Spine01_M",
+      "SelectNode_Spine02_M",
+      "SelectNode_Spine03_M",
+      "SelectNode_Spine04_M",
+      "SelectNode_Spine05_M",
+      "SelectNode_Spine06_M",
+      "SelectNode_Spine07_M",
+      "SelectNode_Spine08_M",
+      "SelectNode_Chest01_M",
+      "SelectNode_Head01_M",
+      "SelectNode_Neck01_M",
+      "SelectNode_Feet01_L",
+      "SelectNode_Feet01_R",
+      "SelectNode_ForeArm01_L",
+      "SelectNode_ForeArm01_R",
+      "Fx_ChestNode",
+      "SelectNode_Rise_01",
+      "SelectNode_Fall_01",
+      "SelectNode_RiseAndFall_01",
+      "SelectNode_WideRangeAttack_01",
+      "SelectNode_WideRangeAttack_02"
+    ],
+    "ignoreTransform": true,
+    "selectedPointRadius": 8.5,
+    "selectedPoints": [
+      "SelectNode_Spine01_M",
+      "SelectNode_Spine02_M",
+      "SelectNode_Spine03_M",
+      "SelectNode_Spine04_M",
+      "SelectNode_Spine05_M",
+      "SelectNode_Spine06_M",
+      "SelectNode_Spine07_M",
+      "SelectNode_Spine08_M",
+      "SelectNode_Chest01_M",
+      "SelectNode_Head01_M",
+      "SelectNode_Neck01_M",
+      "Fx_ChestNode",
+      "SelectNode_Feet01_L",
+      "SelectNode_Feet01_R",
+      "SelectNode_ForeArm01_L",
+      "SelectNode_ForeArm01_R",
+      "SelectNode_Rise_01",
+      "SelectNode_Fall_01",
+      "SelectNode_RiseAndFall_01",
+      "SelectNode_WideRangeAttack_01",
+      "SelectNode_WideRangeAttack_02"
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "TransitionBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TransitionBS": [
+              "Monster_Ptahur_Devourer_TransitionBS"
+            ],
+            "TransitionBS_Rise": [
+              "Monster_Ptahur_Devourer_TransitionBS"
+            ],
+            "TransitionBS_Fall": [
+              "Monster_Ptahur_Devourer_TransitionBS"
+            ],
+            "TransitionBS_BackFire": [
+              "Monster_Ptahur_Devourer_TransitionBS"
+            ],
+            "TransitionBS_IceBreaker": [
+              "Monster_Ptahur_Devourer_TransitionBS"
+            ],
+            "TransitionBS_WideRangeAttack": [
+              "Monster_Ptahur_Devourer_TransitionBS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "Transition_Blink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Transition_Blink": [
+              "Monster_Ptahur_Devourer_Transition_Blink"
+            ]
+          },
+          "canDoSkill": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "TransitionAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TransitionAS": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Alert01_Blink": [
+              "Monster_Ptahur_Devourer_Alert01_Blink"
+            ],
+            "Alert01": [
+              "Audio_Monster_Ptahur_Devourer_01_Alert01"
+            ],
+            "Alert02_Blink": [
+              "Monster_Ptahur_Devourer_Alert02_Blink"
+            ],
+            "Alert02": [
+              "Monster_Ptahur_Devourer_RiseAndFall",
+              "Audio_Monster_Ptahur_Devourer_01_Alert02"
+            ]
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "Summon": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Summon": [
+              "Monster_Ptahur_Devourer_Summon",
+              "Monster_Ptahur_Devourer_SummonClear"
+            ],
+            "Summon_02": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "Devour": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Devour_Blink": [
+              "Monster_Ptahur_Devourer_Devour_Blink"
+            ],
+            "Devour": [
+              "Monster_Ptahur_Devourer_Devour",
+              "Audio_Monster_Ptahur_Devourer_Devour"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "IceBreaker_RiseEnd": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "IceBreaker_RiseEnd_Blink": [
+              "Monster_Ptahur_Devourer_IceBreaker_RiseEnd_Blink"
+            ],
+            "IceBreaker_RiseEnd": [
+              "Monster_Ptahur_Devourer_IceBreaker_RiseEnd",
+              "Audio_Monster_Ptahur_Devourer_01_IceBreaker_RiseEnd"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "Rise": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Rise_Blink": [],
+            "Rise_BS": [
+              "Monster_Ptahur_Devourer_Rise_BS"
+            ],
+            "Rise_P1": [
+              "Monster_Ptahur_Devourer_Rise_P1",
+              "Audio_Monster_Ptahur_Devourer_01_Rise_P1"
+            ],
+            "Rise_P2": [
+              "Monster_Ptahur_Devourer_Rise_P2",
+              "Audio_Monster_Ptahur_Devourer_01_Rise_P2"
+            ],
+            "Rise_P3": [
+              "Monster_Ptahur_Devourer_Rise_P3",
+              "Audio_Monster_Ptahur_Devourer_01_Rise_P3"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "Fall": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Fall_Blink": [
+              "Monster_Ptahur_Devourer_Fall_Blink"
+            ],
+            "Fall_BS": [
+              "Monster_Ptahur_Devourer_Fall_BS"
+            ],
+            "Fall_P1": [
+              "Monster_Ptahur_Devourer_Fall_P1",
+              "Audio_Monster_Ptahur_Devourer_01_Fall_P1"
+            ],
+            "Fall_P2": [
+              "Monster_Ptahur_Devourer_Fall_P2",
+              "Audio_Monster_Ptahur_Devourer_01_Fall_P2"
+            ],
+            "Fall_P3": [
+              "Monster_Ptahur_Devourer_Fall_P3",
+              "Audio_Monster_Ptahur_Devourer_01_Fall_P3"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "RiseAndFall": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "RiseAndFall_Blink": [
+              "Monster_Ptahur_Devourer_RiseAndFall_Blink"
+            ],
+            "RiseAndFall": [
+              "Monster_Ptahur_Devourer_RiseAndFall",
+              "Audio_Monster_Ptahur_Devourer_01_Alert02"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "BackFire": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "BackFire_Blink": [
+              "Monster_Ptahur_Devourer_BackFire_Blink"
+            ],
+            "BackFire": [
+              "Monster_Ptahur_Devourer_BackFire",
+              "Audio_Monster_Ptahur_Devourer_01_BackFire"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ],
+          "DBFDHOJIDNG": true
+        },
+        "WideRangeAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "WideRangeAttack_Blink": [
+              "Monster_Ptahur_Devourer_WideRangeAttack_Blink"
+            ],
+            "WideRangeAttack": [
+              "Monster_Ptahur_Devourer_WideRangeAttack",
+              "Audio_Monster_Ptahur_Devourer_01_WideRangeAttack"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ],
+          "DBFDHOJIDNG": true
+        },
+        "IceBreaker": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "IceBreaker_Blink": [
+              "Monster_Ptahur_Devourer_IceBreaker_Blink"
+            ],
+            "IceBreaker": [
+              "Monster_Ptahur_Devourer_IceBreaker",
+              "Audio_Monster_Ptahur_Devourer_01_IceBreaker"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ],
+          "DBFDHOJIDNG": true
+        },
+        "Faint": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Faint_BS": [
+              "Monster_Ptahur_Devourer_Faint_BS",
+              "Audio_Monster_Ptahur_Devourer_Faint_BS"
+            ],
+            "Faint_BS02": [
+              "Monster_Ptahur_Devourer_Faint_BS02"
+            ],
+            "Faint_AS": [
+              "Monster_Ptahur_Devourer_Faint_AS",
+              "Audio_Monster_Ptahur_Devourer_01_Faint_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        },
+        "Faint_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Faint_Loop": [
+              "Audio_Monster_Ptahur_Devourer_Faint"
+            ]
+          },
+          "canDoSkill": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ShakeTrigger",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

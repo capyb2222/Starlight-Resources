@@ -1,0 +1,62 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Thoarder_Elder_Standard_Hildegard_ExoSkeleton_Born",
+      "abilityOverride": ""
+    }
+  ],
+  "billboard": {
+    "attachPoint": "BillboardAttach",
+    "radiusOffset": 1.0
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "property": {
+      "attack": 10.0,
+      "defense": 999999.0,
+      "endureType": "Monster_Boss_Other",
+      "hp": 999999.0,
+      "isGhostToAllied": true,
+      "isInvincible": true,
+      "isLockHP": true,
+      "useCreatorProperty": true
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachBox"
+    },
+    "mass": 10000.0,
+    "useGrassDisplacement": true,
+    "AOKPAJABCKP": true,
+    "BOJBBKONLNM": true,
+    "DAMANPPAINJ": true
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "ONCCKHLIFOE": ""
+  },
+  "specialPoint": {
+    "bulletAim": "BulletAim",
+    "elementAbsorb": "RootNode",
+    "elementDrop": "RootNode",
+    "elementPendant": ""
+  },
+  "EKOIGEJIPBI": ""
+}

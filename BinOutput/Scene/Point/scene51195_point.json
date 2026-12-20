@@ -1,0 +1,18 @@
+{
+  "points": {
+    "1": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 99,
+      "gadgetId": 70110007,
+      "portalShape": "",
+      "pos": {
+        "x": 220.16,
+        "y": -6.492197E-17,
+        "z": 292.3825
+      },
+      "type": "TOWER"
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

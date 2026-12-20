@@ -1,0 +1,249 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "dungeonIds": [
+        1131
+      ],
+      "dungeonQuestConditionList": {},
+      "gadgetId": 70350085,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "portalShape": "",
+      "pos": {
+        "x": 25.91043,
+        "y": 2.343,
+        "z": -19.46446
+      },
+      "removeEntityIfLocked": true,
+      "rot": {
+        "y": 90.0
+      },
+      "size": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "titleTextID": "UI_DUNGEON_ENTRY_560",
+      "tranPos": {
+        "x": 25.910433,
+        "y": 2.343,
+        "z": -19.46446
+      },
+      "tranRot": {
+        "y": -90.0
+      }
+    },
+    "2": {
+      "$type": "DungeonExit",
+      "alias": "",
+      "entryPointId": 1,
+      "gadgetId": 70350085,
+      "pos": {
+        "x": 15.4465,
+        "y": 2.343,
+        "z": -20.28571
+      },
+      "rot": {
+        "y": 87.9383
+      },
+      "tranPos": {
+        "x": 15.4465,
+        "y": 2.343,
+        "z": -20.28571
+      },
+      "tranRot": {
+        "y": 87.9383
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "dungeonIds": [
+        1132
+      ],
+      "dungeonQuestConditionList": {},
+      "forbidSimpleUnlock": true,
+      "gadgetId": 70350085,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "portalShape": "",
+      "pos": {
+        "x": -22.08754,
+        "y": 8.968099,
+        "z": -35.64405
+      },
+      "rot": {
+        "y": 329.1331
+      },
+      "size": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "titleTextID": "UI_DUNGEON_ENTRY_561",
+      "tranPos": {
+        "x": -22.194414,
+        "y": 8.968099,
+        "z": -35.718105
+      },
+      "tranRot": {
+        "y": 329.133
+      }
+    },
+    "4": {
+      "$type": "DungeonExit",
+      "alias": "",
+      "entryPointId": 3,
+      "gadgetId": 70350085,
+      "pos": {
+        "x": -26.52116,
+        "y": 9.060978,
+        "z": -28.06766
+      },
+      "rot": {
+        "y": 143.7529
+      },
+      "tranPos": {
+        "x": -26.52116,
+        "y": 9.060978,
+        "z": -28.06766
+      },
+      "tranRot": {
+        "y": 143.7529
+      },
+      "unlocked": true
+    },
+    "5": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "dungeonIds": [
+        1133
+      ],
+      "dungeonQuestConditionList": {},
+      "forbidSimpleUnlock": true,
+      "gadgetId": 70350085,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "portalShape": "",
+      "pos": {
+        "x": 25.90046,
+        "y": 2.343,
+        "z": 2.048853
+      },
+      "size": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "titleTextID": "UI_DUNGEON_ENTRY_562",
+      "tranPos": {
+        "x": 25.322994,
+        "y": 2.343,
+        "z": 1.8655832
+      },
+      "tranRot": {
+        "y": 275.4217
+      }
+    },
+    "6": {
+      "$type": "DungeonExit",
+      "alias": "",
+      "entryPointId": 5,
+      "gadgetId": 70350085,
+      "pos": {
+        "x": 16.12756,
+        "y": 2.517097,
+        "z": 0.6769835
+      },
+      "rot": {
+        "y": 80.4337
+      },
+      "tranPos": {
+        "x": 16.12756,
+        "y": 2.517097,
+        "z": 0.6769835
+      },
+      "tranRot": {
+        "y": 80.4337
+      },
+      "unlocked": true
+    },
+    "7": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "dungeonEntryType": "RogueDiary",
+      "dungeonIds": [
+        7601,
+        7602,
+        7603,
+        7604,
+        7605,
+        7606,
+        7607,
+        7608,
+        7609,
+        7610,
+        7611,
+        7612,
+        7613,
+        7614,
+        7615,
+        7616,
+        7617,
+        7618
+      ],
+      "dungeonQuestConditionList": {},
+      "gadgetId": 70360001,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "mapVisibility": "OnUnlocked",
+      "portalShape": "",
+      "pos": {
+        "x": 1.829195,
+        "y": 5.532074,
+        "z": -46.70882
+      },
+      "removeEntityIfLocked": true,
+      "rot": {
+        "y": 251.7685
+      },
+      "size": {
+        "x": 3.0,
+        "y": 3.0,
+        "z": 3.0
+      },
+      "titleTextID": "UI_ACTIVITY_ROGUEDIARY_DUNGEONENTRY",
+      "tranPos": {
+        "x": 1.2446115,
+        "y": 5.5320745,
+        "z": -46.92095
+      },
+      "tranRot": {
+        "y": 251.76826
+      }
+    },
+    "8": {
+      "$type": "PersonalSceneJumpPoint",
+      "alias": "",
+      "closeTime": 24.0,
+      "gadgetId": 70010002,
+      "pos": {
+        "x": 1.772197,
+        "y": 5.674504,
+        "z": -49.64374
+      },
+      "titleTextID": "",
+      "tranPos": {
+        "x": 360.2259,
+        "y": 48.25738,
+        "z": 1355.577
+      },
+      "tranSceneId": 6,
+      "triggerSize": {
+        "x": 3.0,
+        "y": 3.0,
+        "z": 3.0
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

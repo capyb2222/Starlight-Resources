@@ -1,0 +1,97 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 8782.243,
+        "y": 87.24925,
+        "z": 8494.723
+      },
+      "rot": {
+        "y": 302.7298
+      },
+      "tranPos": {
+        "x": 8782.0,
+        "y": 87.75,
+        "z": 8494.0
+      },
+      "tranRot": {
+        "y": 302.7298
+      },
+      "unlocked": true
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 8692.443,
+        "y": 150.1178,
+        "z": 8551.134
+      },
+      "rot": {
+        "y": 302.5308
+      },
+      "tranPos": {
+        "x": 8692.443,
+        "y": 150.8678,
+        "z": 8551.134
+      },
+      "tranRot": {
+        "y": 302.5308
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 8754.862,
+        "y": 134.813,
+        "z": 8622.637
+      },
+      "rot": {
+        "y": 331.7464
+      },
+      "tranPos": {
+        "x": 8754.862,
+        "y": 135.563,
+        "z": 8622.637
+      },
+      "tranRot": {
+        "y": 331.7464
+      },
+      "unlocked": true
+    },
+    "4": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 8745.981,
+        "y": 132.5493,
+        "z": 8690.806
+      },
+      "rot": {
+        "y": 336.0566
+      },
+      "tranPos": {
+        "x": 8745.981,
+        "y": 133.2993,
+        "z": 8690.806
+      },
+      "tranRot": {
+        "y": 336.0566
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

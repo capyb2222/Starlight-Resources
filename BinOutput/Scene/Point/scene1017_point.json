@@ -1,0 +1,146 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -98.82579,
+        "y": -6.619677,
+        "z": 21.49289
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 50.0,
+        "length": 600.0,
+        "useHeight": true,
+        "width": 600.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": -66.5836,
+        "y": 126.4652,
+        "z": 74.64559
+      },
+      "rot": {
+        "y": 104.379
+      },
+      "size": {
+        "x": 6.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "unlocked": true
+    },
+    "2": {
+      "$type": "DungeonSlipRevivePoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -130.0146,
+        "y": 34.29082,
+        "z": 49.08125
+      },
+      "rot": {
+        "y": 351.9456
+      },
+      "size": {
+        "x": 15.0,
+        "y": 15.0,
+        "z": 15.0
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonSlipRevivePoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -122.9721,
+        "y": 47.03948,
+        "z": 137.9136
+      },
+      "rot": {
+        "y": 41.9539
+      },
+      "size": {
+        "x": 15.0,
+        "y": 15.0,
+        "z": 15.0
+      },
+      "unlocked": true
+    },
+    "4": {
+      "$type": "DungeonSlipRevivePoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -93.93446,
+        "y": 63.37762,
+        "z": 148.5941
+      },
+      "rot": {
+        "y": 73.6318
+      },
+      "size": {
+        "x": 20.0,
+        "y": 20.0,
+        "z": 20.0
+      },
+      "unlocked": true
+    },
+    "5": {
+      "$type": "DungeonSlipRevivePoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -22.26535,
+        "y": 65.50019,
+        "z": 109.5347
+      },
+      "rot": {
+        "y": 141.2115
+      },
+      "size": {
+        "x": 15.0,
+        "y": 15.0,
+        "z": 15.0
+      },
+      "unlocked": true
+    },
+    "6": {
+      "$type": "DungeonSlipRevivePoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -11.84881,
+        "y": 111.6964,
+        "z": 68.45023
+      },
+      "rot": {
+        "y": 263.7819
+      },
+      "size": {
+        "x": 15.0,
+        "y": 15.0,
+        "z": 15.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

@@ -1,0 +1,1816 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SteerAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_Attack02_Find",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_Attack02_WarningEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_Attack02_Blink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_Attack02_Collider",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_Attack02_Visible",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_Attack03_Bullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack03_Check",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Effect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Hit1",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Hit2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Hit3",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Hit4",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Hit5",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Hit6",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Hit7",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredAttack04_Hit8",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_Attack05_Bullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredEnergy_Detect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_SacredEnergy_BridgeToMonster",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sacred_Entity_StateTag_ToNormal",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sacred_Entity_StateTag_ToEnhance",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sacred_Entity_StateTag_ToWeak",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sacred_Entity_BodyMaterial_Effect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sacred_Entity_AlertnessTag",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sacred_Entity_Attack05Protect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Scorpion_Sacred_EnhanceDefence",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01"
+    },
+    "network": {
+      "syncSkill": true
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 10.0,
+          "viewRange": 40.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 20.0
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 2.0
+      }
+    ],
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pose": [
+            201
+          ]
+        },
+        "cd": 999999.0,
+        "combatSkillType": "RangedAttack",
+        "faceTarget": true,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Sacred_Enhance",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Sacred_Enhance"
+        ],
+        "triggerCDOnFail": false,
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "211": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.5,
+        "initialCDUpperRange": 5.0,
+        "name": "Personality2",
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality2"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "601": {
+        "castCondition": {
+          "maxTargetAngleXZ": 90.0,
+          "pickRangeMax": 6.0,
+          "pose": [
+            202
+          ]
+        },
+        "cd": 2.0,
+        "cdUpperRange": 1.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "Sacred_Attack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Sacred_Attack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "602": {
+        "castCondition": {
+          "maxTargetAngleXZ": 90.0,
+          "needReInitCD": true,
+          "pickRangeMax": 6.0,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 3.0,
+        "cdUpperRange": 1.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 4.0,
+        "name": "Sacred_Attack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Sacred_Attack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "611": {
+        "castCondition": {
+          "maxTargetAngleXZ": 90.0,
+          "pickRangeMax": 35.0,
+          "pickRangeMin": 6.0,
+          "pose": [
+            202
+          ]
+        },
+        "cd": 4.0,
+        "cdUpperRange": 2.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 3.5,
+        "name": "Sacred_Attack02",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Sacred_Attack02_BS",
+          "Sacred_Attack02_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "621": {
+        "castCondition": {
+          "maxTargetAngleXZ": 90.0,
+          "pickRangeMax": 8.0,
+          "pose": [
+            202
+          ]
+        },
+        "cd": 3.0,
+        "cdUpperRange": 1.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "Sacred_Attack03",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Sacred_Attack03",
+          "Sacred_Attack03_AS2"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "631": {
+        "castCondition": {
+          "pickRangeMax": 8.0,
+          "pose": [
+            202
+          ]
+        },
+        "cd": 8.0,
+        "cdUpperRange": 2.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 4.5,
+        "name": "Sacred_Attack04",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Sacred_Attack04_BS",
+          "Sacred_Attack04_Loop1",
+          "Sacred_Attack04_Loop2",
+          "Sacred_Attack04_Loop3",
+          "Sacred_Attack04_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "641": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 20.0,
+          "pose": [
+            202
+          ]
+        },
+        "cd": 30.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 25.0,
+        "name": "Sacred_Attack05",
+        "priority": 2,
+        "publicCDGroup": "Sacred_MortalAttack",
+        "stateIDs": [
+          "Sacred_Attack05"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "661": {
+        "castCondition": {
+          "globalValues": [
+            "SacredEnergy_Recover_Scorpion"
+          ],
+          "globalValuesTargetType": "SELF",
+          "pose": [
+            201
+          ]
+        },
+        "cd": 20.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Sacred_Enhance",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Sacred_Enhance"
+        ],
+        "triggerCDOnFail": false,
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "691": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 2.0,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 15.0,
+        "name": "Sacred_Enhance",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Sacred_Enhance"
+        ],
+        "triggerCDOnFail": false,
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatByLostPath": true,
+      "clearThreatEdgeDistance": 2.0,
+      "resistTauntLevel": "Monster_TauntLevel_3",
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.8
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        },
+        {
+          "x": 25.0,
+          "y": 0.3
+        },
+        {
+          "x": 30.0,
+          "y": 0.2
+        }
+      ],
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            201,
+            202
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IBCLCBDIGII": 1.6,
+          "EMDBACOAIKN": 3.0,
+          "DFJJKDMDHOD": 8.0,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "BOHCPIJMFPE": 0.2,
+            "GONDONJNPID": 0.4,
+            "LGIABIEKBOH": 0.4
+          }
+        }
+      },
+      {
+        "$type": "FLMAIKHJIBL",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "AFPCAIFFDCO": 0.5,
+          "HFFPNGLFAHB": 1,
+          "LELKLINGIGN": 4.0,
+          "ALGEMNBHIDB": 6.0,
+          "OPOJJLMJLNO": 75.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            201,
+            202
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 1.0,
+          "COGIPAALLPM": 4.5,
+          "KBGEGEDNLED": 7.0,
+          "NFMJLCDMOEO": 12.0,
+          "EPBJILKKBMM": 50.0,
+          "LNBEHOKJPKD": false,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.3,
+          "GPPKOANMLLD": 8.0,
+          "LFPJHFGPPGF": 8.0,
+          "ELKFELJHJNA": 15.0,
+          "NBHNFHJIPPJ": 16.0,
+          "CGLJIIMPDOA": 30.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "WalkForward",
+          "otherStateNames": [
+            "WalkForward"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "Run",
+          "otherStateNames": [
+            "Run"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "WalkBack",
+          "otherStateNames": [
+            "WalkBack"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "WalkLeft",
+          "otherStateNames": [
+            "WalkLeft"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "WalkRight",
+          "otherStateNames": [
+            "WalkRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "Turn",
+          "otherStateNames": [
+            "Turn"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "WalkForward",
+          "otherStateNames": [
+            "WalkForward"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "Run",
+          "otherStateNames": [
+            "Run"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "WalkBack",
+          "otherStateNames": [
+            "WalkBack"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "WalkLeft",
+          "otherStateNames": [
+            "WalkLeft"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "WalkRight",
+          "otherStateNames": [
+            "WalkRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Scorpion_walk"
+          },
+          "currentStateName": "Turn",
+          "otherStateNames": [
+            "Turn"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 0.4
+    },
+    "offsetType": "Character",
+    "showDistance": 48.0,
+    "size": "Grand",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "AtkNo": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -0.5,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 60.0,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Atk01_1": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.6,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 90.0,
+          "height": 3.0,
+          "radius": 4.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Atk01_2": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.4,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 90.0,
+          "height": 3.0,
+          "radius": 4.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack01_Hit1": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffset": {
+                "x": 0.0,
+                "y": -45.0,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": 0.0,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 150.0,
+          "height": 4.0,
+          "radius": 4.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack01_Hit2": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffset": {
+                "x": 0.0,
+                "y": 90.0,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": 1.0,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 180.0,
+          "height": 4.0,
+          "radius": 3.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack01_Hit3": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.0,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "height": 4.0,
+          "radius": 3.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 30.0,
+            "shakeRange": 1.0,
+            "shakeTime": 0.3,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "height": 4.0,
+          "radius": 6.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack03_Hit1": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.6,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 3.5,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "height": 4.0,
+          "radius": 2.6,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack03_Hit2_1": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.0,
+              "y": 0.0,
+              "z": 0.5
+            }
+          },
+          "size": {
+            "x": 3.0,
+            "y": 4.0,
+            "z": 2.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack03_Hit2_2": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.0,
+              "y": 0.0,
+              "z": -0.5
+            }
+          },
+          "size": {
+            "x": 3.0,
+            "y": 4.0,
+            "z": 2.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack03_Hit2_3": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.0,
+              "y": 0.0,
+              "z": 0.5
+            }
+          },
+          "size": {
+            "x": 3.0,
+            "y": 4.0,
+            "z": 2.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack03_Hit2_4": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 1.0,
+              "y": 0.0,
+              "z": -0.5
+            }
+          },
+          "size": {
+            "x": 3.0,
+            "y": 4.0,
+            "z": 2.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack03_Hit4": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 30.0,
+            "shakeRange": 1.0,
+            "shakeTime": 0.2,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 6.5,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "height": 4.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack05": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffset": {
+                "x": 0.0,
+                "y": -45.0,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": 0.0,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "height": 4.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "SacredAttack05_LastHit": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.7,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 30.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 30.0,
+            "shakeRange": 1.0,
+            "shakeTime": 0.2,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.0,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "height": 4.0,
+          "radius": 3.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Common",
+      "dieEndTime": 1.8,
+      "dieForceDisappearTime": 1.8,
+      "dieShaderData": "MonsterDie",
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Other",
+      "weight": 150.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.5,
+    "mass": 10000.0,
+    "meshEffectNodeList": [
+      {
+        "attachMeshName": "EffectMesh01",
+        "followTargetPath": "EffectMesh01Point"
+      },
+      {
+        "attachMeshName": "EffectMesh02",
+        "followTargetPath": "EffectMesh02Point"
+      },
+      {
+        "attachMeshName": "EffectMesh03",
+        "followTargetPath": "EffectMesh03Point"
+      }
+    ],
+    "scale": 2.9,
+    "useGrassDisplacement": true,
+    "viewSize": 1.2,
+    "AOKPAJABCKP": true,
+    "CEGGKBLICCM": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 601
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 611
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 621
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 631
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 641
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 651
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 661
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 101
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "positionModifyExtra": true,
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType"
+      ]
+    },
+    "yawSpeedRatio": 1.0,
+    "KAOGBOODNNO": false,
+    "LAMKENCEEAP": true,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Run": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Run": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkForward": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkBack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkBack": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkLeft": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkLeft": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkRight": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkRight": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Turn": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Monster_Scorpion_Sacred_Hit_L"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Weak_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Weak_BS": [
+              "Audio_Monster_Scorpion_Sacred_Weak_BS"
+            ]
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Weak_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Weak_Loop": []
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Weak_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Weak_AS": [
+              "Audio_Monster_Scorpion_Sacred_Weak_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Monster_Scorpion_Sacred_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Weak_Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Weak_Die": [
+              "Audio_Monster_Scorpion_Sacred_Weak_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Personality2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality2": [
+              "Audio_Monster_Scorpion_Sacred_Personality2"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack01": [
+              "Monster_Scorpion_Sacred_Electric_SacredAttack01",
+              "Audio_Monster_Scorpion_Sacred_Attack01"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack02_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack02_BS": [
+              "Monster_Scorpion_Sacred_Electric_SacredAttack02_BS",
+              "Audio_Monster_Scorpion_Sacred_Attack02_BS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack02_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack02_AS": [
+              "Monster_Scorpion_Sacred_Electric_SacredAttack02_AS",
+              "Audio_Monster_Scorpion_Sacred_Attack02_AS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack03": [
+              "Monster_Scorpion_Sacred_Electric_SacredAttack03",
+              "Audio_Monster_Scorpion_Sacred_Attack03_1"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack03_AS2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack03_AS2": [
+              "Audio_Monster_Scorpion_Sacred_Attack03_AS2"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack04_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack04_BS": [
+              "Audio_Monster_Scorpion_Sacred_Attack04_BS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack04_Loop1": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack04_Loop1": [
+              "Monster_Scorpion_Sacred_Electric_SacredAttack04_Hit1"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack04_Loop2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack04_Loop2": [
+              "Monster_Scorpion_Sacred_Electric_SacredAttack04_Hit2"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack04_Loop3": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack04_Loop3": [
+              "Monster_Scorpion_Sacred_Electric_SacredAttack04_Hit3"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack04_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack04_AS": [
+              "Audio_Monster_Scorpion_Sacred_Attack04_AS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Attack05": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Attack05": [
+              "Monster_Scorpion_Sacred_Electric_SacredAttack05",
+              "Audio_Monster_Scorpion_Sacred_Attack05"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Sacred_Enhance": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Sacred_Enhance": [
+              "Monster_Scorpion_Sacred_Electric_Enhance",
+              "Audio_Monster_Scorpion_Sacred_Enhance"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

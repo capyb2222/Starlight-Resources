@@ -1,0 +1,470 @@
+{
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 35.0
+    },
+    "enable": true,
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "NeverCombat": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 8.0,
+          "sourcelessHitAttractionRange": 25.0,
+          "viewPanoramic": true
+        },
+        "NeverCombat": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        },
+        "NeverCombatTemplate": {
+          "DefaultPoses": "NeverCombat"
+        }
+      }
+    },
+    "skillGCD": 3.0,
+    "skillSetting": {
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatByLostPath": true,
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatEdgeDistance": 5.0,
+      "clearThreatTimerByTargetOutOfZone": 4.0,
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.8
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        },
+        {
+          "x": 25.0,
+          "y": 0.3
+        },
+        {
+          "x": 30.0,
+          "y": 0.2
+        }
+      ],
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "DEBBAECGHNG",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "EGHMNHHBKDM": 2.0,
+          "AOIFFAPODNC": true,
+          "IBECAJOCHMK": true,
+          "PIDHPOHOAHE": true,
+          "FILIPJDLOPK": "",
+          "GGMPHGOBMPE": "",
+          "KBJKBHJPOCG": "",
+          "MHJPFLEKFKD": "",
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "NMOFDCOJNPG",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "AFCPOGCGABN": 2.0,
+          "EGHMNHHBKDM": 2.0,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IBCLCBDIGII": 2.0,
+          "MFIIOCFCLGK": 3.0,
+          "FJDNEABMNFO": 4.5,
+          "DFJJKDMDHOD": 10.0,
+          "POJALOIJHKA": true,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "BOHCPIJMFPE": 0.5,
+            "GONDONJNPID": 0.5,
+            "LGIABIEKBOH": 0.5,
+            "DJEMKGCFLEC": 1.5,
+            "FJIFKBCBDEL": 1.5
+          }
+        }
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "COGIPAALLPM": 7.5,
+          "NFMJLCDMOEO": 10.0,
+          "EPBJILKKBMM": 50.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 2.0,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "LFPJHFGPPGF": 1.5,
+          "NBHNFHJIPPJ": 3.0,
+          "GPPKOANMLLD": 3.75,
+          "ELKFELJHJNA": 7.5,
+          "CGLJIIMPDOA": 15.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {},
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offsetType": "Character",
+    "showHPBar": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Monster_Thoarder_Common_Die_01",
+      "dieForceDisappearTime": 1.6,
+      "dieShaderEnableDurationTime": 2.0,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Minion",
+      "weight": 75.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 1.5,
+    "mass": 80.0,
+    "modelHeight": 1.5,
+    "scale": 1.2,
+    "useGrassDisplacement": true,
+    "viewSize": 0.8,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true,
+    "PMGGLNFKGJD": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0,
+    "JILAEHGKJNK": true
+  },
+  "headControl": {
+    "animStates": [
+      "Standby/Standby",
+      "WalkForward/WalkForward",
+      "WalkBack/WalkBack",
+      "WalkLeft/WalkLeft",
+      "WalkRight/WalkRight",
+      "Turn/TurnLeft",
+      "Turn/TurnRight",
+      "Alert/Alert"
+    ],
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "positionModifyState": "Walk",
+    "yawSpeedRatio": 0.8,
+    "KAOGBOODNNO": false,
+    "PIAPGNEDPCP": true,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "StandbyFree": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "StandbyFree": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Standby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkForward": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Audio_Monster_Karzelek_WalkForward"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkBack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkBack": [
+              "Audio_Monster_Karzelek_WalkForward"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkLeft": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkLeft": [
+              "Audio_Monster_Karzelek_Turn"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkRight": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkRight": [
+              "Audio_Monster_Karzelek_Turn"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnLeft": [
+              "Audio_Monster_Karzelek_Turn"
+            ],
+            "TurnRight": [
+              "Audio_Monster_Karzelek_Turn"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Run": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Run": [
+              "Audio_Monster_Karzelek_WalkForward"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Hii_Hit_L"
+            ],
+            "Hit_H": [
+              "Audio_Monster_Karzelek_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [
+              "Audio_Monster_Karzelek_WalkForward"
+            ],
+            "HitThrowDrop": [],
+            "HitThrowToGround": [
+              "Audio_Monster_Karzelek_WalkForward"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Monster_Karzelek_Die"
+            ],
+            "SwimDie": [],
+            "AirDie": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Die_Ragdoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SwimDie_Ragdoll": [],
+            "AirDie_Ragdoll": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "FKJGIFMBPME": true,
+  "EKOIGEJIPBI": ""
+}

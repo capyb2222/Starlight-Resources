@@ -1,0 +1,58 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkCount": -20648,
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 521.6232,
+        "y": 35.24998,
+        "z": 459.0601
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 80.0,
+        "length": 150.0,
+        "useHeight": true,
+        "width": 150.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "vectorParam": {
+        "x": 20.0,
+        "y": 20.0,
+        "z": 20.0
+      },
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": 525.548,
+        "y": 80.50823,
+        "z": 460.4757
+      },
+      "size": {
+        "x": 3.0,
+        "y": 3.0,
+        "z": 3.0
+      },
+      "tranPos": {
+        "x": 525.54803,
+        "y": 80.50823,
+        "z": 460.4757
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

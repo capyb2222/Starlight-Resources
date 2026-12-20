@@ -1,0 +1,356 @@
+{
+  "points": {
+    "10": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 479.9536,
+        "y": 172.4817,
+        "z": 897.6928
+      },
+      "rot": {
+        "y": 335.2103
+      },
+      "tranPos": {
+        "x": 480.23898,
+        "y": 172.29361,
+        "z": 893.6086
+      },
+      "tranRot": {
+        "x": 4.196486E-05,
+        "y": 355.87506,
+        "z": 1.6763373E-05
+      },
+      "KGMHCENIDHG": 21003
+    },
+    "11": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "gadgetId": 70110003,
+      "portalShape": "",
+      "pos": {
+        "x": 698.8805,
+        "y": 320.8,
+        "z": 549.2357
+      },
+      "tranPos": {
+        "x": 1519.43,
+        "y": 196.868,
+        "z": 858.45
+      },
+      "tranRot": {
+        "y": 244.0
+      },
+      "type": "PORTAL",
+      "unlocked": true,
+      "KGMHCENIDHG": 21003
+    },
+    "12": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "gadgetId": 70110003,
+      "portalShape": "",
+      "pos": {
+        "x": 507.5326,
+        "y": 209.9232,
+        "z": -297.6049
+      },
+      "tranPos": {
+        "x": 1074.8124,
+        "y": 199.43,
+        "z": -696.3434
+      },
+      "tranRot": {
+        "y": 92.90001
+      },
+      "type": "PORTAL",
+      "unlocked": true,
+      "KGMHCENIDHG": 21004
+    },
+    "13": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "gadgetId": 70110003,
+      "portalShape": "",
+      "pos": {
+        "x": -322.6997,
+        "y": 316.32,
+        "z": 367.168
+      },
+      "tranPos": {
+        "x": -791.545,
+        "y": 153.416,
+        "z": -38.79
+      },
+      "tranRot": {
+        "y": 203.39
+      },
+      "type": "PORTAL",
+      "unlocked": true,
+      "KGMHCENIDHG": 21005
+    },
+    "14": {
+      "$type": "SceneBuildingPoint",
+      "alias": "",
+      "areaId": 210,
+      "buildingType": "MichiaeOffering",
+      "pos": {
+        "x": 282.6309,
+        "y": 314.5571,
+        "z": 335.474
+      },
+      "tranPos": {
+        "x": 282.6309,
+        "y": 314.5571,
+        "z": 335.474
+      },
+      "unlocked": true,
+      "KGMHCENIDHG": 21002
+    },
+    "15": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 1511.463,
+        "y": 194.5363,
+        "z": 862.3873
+      },
+      "rot": {
+        "x": 0.0503,
+        "y": 156.0685,
+        "z": 0.1133
+      },
+      "tranPos": {
+        "x": 1512.527,
+        "y": 195.1034,
+        "z": 859.0067
+      },
+      "tranRot": {
+        "x": 0.5026,
+        "y": 156.068,
+        "z": 0.113
+      },
+      "KGMHCENIDHG": 21006
+    },
+    "16": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 1080.66,
+        "y": 197.593,
+        "z": -699.7203
+      },
+      "rot": {
+        "x": 351.0226,
+        "y": 41.9111,
+        "z": 1.1337
+      },
+      "tranPos": {
+        "x": 1083.5345,
+        "y": 198.07172,
+        "z": -698.4483
+      },
+      "tranRot": {
+        "x": 352.46088,
+        "y": 82.52532,
+        "z": 354.91638
+      }
+    },
+    "17": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": -787.6741,
+        "y": 149.4647,
+        "z": -41.23681
+      },
+      "rot": {
+        "x": 4.7119,
+        "y": 41.3514,
+        "z": 2.5225
+      },
+      "tranPos": {
+        "x": -791.26544,
+        "y": 150.07687,
+        "z": -41.74168
+      },
+      "tranRot": {
+        "x": 348.21555,
+        "y": 247.14444,
+        "z": 352.84702
+      },
+      "KGMHCENIDHG": 21008
+    },
+    "2": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 296.3529,
+        "y": 325.2919,
+        "z": 311.5407
+      },
+      "rot": {
+        "y": 9.504
+      },
+      "tranPos": {
+        "x": 300.87964,
+        "y": 325.6234,
+        "z": 310.57153
+      },
+      "tranRot": {
+        "y": 6.7467203
+      },
+      "unlocked": true,
+      "KGMHCENIDHG": 21002
+    },
+    "3": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 625.893,
+        "y": 263.4893,
+        "z": 633.1066
+      },
+      "rot": {
+        "y": 204.3448
+      },
+      "tranPos": {
+        "x": 625.22125,
+        "y": 263.21432,
+        "z": 630.89966
+      },
+      "tranRot": {
+        "y": 216.70595
+      },
+      "KGMHCENIDHG": 21003
+    },
+    "5": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 234.6645,
+        "y": 245.6636,
+        "z": -369.087
+      },
+      "rot": {
+        "x": 5.369,
+        "y": 27.3221,
+        "z": 2.7675
+      },
+      "tranPos": {
+        "x": 235.27206,
+        "y": 245.38326,
+        "z": -366.9386
+      },
+      "tranRot": {
+        "x": 359.53198,
+        "y": 94.42837,
+        "z": 6.020352
+      },
+      "KGMHCENIDHG": 21004
+    },
+    "7": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 425.1099,
+        "y": 184.8984,
+        "z": -305.7119
+      },
+      "tranPos": {
+        "x": 422.63208,
+        "y": 185.04471,
+        "z": -306.67004
+      },
+      "tranRot": {
+        "x": -0.00020926629,
+        "y": 150.99835,
+        "z": 2.8562694E-05
+      },
+      "KGMHCENIDHG": 21004
+    },
+    "8": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": -188.4289,
+        "y": 247.2179,
+        "z": 196.3115
+      },
+      "rot": {
+        "x": 1.2554,
+        "y": 332.7374,
+        "z": 355.5008
+      },
+      "tranPos": {
+        "x": -184.62355,
+        "y": 247.04643,
+        "z": 195.29077
+      },
+      "tranRot": {
+        "x": 358.0407,
+        "y": 292.42563,
+        "z": 355.75925
+      },
+      "KGMHCENIDHG": 21005
+    },
+    "9": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 210,
+      "disableInteraction": true,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": -313.4525,
+        "y": 262.9643,
+        "z": 388.4179
+      },
+      "tranPos": {
+        "x": -313.4525,
+        "y": 262.9643,
+        "z": 383.418
+      },
+      "KGMHCENIDHG": 21005
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

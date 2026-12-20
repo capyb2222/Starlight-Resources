@@ -1,0 +1,247 @@
+{
+  "aibeta": {
+    "decisionArchetype": "Animal_Homeworld",
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "friendliness": 1,
+    "mixin": {
+      "setControllerParameterOnBeHitByEntityType": [
+        {
+          "poseIDs": [
+            1,
+            102
+          ],
+          "settings": [
+            {
+              "entityTypes": [
+                "Avatar",
+                "Monster",
+                "Gadget",
+                "Bullet"
+              ],
+              "onFail": {
+                "setPoseBool": [
+                  {
+                    "boolID": "FleeState",
+                    "value": true
+                  }
+                ]
+              },
+              "onSuccess": {
+                "setPoseBool": [
+                  {
+                    "boolID": "FleeState",
+                    "value": true
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false
+        }
+      }
+    },
+    "threat": {
+      "feelThreatGrow": 1000.0,
+      "threatBroadcastRange": 3.0,
+      "viewThreatGrow": 50.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "KMOOICEMNBB",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "enable": true,
+        "nerveTrigger": [
+          "HIT"
+        ],
+        "ILGCJHFAKKK": {
+          "cd": 0.0,
+          "EBLMNELCGEM": 3.0,
+          "LELKLINGIGN": 20.0,
+          "OPOJJLMJLNO": 180.0,
+          "GLFCIDDEPLH": 200.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "LFPJHFGPPGF": 1.0,
+          "GPPKOANMLLD": 1.5,
+          "ELKFELJHJNA": 3.0,
+          "NBHNFHJIPPJ": 3.0,
+          "CGLJIIMPDOA": 10.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "animal": {
+    "tickAbilityElement": false,
+    "CDDNIMDGKPC": false,
+    "LOLMGEIFBBN": false
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "denyLockOn": true,
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Default"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Animal_Common_Die",
+      "dieEndTime": 0.01,
+      "dieForceDisappearTime": 10.0
+    },
+    "property": {
+      "endureType": "Monster_Minion",
+      "isInvincible": true,
+      "weight": 20.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "mass": 10.0,
+    "scale": 2.0,
+    "viewSize": 0.5
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [
+              "Animal_Crab_Born",
+              "Audio_Crab_Born"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [
+              "Audio_Crab_Walk"
+            ],
+            "Run": [
+              "Audio_Crab_Run"
+            ],
+            "Run_AS": [
+              "Audio_Crab_Run"
+            ],
+            "Walk_Mirror": [
+              "Audio_Crab_Walk"
+            ],
+            "Run_Mirror": [
+              "Audio_Crab_Run"
+            ],
+            "Run_AS_Mirror": [
+              "Audio_Crab_Run"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Disappear": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Disappear": [
+              "Audio_Crab_Disappear"
+            ]
+          }
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Animal_Crab_Die"
+            ]
+          }
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

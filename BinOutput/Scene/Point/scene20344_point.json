@@ -1,0 +1,37 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "dungeonEntryType": "DirectEnter",
+      "dungeonIds": [
+        1314
+      ],
+      "dungeonQuestConditionList": {},
+      "forbidSimpleUnlock": true,
+      "gadgetId": 70360001,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "portalShape": "",
+      "pos": {
+        "x": 502.3366,
+        "y": 79.19199,
+        "z": 501.1022
+      },
+      "removeEntityIfLocked": true,
+      "rot": {
+        "y": 90.0
+      },
+      "titleTextID": "UI_STC_Intee_DungeonEntry",
+      "tranPos": {
+        "x": 502.3366,
+        "y": 79.19199,
+        "z": 501.1022
+      },
+      "tranRot": {
+        "y": 90.0
+      },
+      "LMOKCGJOCOJ": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

@@ -1,0 +1,54 @@
+{
+  "points": {
+    "1": {
+      "$type": "PersonalSceneJumpPoint",
+      "alias": "",
+      "gadgetId": 70010002,
+      "pos": {
+        "x": 0.04386409,
+        "y": 0.07351685,
+        "z": -346.2986
+      },
+      "titleTextID": "UI_SCENE_ENTRY_EXIT_ZDJY",
+      "tranPos": {
+        "x": 9343.912,
+        "y": 378.3805,
+        "z": 6500.259
+      },
+      "tranRot": {
+        "y": 49.66
+      },
+      "tranSceneId": 3,
+      "triggerSize": {
+        "x": 5.0,
+        "y": 10.255196,
+        "z": 5.666168
+      },
+      "unlocked": true
+    },
+    "2": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "disableInteraction": true,
+      "isForbidAvatarRevive": true,
+      "mapVisibility": "OnUnlocked",
+      "markIconTypeName": "MarkSnezhnayaOffering_3",
+      "portalShape": "",
+      "pos": {
+        "x": 74.71135,
+        "y": -4.299714,
+        "z": -461.4344
+      },
+      "showOnLockedArea": true,
+      "tranPos": {
+        "x": 71.41995,
+        "y": -3.87,
+        "z": -464.07883
+      },
+      "tranRot": {
+        "y": 50.000015
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

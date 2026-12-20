@@ -1,0 +1,25 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "isActive": true,
+      "pos": {
+        "x": 0.1428227,
+        "y": 2.469009,
+        "z": 77.79388
+      },
+      "rot": {
+        "y": 182.3189
+      },
+      "tranPos": {
+        "x": 0.18982828,
+        "y": 20.382393,
+        "z": 115.591324
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

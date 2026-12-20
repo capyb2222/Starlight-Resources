@@ -1,0 +1,349 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -8.995617,
+        "y": -17.12357,
+        "z": 35.53135
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 10.0,
+        "length": 300.0,
+        "useHeight": true,
+        "width": 500.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": 3.1659203,
+        "y": 1.6926289,
+        "z": -1.7355094
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -200.751,
+        "y": -9.635263,
+        "z": -65.87741
+      },
+      "rot": {
+        "y": 311.5157
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 10.0,
+        "length": 300.0,
+        "useHeight": true,
+        "width": 200.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -97.77773,
+        "y": 21.709526,
+        "z": 12.703497
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "3": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -71.3594,
+        "y": -17.3274,
+        "z": 9.107206
+      },
+      "rot": {
+        "y": 311.2096
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 10.0,
+        "length": 300.0,
+        "useHeight": true,
+        "width": 100.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -99.47598,
+        "y": 35.657158,
+        "z": -36.080044
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "4": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -2.206273,
+        "y": 43.3173,
+        "z": -117.2594
+      },
+      "rot": {
+        "y": 67.27068
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 200.0,
+        "length": 410.0,
+        "useHeight": true,
+        "width": 10.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -111.294655,
+        "y": 43.3173,
+        "z": -47.71938
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "5": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 131.811,
+        "y": 52.06992,
+        "z": 86.85815
+      },
+      "rot": {
+        "y": 156.9587
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 200.0,
+        "length": 300.0,
+        "useHeight": true,
+        "width": 10.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -25.649605,
+        "y": 10.464655,
+        "z": 56.72777
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "6": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -99.44449,
+        "y": 50.78558,
+        "z": 112.0392
+      },
+      "rot": {
+        "y": 67.06123
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 200.0,
+        "length": 400.0,
+        "useHeight": true,
+        "width": 10.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -38.399303,
+        "y": 12.58009,
+        "z": 58.149857
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "7": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -240.6875,
+        "y": 44.93848,
+        "z": -68.88486
+      },
+      "rot": {
+        "y": 156.9587
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 200.0,
+        "length": 300.0,
+        "useHeight": true,
+        "width": 10.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -41.45847,
+        "y": 11.809402,
+        "z": 52.47532
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "8": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -64.68472,
+        "y": 144.1161,
+        "z": 27.11216
+      },
+      "rot": {
+        "y": 337.3966
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 10.0,
+        "length": 400.0,
+        "useHeight": true,
+        "width": 500.0
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -94.07879,
+        "y": 20.09962,
+        "z": 14.874542
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -43.31286,
+        "y": 12.82216,
+        "z": 57.5777
+      },
+      "rot": {
+        "y": 272.9896
+      },
+      "size": {
+        "x": 50.0,
+        "y": 50.0,
+        "z": 50.0
+      },
+      "tranPos": {
+        "x": -7.917225,
+        "y": 7.81108,
+        "z": 53.27805
+      },
+      "tranRot": {
+        "y": 272.9896
+      }
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -97.01503,
+        "y": 32.39359,
+        "z": -30.01551
+      },
+      "rot": {
+        "y": 201.1569
+      },
+      "size": {
+        "x": 20.0,
+        "y": 20.0,
+        "z": 20.0
+      },
+      "tranPos": {
+        "x": -93.01824,
+        "y": 29.01007,
+        "z": -22.55227
+      },
+      "tranRot": {
+        "y": 201.1569
+      }
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -171.7887,
+        "y": 65.22879,
+        "z": -59.46684
+      },
+      "rot": {
+        "y": 263.3591
+      },
+      "size": {
+        "x": 25.0,
+        "y": 25.0,
+        "z": 25.0
+      },
+      "tranPos": {
+        "x": -171.7887,
+        "y": 65.22879,
+        "z": -59.46684
+      },
+      "tranRot": {
+        "y": 263.3591
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

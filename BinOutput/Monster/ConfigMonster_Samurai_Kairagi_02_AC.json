@@ -1,0 +1,939 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Samurai_Kairagi_02_Die",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Samurai_Kairagi_01_Steer_AC",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Samurai_EnsureVisible",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Samurai_Kairagi_Fire_AttackMark",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_AC_CommandThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_AC_CommonDieEff",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Samurai_Kairagi_02_AddElement_Fire_AC",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Samurai_Kairagi_FireArea_AC",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "command": {
+      "enable": true,
+      "PFIPJNDKFMG": true
+    },
+    "defendArea": {
+      "defendRange": 1000.0
+    },
+    "enable": true,
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 1000.0,
+          "viewPanoramic": true,
+          "viewRange": 1000.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 2.0,
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pickRangeMax": 3.5,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 7.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "MeleeAtk",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAtk1",
+          "MeleeAtk2",
+          "MeleeAtk3"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "102": {
+        "castCondition": {
+          "pickRangeMax": 3.5,
+          "pose": [
+            201,
+            301
+          ]
+        },
+        "cd": 7.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "MeleeAtk",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAtk1",
+          "MeleeAtk2",
+          "MeleeAtk3"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "pickRangeMax": 5.9,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 12.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 12.5,
+        "name": "JumpAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillQueryingTime": 2.0,
+        "stateIDs": [
+          "JumpAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "302": {
+        "castCondition": {
+          "pickRangeMax": 5.9,
+          "pose": [
+            201,
+            301
+          ]
+        },
+        "cd": 12.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 12.5,
+        "name": "JumpAttackFire",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillQueryingTime": 2.0,
+        "stateIDs": [
+          "JumpAttack",
+          "MeleeAtk1",
+          "MeleeAtk2"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "pickRangeMax": 6.0,
+          "pose": [
+            101,
+            201,
+            301
+          ]
+        },
+        "cd": 12.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "ElementAttack",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "ElementAttack"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "COMMAND",
+        "THREAT"
+      ]
+    },
+    "threat": {
+      "abilityGlobalValueScoreSystem": {
+        "caredGlobalValueName": "_MONSTER_TAUNTLEVEL_AC",
+        "compareOperation": "Greater",
+        "enable": true,
+        "max": 20.0,
+        "weight": 6
+      },
+      "auxScoreChangeTargetCD": 0.5,
+      "clearThreatEdgeDistance": 1000.0,
+      "clearThreatTargetDistance": 1000.0,
+      "clearThreatTimerByDistance": 20.0,
+      "clearThreatTimerByTargetOutOfZone": 2.5,
+      "feelThreatGrow": 1000.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "targetDistanceScoreSystem": {
+        "enable": true,
+        "max": 90.0,
+        "value": 90.0,
+        "weight": 300
+      },
+      "threatBroadcastRange": 0.0,
+      "threatDecreaseSpeed": 5.0,
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 1.25
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        }
+      ],
+      "viewThreatGrow": 1000.0,
+      "GKGMHKOCHJL": true,
+      "BCBKALJAIGL": "",
+      "LBGJHDFEEKE": {
+        "enable": true,
+        "max": 180.0,
+        "value": 180.0,
+        "weight": 1
+      }
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101,
+            201,
+            301
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "COGIPAALLPM": 2.9,
+          "NFMJLCDMOEO": 3.0,
+          "EPBJILKKBMM": 1000.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "NMOFDCOJNPG",
+        "ILGCJHFAKKK": {
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "DEBBAECGHNG",
+        "ILGCJHFAKKK": {
+          "LBKOCCMLDOC": true,
+          "FILIPJDLOPK": "",
+          "GGMPHGOBMPE": "",
+          "KBJKBHJPOCG": "",
+          "MHJPFLEKFKD": "",
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_gloves_wind_weak_Loop"
+          },
+          "currentStateName": "Weak_Loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_gloves_wind_block_Loop"
+          },
+          "currentStateName": "Block_Loop"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_gloves_wind_weak_Loop"
+          },
+          "currentStateName": "Weak_Loop"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_gloves_wind_block_Loop"
+          },
+          "currentStateName": "Block_Loop"
+        }
+      ]
+    },
+    "destroyEvent": {
+      "text": ""
+    },
+    "disableEvent": {
+      "text": ""
+    },
+    "overrideEmitterName": ""
+  },
+  "combat": {
+    "animEvents": {
+      "MeleeAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.333,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "enBreak": 50.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.5,
+              "y": 1.5,
+              "z": 0.0
+            }
+          },
+          "ignoreMassive": true,
+          "size": {
+            "x": 3.5,
+            "y": 2.5,
+            "z": 2.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "MeleeAtkFire": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.333,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Fire",
+            "enBreak": 50.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Monster_Samurai_Kairagi_FireHit",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.5,
+              "y": 1.5,
+              "z": 0.0
+            }
+          },
+          "ignoreMassive": true,
+          "size": {
+            "x": 4.0,
+            "y": 2.5,
+            "z": 2.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "JumpAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 1.5,
+              "z": 0.0
+            }
+          },
+          "ignoreMassive": true,
+          "size": {
+            "x": 4.0,
+            "y": 3.0,
+            "z": 2.5
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "JumpAtkFire": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Fire",
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Monster_Samurai_Kairagi_FireHit",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 1.5,
+              "z": 0.0
+            }
+          },
+          "ignoreMassive": true,
+          "size": {
+            "x": 6.0,
+            "y": 3.0,
+            "z": 4.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AddElementAtkFire": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Fire",
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Monster_Samurai_Kairagi_FireHit",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 2.0,
+              "z": 0.0
+            }
+          },
+          "ignoreMassive": true,
+          "size": {
+            "x": 6.0,
+            "y": 5.25,
+            "z": 4.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Humanoid",
+      "weight": 150.0,
+      "EALDBOKNKGK": false
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.0,
+    "mass": 500.0,
+    "modelHeight": 2.7,
+    "scale": 1.1,
+    "useGrassDisplacement": true,
+    "viewSize": 1.8,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR",
+      "equip02": "WeaponL"
+    },
+    "sheathPoint": ""
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby"
+    ],
+    "maxPitchDegree": 5.0,
+    "maxYawDegree": 20.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    },
+    "Defend": {
+      "initialPoseID": 999,
+      "initialPoseParams": {
+        "intParams": {
+          "LevelType": "1"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 102
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 302
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 501
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "monsterSizeType": "StoopType",
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [
+              "Audio_Samurai_Kairagi_Born"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Audio_Samurai_Kairagi_Walk"
+            ],
+            "WalkBack": [
+              "Audio_Samurai_Kairagi_Walk"
+            ],
+            "WalkRight": [
+              "Audio_Samurai_Kairagi_Walk"
+            ],
+            "WalkLeft": [
+              "Audio_Samurai_Kairagi_Walk"
+            ],
+            "WalkFree": [
+              "Audio_Samurai_Kairagi_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnLeft": [
+              "Audio_Samurai_Kairagi_Walk"
+            ],
+            "TurnRight": [
+              "Audio_Samurai_Kairagi_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Samurai_Kairagi_Hit_L_VO"
+            ],
+            "Hit_H": [
+              "Audio_Samurai_Kairagi_Hit_H_VO"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Run": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Run": [
+              "Audio_Samurai_Kairagi_Run"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": [],
+            "HitThrowToGround": [
+              "Audio_Samurai_Kairagi_HitThrowToGround"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Samurai_Kairagi_Die"
+            ],
+            "SwimDie": [],
+            "SwimDie_AS": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Die_RagDoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AirDie": []
+          },
+          "enableRagDoll": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "ElementAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ElementAttack": [
+              "Monster_Samurai_Kairagi_ElementAttack_Fire_AC",
+              "Audio_Samurai_Kairagi_ElementAtk_Fire",
+              "Activity_V5_7_AC_CommandThreat"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAtk1": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "MeleeAttack1": [
+              "Monster_Samurai_Kairagi_MeleeAttack1",
+              "Audio_Samurai_Kairagi_MeleeAtk1",
+              "Activity_V5_7_AC_CommandThreat"
+            ],
+            "MeleeAttack1_Fire": [
+              "Monster_Samurai_Kairagi_MeleeAttack1_Fire",
+              "Audio_Samurai_Kairagi_MeleeAtk1_Fire",
+              "Activity_V5_7_AC_CommandThreat"
+            ],
+            "JumpCombo_MeleeAttack1_Fire": [
+              "Monster_Samurai_Kairagi_MeleeAttack1_Fire",
+              "Audio_Samurai_Kairagi_MeleeAtk1_Fire",
+              "Activity_V5_7_AC_CommandThreat"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAtk2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "MeleeAttack2": [
+              "Monster_Samurai_Kairagi_MeleeAttack2",
+              "Audio_Samurai_Kairagi_MeleeAtk2",
+              "Activity_V5_7_AC_CommandThreat"
+            ],
+            "MeleeAttack2_Fire": [
+              "Monster_Samurai_Kairagi_MeleeAttack2_Fire",
+              "Audio_Samurai_Kairagi_MeleeAtk2_Fire",
+              "Activity_V5_7_AC_CommandThreat"
+            ],
+            "JumpCombo_MeleeAttack2_Fire": [
+              "Monster_Samurai_Kairagi_MeleeAttack2_Fire",
+              "Audio_Samurai_Kairagi_MeleeAtk2_Fire",
+              "Activity_V5_7_AC_CommandThreat"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAtk3": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "MeleeAttack3": [
+              "Monster_Samurai_Kairagi_MeleeAttack3",
+              "Audio_Samurai_Kairagi_MeleeAtk3",
+              "Activity_V5_7_AC_CommandThreat"
+            ],
+            "MeleeAttack3_Fire": [
+              "Monster_Samurai_Kairagi_MeleeAttack3_Fire",
+              "Audio_Samurai_Kairagi_MeleeAtk3_Fire",
+              "Activity_V5_7_AC_CommandThreat"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpAttack": [
+              "Monster_Samurai_Kairagi_JumpAttack",
+              "Audio_Samurai_Kairagi_JumpAtk",
+              "Activity_V5_7_AC_CommandThreat"
+            ],
+            "JumpAttack_Fire": [
+              "Monster_Samurai_Kairagi_JumpAttack_Fire_AC",
+              "Audio_Samurai_Kairagi_JumpAtk_Fire",
+              "Activity_V5_7_AC_CommandThreat"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "uiSetting": {
+    "PJLCIEODCAL": {
+      "AKLEJLJPANB": {
+        "JIKKGAPCAEP": {
+          "HFGOBNOLNEA": 999.0
+        }
+      },
+      "CDAPOPIENKN": {
+        "attachPointName": "BillboardAttach",
+        "GOILNPFPMPG": true
+      },
+      "ANCCCDKAAPM": {
+        "iconPath": "",
+        "prefabName": "InLevelAutoChessPage_HPBarBoard",
+        "type": "AutoChessUnit"
+      }
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

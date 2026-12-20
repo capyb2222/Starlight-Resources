@@ -1,0 +1,219 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_AutoMachine_FungusBalloon_Label",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_AutoMachine_Balloon_Dither",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_AutoMachine_Balloon_Effect",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {},
+    "enable": true,
+    "network": {
+      "syncSkill": true
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0,
+          "viewRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 3.0,
+    "threat": {
+      "clearThreatByLostPath": true,
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatEdgeDistance": 0.0,
+      "clearThreatTimerByLostPath": 4.0,
+      "clearThreatTimerByTargetOutOfZone": 3.0,
+      "feelThreatGrow": 0.0,
+      "hearThreatGrow": 0.0,
+      "resistTauntLevel": "Monster_TauntLevel_2",
+      "threatBroadcastRange": 0.0,
+      "viewThreatGrow": 0.0,
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "IAFLCKFJDMP",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "pointType": "PacManMeleeChargePoint",
+          "HFFPNGLFAHB": 1,
+          "IGKMCCMDEGI": 2.0,
+          "OFKOLCNFKBD": 2.0,
+          "LGHPKIGEOGL": 8.0,
+          "HDOLKFNCGJO": 12.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      }
+    ]
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_SceneObj_FungusBalloon_Die_01",
+      "dieEndTime": 0.5,
+      "dieForceDisappearTime": 0.5,
+      "dieShaderData": "AvatarDie",
+      "hasAnimatorDie": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 1000.0
+    }
+  },
+  "common": {
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.0,
+    "mass": 10000.0,
+    "useGrassDisplacement": true,
+    "AOKPAJABCKP": true,
+    "CEGGKBLICCM": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 102
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 10000
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Standby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "autoSteer": true,
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkForward": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "uiSetting": {
+    "activityMapMarkID": 10002,
+    "activityMapMarkTick": true
+  },
+  "EKOIGEJIPBI": ""
+}

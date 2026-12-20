@@ -1,0 +1,894 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_BlinkToNext",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_ToAlert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_Search",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_WalkToSearch",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_WalkBlinkType",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_FindHappy",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_OutOfBattle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_JumpAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_Protect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_Captured",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_TrickDog",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_CounterAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Inu_Shihandai_BattleGrass",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 25.0
+    },
+    "enable": true,
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "hearAttractionRange": 5.0,
+          "horizontalFov": 90.0,
+          "sourcelessHitAttractionRange": 30.0,
+          "useEyeTransformRotation": true,
+          "verticalFov": 40.0,
+          "viewRange": 15.0
+        },
+        "LowAlert": {
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0,
+          "horizontalFov": 30.0,
+          "sourcelessHitAttractionRange": 30.0,
+          "useEyeTransformRotation": true,
+          "verticalFov": 45.0,
+          "viewRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting",
+          "1001": "DefaultSetting",
+          "9001": "LowAlert"
+        }
+      }
+    },
+    "skillGCD": 2.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 100,
+        "skillGroupCDTime": 0.0
+      }
+    ],
+    "skills": {
+      "1": {
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "2": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            1
+          ]
+        },
+        "cd": 1.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 3.0,
+        "name": "Blink",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Blink_AS",
+          "Blink_BS",
+          "Blink_During"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "3": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            9002
+          ]
+        },
+        "cd": 3.0,
+        "cdUpperRange": 3.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "Search",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Search"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "101": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 2.5,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "JumpAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "JumpAttack_BS",
+          "JumpAttack_During",
+          "JumpAttack_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 99999.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Roar",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Protect_BS",
+          "Protect_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "name": "RangeAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "CounterAttack"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "99999": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            9999
+          ]
+        },
+        "cd": 99999.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Roar",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Protect_BS",
+          "Protect_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatTargetDistance": 25.0,
+      "clearThreatTimerByDistance": 1.0,
+      "feelThreatGrow": 55.0,
+      "threatDecreaseSpeed": 500.0,
+      "timeDecreaseTemper": 0.3,
+      "viewThreatGrow": 55.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "CLLCHOPLIHF": 2,
+          "NFMJLCDMOEO": 3.0,
+          "IDHILJJBJMC": 10.0,
+          "EPBJILKKBMM": 50.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "CEAJHJDLGMM": 8.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            2
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.75,
+          "GPPKOANMLLD": 4.0,
+          "ELKFELJHJNA": 5.0,
+          "LFPJHFGPPGF": 7.5,
+          "NBHNFHJIPPJ": 7.5,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 1.3
+    },
+    "radiusOffset": 0.2,
+    "showHPBar": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 2.4,
+      "dieForceDisappearTime": 5.0
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Other",
+      "weight": 101.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 1000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 0.7,
+    "mass": 9999999.0,
+    "useGrassDisplacement": true,
+    "ALNEIFEIBAK": true,
+    "CEGGKBLICCM": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0
+  },
+  "field": {
+    "checkInterval": 0.1,
+    "concernType": "AllAvatars",
+    "shape": "CircleR10",
+    "AENAOAFHINN": true,
+    "HBIBBJPAMIL": true,
+    "FMBOLMCMJLB": "",
+    "GAFFMFMBEOH": "",
+    "IIFMKDFFKCE": ""
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 2
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [
+              "Audio_Monster_Inu_Walk_01"
+            ],
+            "Run": [
+              "Audio_Monster_Inu_Walk"
+            ],
+            "StandByToWalk": [],
+            "WalkToStandBy": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Audio_Monster_Inu_Alert"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "AlertHitTrigger"
+          ]
+        },
+        "Aware": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Aware": [
+              "Animal_Inu_Shihandai_Protect",
+              "Audio_Tanuki_Alert"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "AlertHitTrigger"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Animal_Inu_Shihandai_Die",
+              "Audio_Monster_Inu_Die"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Blink_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Blink_BS": [
+              "Animal_Inu_Shihandai_BlinkBS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Blink_During": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Blink_During": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Blink_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Blink_AS": [
+              "Audio_Monster_Inu_HappyBink_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FindHappy": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FindHappy": [
+              "Audio_Monster_Inu_FindHappy"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyBlink_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyBlink_BS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyBlink_During": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyBlink_During": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyBlink_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyBlink_AS": [
+              "Audio_Monster_Inu_HappyBink_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyOverBlink_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyOverBlink_BS": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyOverBlink_During": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyOverBlink_During": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyOverBlink_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyOverBlink_AS": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "OutOfBattle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "OutOfBattle": [
+              "Audio_Monster_Inu_OutBattle"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "OutOfBattleBlink_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "OutOfBattleBlink_BS": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "OutOfBattleBlink_During": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "OutOfBattleBlink_During": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "OutOfBattleBlink_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "OutOfBattleBlink_AS": [
+              "Audio_Monster_Inu_HappyBink_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Search": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Search": [
+              "Audio_Monster_Inu_Search"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Aware_Idle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Aware_Idle": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Aware_Search": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Aware_Search": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyLoop_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyLoop_BS": [
+              "Audio_Monster_Inu_HappyLoop_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyLoop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyLoop": [
+              "Audio_Monster_Inu_HappyLoop"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "HappyLoop_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HappyLoop_AS": [
+              "Audio_Monster_Inu_HappyLoop_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpAttack_BS": [
+              "Animal_Inu_Shihandai_JumpAttack_BS",
+              "Audio_Monster_Inu_Jump_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpAttack_During": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpAttack_During": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpAttack_AS": [
+              "Animal_Inu_Shihandai_JumpAttack",
+              "Audio_Monster_Inu_Jump_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Protect_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Protect_BS": [
+              "Animal_Inu_Shihandai_RoarEffect"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Protect_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Protect_AS": [
+              "Animal_Inu_Shihandai_BattleGrass"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TrickAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TrickAttack_BS": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TrickAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TrickAttack_AS": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BeCaptured_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BeCaptured_BS": [
+              "Audio_Monster_Inu_BeCaptured_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "CounterAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "CounterAttack": [
+              "Animal_Inu_Shihandai_RangeCounter",
+              "Audio_Monster_Inu_Bink_Attack"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BeCaptured_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BeCaptured_Loop": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BeCaptured_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BeCaptured_AS": [
+              "Audio_Monster_Inu_BeCaptured_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

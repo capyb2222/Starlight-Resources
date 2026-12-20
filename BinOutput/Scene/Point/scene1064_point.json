@@ -1,0 +1,35 @@
+{
+  "points": {
+    "1": {
+      "$type": "PersonalSceneJumpPoint",
+      "alias": "",
+      "closeTime": 24.0,
+      "gadgetId": 70010002,
+      "pos": {
+        "x": -0.03173923,
+        "y": 0.7367247,
+        "z": 17.80396
+      },
+      "rot": {
+        "y": 180.0
+      },
+      "titleTextID": "UI_SCENE_ENTRY_EXIT_TenryuBugyo",
+      "tranPos": {
+        "x": -3293.0664,
+        "y": 269.7968,
+        "z": -4465.8877
+      },
+      "tranRot": {
+        "y": 51.2
+      },
+      "tranSceneId": 3,
+      "triggerSize": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

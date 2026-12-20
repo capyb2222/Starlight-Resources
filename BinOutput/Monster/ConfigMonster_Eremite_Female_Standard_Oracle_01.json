@@ -1,0 +1,1299 @@
+{
+  "abilities": [
+    {
+      "abilityID": "SteerControl",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_StreeController",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "FightController",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_FightController",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Improve",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_Improve",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Summon",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_Summon",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "LoopEffect",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_Improve_LoopEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Weak",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_Weak",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ReturnToBorn",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_ReturnToBorn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "RangeAttack01",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_RangeAttack01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "TriggerFunnel",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_TriggerFunnel",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "_LaserAttack01_GetTargetPos",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_GetTargetPos",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "LaserAttack01_Cross",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_Cross",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "LaserAttack01_Killed",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_Killed",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "LaserAttack01_LaserStart",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_LaserStart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "LaserAttack01_LaserEnd",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_LaserEnd",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "PartControlBullet_Disable",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_PartControlBullet_Disable",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "PartControlBullet_Enable",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_PartControlBullet_Enable",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_RayBullet",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_LaserAttack01_RayBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "FindBlinkPoint_Away",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_FindBlinkPoint_Away",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "FindBlinkPoint_MeleeAttack",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_FindBlinkPoint_MeleeAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Invisable",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_Invisable",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "DoBlink",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_DoBlink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Visable",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_Visable",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ComboAttack01_01",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_NormalAttack01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ComboAttack01_02",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_ComboAttack01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "WQ",
+      "abilityName": "Monster_Eremite_Female_Standard_Oracle_Blink_RunAway",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "aiCombat": {
+      "combatRole": "FIGHTER"
+    },
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "almostReachedDistanceRun": 1.5,
+      "navMeshAgentName": "Undead01"
+    },
+    "network": {
+      "syncSkill": true
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "profiling": {},
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 8.0
+        },
+        "HighAlert": {
+          "feelRange": 10.0,
+          "viewRange": 40.0
+        },
+        "LowAlert": {
+          "feelRange": 6.0,
+          "viewRange": 15.0
+        },
+        "NeverCombat": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        },
+        "NeverCombatTemplate": {
+          "DefaultPoses": "NeverCombat"
+        },
+        "HighAlert": {
+          "DefaultPoses": "HighAlert"
+        },
+        "LowAlert": {
+          "DefaultPoses": "LowAlert"
+        }
+      }
+    },
+    "skillGCD": 3.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 1.0
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 2.0
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 3.0
+      },
+      {
+        "skillGroupCDID": 4,
+        "skillGroupCDTime": 15.0
+      }
+    ],
+    "skills": {
+      "101": {
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 20.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "RangeAttack01",
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "stateIDs": [
+          "RangeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "211": {
+        "castCondition": {
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 3.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 6.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "LaserAttack01",
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "stateIDs": [
+          "LaserAttack01_BS",
+          "LaserAttack01",
+          "LaserAttack01_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "212": {
+        "castCondition": {
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 3.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 3.0,
+        "initialCDUpperRange": 5.0,
+        "name": "LaserAttack02",
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "stateIDs": [
+          "LaserAttack01_BS",
+          "LaserAttack01",
+          "LaserAttack01_AS",
+          "LaserAttack02_BS",
+          "LaserAttack02",
+          "LaserAttack02_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "221": {
+        "castCondition": {
+          "pickRangeMax": 20.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.0,
+        "name": "RangeAttack02",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangeAttack02"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "231": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            101,
+            201
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 3.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "initialCDUpperRange": 3.0,
+        "name": "Blink",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 4,
+        "stateIDs": [
+          "Blink",
+          "Blink_RangeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "232": {
+        "castCondition": {
+          "pickRangeMax": 40.0,
+          "pickRangeMin": 20.0,
+          "pose": [
+            101,
+            201
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 3.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "initialCDUpperRange": 3.0,
+        "name": "Blink",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 4,
+        "stateIDs": [
+          "Blink",
+          "Blink_RangeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "pickRangeMax": 20.0,
+          "pose": [
+            201,
+            102
+          ]
+        },
+        "cd": 7.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "Improve_Shoot_01",
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "stateIDs": [
+          "RangeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Improve",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "Improve"
+        ],
+        "triggerCDOnFail": false,
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Flee",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "Flee"
+        ],
+        "triggerCDOnFail": false,
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "9001": {
+        "castCondition": {
+          "pose": [
+            2,
+            1
+          ]
+        },
+        "cd": 50.0,
+        "cdUpperRange": 35.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 25.0,
+        "initialCDUpperRange": 10.0,
+        "name": "Personality01",
+        "publicCDGroup": "",
+        "skillGroupCDID": 4,
+        "skillQueryingTime": 10.0,
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality01"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "9002": {
+        "castCondition": {
+          "pose": [
+            2,
+            1
+          ]
+        },
+        "cd": 50.0,
+        "cdUpperRange": 35.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 25.0,
+        "initialCDUpperRange": 10.0,
+        "name": "Personality02",
+        "publicCDGroup": "",
+        "skillGroupCDID": 4,
+        "skillQueryingTime": 10.0,
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality02"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "1": [
+          501
+        ]
+      },
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatEdgeDistance": 3.5,
+      "clearThreatTargetDistance": 30.0,
+      "clearThreatTimerByDistance": 1.75,
+      "feelThreatGrow": 100.0,
+      "resistTauntLevel": "Monster_TauntLevel_3",
+      "threatDecreaseSpeed": 10.0,
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.8
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        },
+        {
+          "x": 25.0,
+          "y": 0.3
+        },
+        {
+          "x": 30.0,
+          "y": 0.2
+        }
+      ],
+      "viewThreatGrow": 35.0,
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            101,
+            102,
+            201
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "MMFADHADHIO": 1.0,
+          "IBCLCBDIGII": 1.5,
+          "PCMNLPPMJFM": 1.5,
+          "FJDNEABMNFO": 5.0,
+          "DFJJKDMDHOD": 20.0,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "LGIABIEKBOH": 0.5,
+            "BOHCPIJMFPE": 2.0,
+            "DJEMKGCFLEC": 2.0,
+            "FJIFKBCBDEL": 2.0,
+            "GONDONJNPID": 2.0
+          }
+        },
+        "MIGMAAGAGIL": {
+          "201": {
+            "FJDNEABMNFO": 0.0,
+            "MMFADHADHIO": 1.0,
+            "IBCLCBDIGII": 1.5,
+            "PCMNLPPMJFM": 1.5,
+            "DFJJKDMDHOD": 14.0,
+            "NJICLOPJHIC": "",
+            "JLMMIPMEBLF": "1111",
+            "LGKAIGNPPGA": "1111",
+            "IDBILINNDNH": {
+              "LGIABIEKBOH": 0.0,
+              "DJEMKGCFLEC": 2.0,
+              "FJIFKBCBDEL": 2.0,
+              "BOHCPIJMFPE": 4.0,
+              "GONDONJNPID": 4.0
+            }
+          },
+          "102": {
+            "FJDNEABMNFO": 0.0,
+            "MMFADHADHIO": 1.0,
+            "IBCLCBDIGII": 1.5,
+            "PCMNLPPMJFM": 1.5,
+            "DFJJKDMDHOD": 14.0,
+            "NJICLOPJHIC": "",
+            "JLMMIPMEBLF": "1111",
+            "LGKAIGNPPGA": "1111",
+            "IDBILINNDNH": {
+              "LGIABIEKBOH": 0.5,
+              "BOHCPIJMFPE": 2.0,
+              "DJEMKGCFLEC": 2.0,
+              "FJIFKBCBDEL": 2.0,
+              "GONDONJNPID": 4.0
+            }
+          }
+        }
+      },
+      {
+        "$type": "CGCFHDCJIML",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "enable": true
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101,
+            102,
+            201
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "KBGEGEDNLED": 20.0,
+          "COGIPAALLPM": 30.0,
+          "NFMJLCDMOEO": 30.0,
+          "EPBJILKKBMM": 99.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 0,
+          "DLCGFKOLIOL": 1.0,
+          "DKGALPOKBNL": 1.3,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "GPPKOANMLLD": 3.5,
+          "LFPJHFGPPGF": 5.0,
+          "NBHNFHJIPPJ": 8.0,
+          "ELKFELJHJNA": 9.5,
+          "CGLJIIMPDOA": 15.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "x": -0.35
+    },
+    "offsetType": "Character",
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 2.0,
+      "dieForceDisappearTime": 8.0,
+      "dieShaderData": "EremiteSandDie",
+      "dieShaderEnableDurationTime": 1.0,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Humanoid",
+      "weight": 80.0
+    },
+    "summon": {
+      "summonTags": [
+        {
+          "copyOwnerThreatList": true,
+          "name": "Scorpion_Eremite_Fire_01",
+          "summonTag": 25110301,
+          "HEIPDGJADBC": true
+        }
+      ]
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.0,
+    "mass": 10000.0,
+    "modelHeight": 1.8,
+    "scale": 1.1,
+    "useGrassDisplacement": true,
+    "viewSize": 1.5,
+    "ALNEIFEIBAK": true,
+    "AOKPAJABCKP": true,
+    "CEGGKBLICCM": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby",
+      "NormalMove/WalkForward",
+      "NormalMove/WalkBack",
+      "NormalMove/WalkRight",
+      "NormalMove/WalkLeft",
+      "NormalMove/Run",
+      "Turn/TurnLeft",
+      "Turn/TurnRight"
+    ],
+    "maxPitchDegree": 5.0,
+    "maxYawDegree": 20.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 211
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 212
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 221
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 231
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 9001
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 9002
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "monsterSizeType": "StoopType",
+    "positionModifyExtra": true,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "partControl": {
+    "parts": [
+      {
+        "angularSpeed": 3600.0,
+        "defaultEnable": false,
+        "doOnUnEabled": "RotateToForward",
+        "forwardByTransName": "",
+        "limitHorizontal": 360.0,
+        "limitVertical": 360.0,
+        "partRootName": "WaeponRotation",
+        "targetType": "ActionSetTarget",
+        "FLCACLGFODK": ""
+      }
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Standby_Weak": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby_Weak": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "Recover"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Walk"
+            ],
+            "WalkBack": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Walk"
+            ],
+            "WalkRight": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Walk"
+            ],
+            "WalkLeft": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Walk"
+            ],
+            "Run": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnLeft": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Walk"
+            ],
+            "TurnRight": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirDie"
+            }
+          ]
+        },
+        "BeHitThrowToStandby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrowToGround": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_HitThrowToGround"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirDie",
+              "normalizeEnd": 0.62
+            }
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die1": [
+              "Monster_Eremite_Female_Standard_Oracle_Die",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Die1"
+            ],
+            "Die2": [
+              "Monster_Eremite_Female_Standard_Oracle_Die",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Die1"
+            ],
+            "SwimDie_BS": [],
+            "SwimDie": [
+              "Monster_Eremite_SwimDie"
+            ],
+            "SwimDie_AS": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "ComboTrigger"
+          ]
+        },
+        "Die_RagDoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AirDie": [
+              "Monster_Eremite_AirDie"
+            ]
+          }
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Alert": [
+              "Monster_Eremite_Female_Standard_Oracle_Alert",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Alert"
+            ]
+          },
+          "autoSteer": true,
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SheathWeapon": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "SheathWeapon": [
+              "Monster_Eremite_Female_Standard_Oracle_ReturnToBorn",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_SheathWeapon"
+            ]
+          },
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnEnter": [
+            "SheathWeaponTrigger"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "SheathWeaponTrigger"
+          ]
+        },
+        "Improve": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Improve": [
+              "Monster_Eremite_Female_Standard_Oracle_Improve",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Improve"
+            ]
+          },
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnEnter": [
+            "ForceImprove"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "ForceImprove"
+          ]
+        },
+        "Weak": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Weak_BS": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Weak_BS"
+            ],
+            "Weak_AS": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Weak_AS"
+            ]
+          },
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnEnter": [
+            "Weak"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "Weak",
+            "Recover"
+          ]
+        },
+        "Personality01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Personality01": [
+              "Monster_Eremite_Female_Standard_Oracle_Personality01",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Personality01"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Personality02": [
+              "Monster_Eremite_Female_Standard_Oracle_Personality02",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Personality02"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Flee": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Flee": [
+              "Monster_Eremite_Female_Standard_Oracle_ReturnToBorn",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_SheathWeapon"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "massRatio": 20.0,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "LaserAttack01_BS": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_LaserAttack01_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "LaserAttack01": [
+              "Monster_Eremite_Female_Standard_Oracle_LaserAttack01",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_LaserAttack01"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "LaserAttack01_AS": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack02_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "LaserAttack02_BS": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_LaserAttack01_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "LaserAttack02": [
+              "Monster_Eremite_Female_Standard_Oracle_LaserAttack01",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_LaserAttack01"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack02_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "LaserAttack02_AS": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAttack01": [
+              "Monster_Eremite_Female_Standard_Oracle_RangeAttack01",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_RangeAttack01"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "ComboTrigger"
+          ]
+        },
+        "Blink_RangeAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Blink_RangeAttack01": [
+              "Monster_Eremite_Female_Standard_Oracle_RangeAttack01",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_RangeAttack01"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "ComboTrigger"
+          ]
+        },
+        "RangeAttack02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAttack02": [
+              "Monster_Eremite_Female_Standard_Oracle_RangeAttack02",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_RangeAttack02"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Blink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Blink": [
+              "Monster_Eremite_Female_Standard_Oracle_Blink",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_Blink"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "ComboTrigger"
+          ]
+        },
+        "MeleeAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "MeleeAttack01": [
+              "Monster_Eremite_Female_Standard_Oracle_MeleeAttack01",
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_MeleeAttack01"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "ComboTrigger"
+          ]
+        },
+        "ComboAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ComboAttack01": [
+              "Audio_Monster_Eremite_Female_Standard_Oracle_01_ComboAttack01"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnEnter": [
+            "ComboTrigger"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

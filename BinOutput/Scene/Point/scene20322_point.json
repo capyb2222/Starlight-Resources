@@ -1,0 +1,112 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "disableInteraction": true,
+      "dungeonIds": [
+        1291
+      ],
+      "dungeonQuestConditionList": {},
+      "effectiveType": "Mirror",
+      "forbidSimpleUnlock": true,
+      "gadgetId": 70010001,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "portalShape": "",
+      "pos": {
+        "x": 335.5563,
+        "y": 288.8949,
+        "z": 286.767
+      },
+      "removeEntityIfLocked": true,
+      "titleTextID": "UI_STC_Intee_DungeonEntry",
+      "tranPos": {
+        "x": 335.5563,
+        "y": 288.8949,
+        "z": 286.767
+      },
+      "AHHKICCKJFD": [
+        6003
+      ]
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 298.8727,
+        "y": 308.9438,
+        "z": 683.1211
+      },
+      "rot": {
+        "y": 272.0755
+      },
+      "size": {
+        "x": 10.0,
+        "y": 15.0,
+        "z": 10.0
+      },
+      "tranPos": {
+        "x": 298.8727,
+        "y": 308.9438,
+        "z": 683.1211
+      },
+      "tranRot": {
+        "y": 272.0755
+      }
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 199.765,
+        "y": 313.5624,
+        "z": 622.3944
+      },
+      "rot": {
+        "y": 161.3733
+      },
+      "size": {
+        "x": 10.0,
+        "y": 10.0,
+        "z": 5.0
+      },
+      "tranPos": {
+        "x": 199.76498,
+        "y": 310.6514,
+        "z": 622.3944
+      },
+      "tranRot": {
+        "y": 161.3733
+      }
+    },
+    "4": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 297.9578,
+        "y": 312.6866,
+        "z": 449.4199
+      },
+      "rot": {
+        "y": 176.7967
+      },
+      "size": {
+        "x": 25.0,
+        "y": 20.0,
+        "z": 5.0
+      },
+      "tranPos": {
+        "x": 297.95776,
+        "y": 312.68655,
+        "z": 449.4199
+      },
+      "tranRot": {
+        "y": 176.7967
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

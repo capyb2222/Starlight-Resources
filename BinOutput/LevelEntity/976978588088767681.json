@@ -1,0 +1,18 @@
+{
+  "Level_LanternRite_SideScrollerParkour": {
+    "teamAbilities": [
+      {
+        "abilityID": "DynamicAbility_SideScrollerParkour_TeamAbility",
+        "abilityName": "DynamicAbility_SideScrollerParkour_TeamAbility",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "DynamicAbility_SideScrollerParkour_AvatarAbility",
+        "abilityName": "DynamicAbility_SideScrollerParkour_AvatarAbility",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

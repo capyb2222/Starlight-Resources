@@ -1,0 +1,68 @@
+{
+  "points": {
+    "1": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3122.929,
+        "y": 354.8355,
+        "z": 4454.611
+      },
+      "rot": {
+        "y": 180.0297
+      },
+      "tranPos": {
+        "x": 3122.929,
+        "y": 354.8355,
+        "z": 4454.611
+      },
+      "tranRot": {
+        "y": 180.0297
+      }
+    },
+    "2": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3065.162,
+        "y": 365.8452,
+        "z": 4298.399
+      },
+      "rot": {
+        "y": 287.4672
+      },
+      "tranPos": {
+        "x": 3065.162,
+        "y": 365.8452,
+        "z": 4298.399
+      },
+      "tranRot": {
+        "y": 287.4672
+      }
+    },
+    "3": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3111.379,
+        "y": 408.1818,
+        "z": 4651.346
+      },
+      "rot": {
+        "y": 274.1598
+      },
+      "tranPos": {
+        "x": 3111.3792,
+        "y": 408.18182,
+        "z": 4651.3457
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

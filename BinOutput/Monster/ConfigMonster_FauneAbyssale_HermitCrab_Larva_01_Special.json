@@ -1,0 +1,1040 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "FauneAbyssale_HermitCrab_Larva_Born",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "FauneAbyssale_Universal_AbilityAnimal",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "FauneAbyssale_Universal_AbilityAnimal_HermitCrab",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "FauneAbyssale_Universal_UnderwaterSettings",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "FauneAbyssale_Universal_Special_Endure",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 20.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "CBBAAILGAKB": [
+        11,
+        12,
+        13,
+        51,
+        301,
+        303,
+        901,
+        902,
+        903
+      ]
+    },
+    "moveSetting": {
+      "almostReachedDistanceRun": 2.0,
+      "almostReachedDistanceWalk": 2.0,
+      "moveCategory": "DiveSeafloorLandAmphibious",
+      "navMeshAgentName": "Undead01",
+      "useToTheMoon": true
+    },
+    "neurons": {
+      "DefaultSetting": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0,
+          "viewRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 3.5,
+    "skills": {
+      "302": {
+        "canUseCombatSkillCondition": true,
+        "castCondition": {
+          "pose": [
+            1,
+            3
+          ],
+          "skillAnchorRangeMin": -1.0,
+          "OIJCJFPNHAA": -1.0,
+          "CNLLHAPLINP": 2.0
+        },
+        "cd": 15.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 10.0,
+        "name": "Launch2",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Launch"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "312": {
+        "canUseCombatSkillCondition": true,
+        "castCondition": {
+          "pickRangeByRaycast": [
+            {
+              "max": 1.27,
+              "min": 0.25,
+              "raycastType": "DownToGroundOnlyInWater"
+            }
+          ],
+          "pose": [
+            11,
+            13
+          ],
+          "skillAnchorRangeMin": -1.0,
+          "OIJCJFPNHAA": -1.0
+        },
+        "cd": 10.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "Land2",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Land"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "101": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Personality1InWater",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality1InWater"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "102": {
+        "castCondition": {
+          "pose": [
+            21
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Personality1",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality1"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "111": {
+        "canUseCombatSkillCondition": true,
+        "castCondition": {
+          "pickRangeByRaycast": [
+            {
+              "max": -1.0,
+              "min": 0.25,
+              "raycastType": "DownToGroundOnlyInWater"
+            }
+          ],
+          "pose": [
+            11,
+            13
+          ],
+          "skillAnchorRangeMin": -1.0,
+          "OIJCJFPNHAA": -1.0,
+          "CNLLHAPLINP": 2.0
+        },
+        "cd": 10.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.0,
+        "name": "Personality2",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality2"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "121": {
+        "castCondition": {
+          "pose": [
+            1,
+            21,
+            3,
+            23
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Personality3",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality3"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "131": {
+        "castCondition": {
+          "pose": [
+            31
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "Personality4",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality4_BS",
+          "Personality4_Loop",
+          "Personality4_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "132": {
+        "castCondition": {
+          "pose": [
+            41
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "Personality5",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality5_BS",
+          "Personality5_Loop",
+          "Personality5_AS"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatByLostPath": true,
+      "clearThreatTimerByDistance": 0.0,
+      "clearThreatTimerByLostPath": 0.0,
+      "resistTauntLevel": "Monster_TauntLevel_6",
+      "threatBroadcastRange": 0.0,
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "NMOFDCOJNPG",
+        "ILGCJHFAKKK": {
+          "AFCPOGCGABN": 2.0,
+          "EGHMNHHBKDM": 2.0,
+          "PLAHINAJEOO": "",
+          "NMOJNKPOCAC": "Auto",
+          "NJICLOPJHIC": "Temp1"
+        }
+      },
+      {
+        "$type": "DEBBAECGHNG",
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "FILIPJDLOPK": "",
+          "GGMPHGOBMPE": "",
+          "KBJKBHJPOCG": "",
+          "MHJPFLEKFKD": "",
+          "PLAHINAJEOO": "",
+          "NMOJNKPOCAC": "Auto",
+          "NJICLOPJHIC": "Temp1"
+        }
+      },
+      {
+        "$type": "PEMOEIEBKIC",
+        "condition": {
+          "pose": [
+            2,
+            12,
+            22
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "PLAHINAJEOO": "",
+          "NMOJNKPOCAC": "Auto",
+          "NJICLOPJHIC": "Temp1"
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 5.0,
+          "PLAHINAJEOO": "",
+          "NMOJNKPOCAC": "Auto",
+          "NJICLOPJHIC": "Temp2"
+        }
+      },
+      {
+        "$type": "PCMABDKOFFG",
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "HCJPDBJNGHG": true,
+          "PLAHINAJEOO": "",
+          "NJICLOPJHIC": "Temp1"
+        }
+      },
+      {
+        "$type": "BKJOICHBMBG",
+        "condition": {
+          "pose": [
+            11,
+            13,
+            51
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "INMFFDDBKDG": -0.5,
+          "LFPJHFGPPGF": 0.1,
+          "NBHNFHJIPPJ": 0.2,
+          "EKCACAPGFAP": 0.33,
+          "DJPHHEGJFPJ": 0.5,
+          "NAFNHLHBAJC": 0.5,
+          "POCIGKNIGAC": 0.66,
+          "BNNFHMDLECP": 1.0,
+          "HFFPNGLFAHB": 1,
+          "CDOJLEHJEBD": 1.5,
+          "MEMGFFLJKME": 1.5,
+          "IDHILJJBJMC": 2.0,
+          "BAFMEDHHLGN": 3.0,
+          "MNELGOILGND": 10.0,
+          "PLAHINAJEOO": "",
+          "NJICLOPJHIC": "Temp1",
+          "FDAKOJOIJBB": {
+            "HANHKPKLJGD": 0.0,
+            "ECABPNEFFJA": 0.1,
+            "PDPHKBMJHEO": 1.0,
+            "NHONNAGCAAN": 2.0,
+            "EENALOOOJPP": 3.0,
+            "GEHMHFPMIFJ": 3.0,
+            "PCPHCPOEAHL": 3.5,
+            "GAJHHAGCOAN": 5.0,
+            "GHLPJLPMBDC": 7.0,
+            "NKKDDDMLFBO": 7.0,
+            "OGMHNNHLPCI": 7.5
+          }
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1,
+            21,
+            3,
+            23
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "LFPJHFGPPGF": 1.5,
+          "IDHILJJBJMC": 2.0,
+          "GPPKOANMLLD": 2.75,
+          "NBHNFHJIPPJ": 3.0,
+          "ELKFELJHJNA": 4.5,
+          "CGLJIIMPDOA": 10.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ],
+    "KBMKHMBNIEL": {
+      "Temp1": {
+        "ACKEFPBBONJ": 1.5,
+        "CNBFFEHONGB": 5.0,
+        "EGEBEPCEBBB": 5.0,
+        "GJLBHJAFODB": 5.0
+      },
+      "Temp2": {
+        "ACKEFPBBONJ": 3.0,
+        "CNBFFEHONGB": 5.0,
+        "EGEBEPCEBBB": 5.0,
+        "GJLBHJAFODB": 5.0
+      }
+    }
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_FauneAbyssale_HermitCrab_Mature_WalkForwardSeaBed_LP"
+          },
+          "currentStateName": "WalkForwardInWater",
+          "otherStateNames": [
+            "WalkForwardInWater"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_FauneAbyssale_HermitCrab_Mature_WalkForwardSeaBed_LP"
+          },
+          "currentStateName": "WalkBackInWater",
+          "otherStateNames": [
+            "WalkBackInWater"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_FauneAbyssale_HermitCrab_Mature_WalkForwardSeaBed_LP"
+          },
+          "currentStateName": "WalkLeftInWater",
+          "otherStateNames": [
+            "WalkLeftInWater"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_FauneAbyssale_HermitCrab_Mature_WalkForwardSeaBed_LP"
+          },
+          "currentStateName": "WalkRightInWater",
+          "otherStateNames": [
+            "WalkRightInWater"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_HermitCrab_Special_FlyInWater_LP"
+          },
+          "currentStateName": "FlyInWater",
+          "otherStateNames": [
+            "FlyInWater"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_FauneAbyssale_HermitCrab_Mature_WalkForwardSeaBed_LP"
+          },
+          "currentStateName": "WalkForwardInWater",
+          "otherStateNames": [
+            "WalkForwardInWater"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_FauneAbyssale_HermitCrab_Mature_WalkForwardSeaBed_LP"
+          },
+          "currentStateName": "WalkBackInWater",
+          "otherStateNames": [
+            "WalkBackInWater"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_FauneAbyssale_HermitCrab_Mature_WalkForwardSeaBed_LP"
+          },
+          "currentStateName": "WalkLeftInWater",
+          "otherStateNames": [
+            "WalkLeftInWater"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_FauneAbyssale_HermitCrab_Mature_WalkForwardSeaBed_LP"
+          },
+          "currentStateName": "WalkRightInWater",
+          "otherStateNames": [
+            "WalkRightInWater"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_HermitCrab_Special_FlyInWater_LP_01"
+          },
+          "currentStateName": "FlyInWater",
+          "otherStateNames": [
+            "FlyInWater"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 0.5
+    },
+    "radiusOffset": 1.0,
+    "EAKOMJFBKAC": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "DLLNPBNDMIP": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Common",
+      "dieEndTime": 0.5,
+      "dieForceDisappearTime": 4.0,
+      "dieModelFadeDelay": 0.5,
+      "dieShaderData": "MonsterDie",
+      "dieShaderEnableDurationTime": 0.1,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Grunt_Humanoid",
+      "isLockHP": true,
+      "weight": 75.0
+    }
+  },
+  "common": {
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 0.6,
+    "mass": 30.0,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 11,
+      "initialPoseParams": {
+        "intParams": {
+          "SpacialState": "1",
+          "FreeState": "1"
+        }
+      }
+    },
+    "LandInWater": {
+      "initialPoseID": 1,
+      "initialPoseParams": {
+        "intParams": {
+          "SpacialState": "0",
+          "FreeState": "1"
+        }
+      }
+    },
+    "MuteOnFloorInWater": {
+      "initialPoseID": 2,
+      "initialPoseParams": {
+        "intParams": {
+          "SpacialState": "0",
+          "FreeState": "2"
+        }
+      }
+    },
+    "MuteInWater": {
+      "initialPoseID": 12,
+      "initialPoseParams": {
+        "intParams": {
+          "SpacialState": "1",
+          "FreeState": "2"
+        }
+      }
+    },
+    "MuteShellOnFloorLandInWater": {
+      "initialPoseID": 3,
+      "initialPoseParams": {
+        "intParams": {
+          "SpacialState": "0",
+          "FreeState": "3"
+        }
+      }
+    },
+    "MuteShellOnFloorInWater": {
+      "initialPoseID": 13,
+      "initialPoseParams": {
+        "intParams": {
+          "SpacialState": "1",
+          "FreeState": "3"
+        }
+      }
+    },
+    "LandInWaterInShell": {
+      "initialPoseID": 31,
+      "initialPoseParams": {
+        "intParams": {
+          "SpacialState": "0",
+          "FreeState": "4"
+        }
+      }
+    },
+    "InWaterInShell": {
+      "initialPoseID": 51,
+      "initialPoseParams": {
+        "intParams": {
+          "SpacialState": "1",
+          "FreeState": "4"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 111
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 121
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 311
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 1
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "airFacingMove": "AirBlend",
+    "facingMove": "FourDirection",
+    "positionModifyExtra": true,
+    "raycasts": [
+      {
+        "raycastLength": 5.0,
+        "raycastType": "DownToGroundOnlyInWater",
+        "startPoint": ""
+      }
+    ],
+    "yawSpeedRatio": 2.0,
+    "HNOPJLELGKI": 30.0,
+    "KAOGBOODNNO": false,
+    "DOKMGLBFMMA": true,
+    "JJHDMJHOOAD": true,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          }
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [],
+            "WalkBack": [],
+            "WalkLeft": [],
+            "WalkRight": [],
+            "WalkForwardInWater": [],
+            "WalkBackInWater": [],
+            "WalkLeftInWater": [],
+            "WalkRightInWater": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "FlyInWater": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FlyInWater": []
+          },
+          "blendMove": "BlendMove",
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ],
+          "ELDFMOLGLPO": true
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Hit_H": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowToGround": [
+              "Monster_FauneAbyssale_HermitCrab_Larva_HitThrowToGround"
+            ],
+            "Hit_Throw_From_Struggle": []
+          },
+          "remoteForceCloseAirMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle_Absorbed": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Struggle_Absorbed": [
+              "Audio_HermitCrab_Special_01_Struggle_Absorbed"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_FauneAbyssale_HermitCrab_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "DoSkill",
+            "BeHit",
+            "WeakTrigger"
+          ]
+        },
+        "DieInWater": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DieInWater": [
+              "Monster_FauneAbyssale_HermitCrab_DieInWater"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "DoSkill",
+            "BeHit",
+            "WeakTrigger"
+          ]
+        },
+        "Land": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Land": []
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "forceSetAirMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Launch": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Launch": []
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "forceSetAirMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality1InWater": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality1InWater": [
+              "Monster_FauneAbyssale_HermitCrab_Larva_Personality01_Water",
+              "Audio_Monster_FauneAbyssale_HermitCrab_Larva_Personality1InWater"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality1": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality1": [
+              "Monster_FauneAbyssale_HermitCrab_Larva_Personality01"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality2": [
+              "Monster_FauneAbyssale_HermitCrab_Larva_Personality02",
+              "Audio_Monster_FauneAbyssale_HermitCrab_Larva_Personality2"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality3": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality3": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality4_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality4_BS": [
+              "Monster_FauneAbyssale_HermitCrab_Larva_Personality01_Water"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality4_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality4_Loop": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality4_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality4_AS": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality5_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality5_BS": [
+              "Monster_FauneAbyssale_HermitCrab_Larva_Personality01"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality5_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality5_Loop": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality5_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality5_AS": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": "",
+  "JFILMGPJIEO": [
+    "Ability_Avatar_Dive_CrabShield"
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_SpecialState",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Activated_FaceChange",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_PoseHandler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_PoseAction",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_ExitBattle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Common_ElecMuteHurt",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_ElectricBullet1_BS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_ElectricBullet1_AS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_ElectricBullet2_BS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_ElectricBullet2_AS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_ElectricBullet3_BS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_ElectricBullet3_AS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_FlyHor",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_FlyHor_RushMove",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_Deathrattle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_Activated_JumpAtk",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Electric_Activated_Deathrattle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_Deathrattle_PlayOnce",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_FlyHit",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Sylph_AlertnessTag",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        101,
+        201,
+        301,
+        211,
+        311,
+        901
+      ]
+    },
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 8.75,
+          "viewRange": 22.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 3.5,
+    "skills": {
+      "100": {
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Warning"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "castRangeMax": 22.0,
+          "castRangeMin": 2.5,
+          "pickRangeMax": 22.0,
+          "pickRangeMin": 2.5,
+          "pickRangeYMax": 3.0,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "ElectricBullet",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "ElectricBullet"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "castRangeMax": 4.5,
+          "pickRangeMax": 4.5,
+          "pickRangeYMax": 1.2,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 2.5,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.0,
+        "name": "FlyHor",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "FlyHor_BS",
+          "FlyHor_Loop",
+          "FlyHor_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "castRangeMax": 12.5,
+          "pickRangeMax": 12.5,
+          "pickRangeYMax": 2.0,
+          "pose": [
+            301
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "Activated_JumpAtk",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Activated_JumpAtk_BS",
+          "Activated_JumpAtk_Loop",
+          "Activated_JumpAtk_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "601": {
+        "castCondition": {
+          "pose": [
+            301
+          ]
+        },
+        "cd": 999999.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 9999999.0,
+        "name": "Activated",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Activated"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "701": {
+        "castCondition": {
+          "pose": [
+            211
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "Deathrattle",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Deathrattle"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "801": {
+        "castCondition": {
+          "pose": [
+            311
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "Activated_Deathrattle",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Activated_Deathrattle_BS",
+          "Activated_Deathrattle_Loop",
+          "Activated_Deathrattle_AS"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatEdgeDistance": 5.0,
+      "clearThreatTargetDistance": 30.0,
+      "clearThreatTimerByDistance": 2.0,
+      "viewAttenuation": [
+        {
+          "x": 12.0,
+          "y": 1.0
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        }
+      ],
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": "",
+          "NMOJNKPOCAC": "Spacial"
+        }
+      },
+      {
+        "$type": "LPHIFBOJEDG",
+        "condition": {
+          "pose": [
+            201,
+            301
+          ]
+        },
+        "enable": true,
+        "MIGMAAGAGIL": {
+          "301": {
+            "NJBBMEMCHEN": -1.0,
+            "FLDHHPMAKPA": 0.5,
+            "NJICLOPJHIC": ""
+          }
+        },
+        "ILGCJHFAKKK": {
+          "NJBBMEMCHEN": 0.0,
+          "FLDHHPMAKPA": 1.0,
+          "HFFPNGLFAHB": 2,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "MDOAFOELMEA",
+        "condition": {
+          "pose": [
+            201,
+            301
+          ]
+        },
+        "enable": true,
+        "MIGMAAGAGIL": {
+          "301": {
+            "EFNOIDPNODC": 0.0,
+            "OOEMLJKMKLB": 0.35,
+            "HFFPNGLFAHB": 2,
+            "BEOCLDNAGLJ": 5.0,
+            "NJICLOPJHIC": "",
+            "PLAHINAJEOO": ""
+          }
+        },
+        "ILGCJHFAKKK": {
+          "EFNOIDPNODC": 0.0,
+          "OOEMLJKMKLB": 1.0,
+          "HFFPNGLFAHB": 2,
+          "BEOCLDNAGLJ": 3.5,
+          "OKPKMIPBDOF": 13.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "BFHLKPGGPBB",
+        "condition": {
+          "pose": [
+            201
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "JAMIPHBLFFF": 0.0,
+          "MMFADHADHIO": 1.5,
+          "HFFPNGLFAHB": 2,
+          "EMDBACOAIKN": 3.0,
+          "JKHNMGFBBOP": 3.0,
+          "PCMNLPPMJFM": 6.5,
+          "MKBBLFNAAHH": 13.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": "",
+          "EMMMIFDDACA": {
+            "BOHCPIJMFPE": 0.0,
+            "LGIABIEKBOH": 0.2,
+            "PCPHCPOEAHL": 0.4,
+            "DECHPIBFNBP": 0.5,
+            "IBBAILBDOIB": 1.0,
+            "EENALOOOJPP": 2.0,
+            "GEHMHFPMIFJ": 2.0,
+            "NMEDAGCHJDM": 2.0,
+            "GHLPJLPMBDC": 4.0,
+            "NKKDDDMLFBO": 4.0
+          }
+        }
+      },
+      {
+        "$type": "ONAGBCEJFHB",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "LDGABHCKCKJ": 0.3,
+          "DBFDBLDHOIP": 1.0,
+          "LFPJHFGPPGF": 3.0,
+          "GPPKOANMLLD": 4.0,
+          "NBHNFHJIPPJ": 5.0,
+          "ELKFELJHJNA": 7.5,
+          "CGLJIIMPDOA": 12.0,
+          "KEKBGDKCMMJ": true,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_sylph_electric_flyDash_Loop"
+          },
+          "currentStateName": "FlyHor_Loop"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_sylph_electric_flyDash_Loop"
+          },
+          "currentStateName": "FlyHor_Loop"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "enableSelfAdapt": true,
+    "offset": {
+      "y": 0.5
+    },
+    "radiusOffset": 1.0,
+    "showHPBar": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "Activated_JumpAtk_Pre": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.15,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 10.0,
+            "elementType": "Electric",
+            "enBreak": 20.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV1",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackSphere",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "attachPointName": "RootNode",
+            "offset": {
+              "x": 0.0,
+              "y": -1.3,
+              "z": 0.0
+            }
+          },
+          "radius": 2.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Activated_JumpAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackSphere",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "attachPointName": "RootNode",
+            "offset": {
+              "x": 0.0,
+              "y": -1.3,
+              "z": 0.0
+            }
+          },
+          "radius": 2.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 0.2,
+      "dieForceDisappearTime": 1.0,
+      "dieShaderData": "MonsterDie",
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Grunt_Humanoid",
+      "weight": 80.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 0.6,
+    "mass": 80.0,
+    "viewSize": 1.75,
+    "ALNEIFEIBAK": true,
+    "CEGGKBLICCM": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "face": {
+    "baseFaceAnimation": "Default",
+    "characterName": "Sylph_05",
+    "intervalFaceAnimation": "Blink",
+    "maxInterval": 5.5,
+    "minInterval": 1.5
+  },
+  "headControl": {
+    "maxPitchDegree": 45.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 101
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 100
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 501
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 601
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 701
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 801
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "airFacingMove": "AirBlend",
+    "facingMove": "AirBlend",
+    "handleCombatTaskImmediately": true,
+    "monsterSizeType": "SlimeType",
+    "moveOnWater": true,
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType"
+      ]
+    },
+    "yawSpeedRatio": 2.0,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [
+              "Monster_Sylph_Born"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "StandbyFree": [],
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Activated_Standby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Activated_Standby": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Activated_Fly": [],
+            "Walk": [],
+            "Activated_Walk": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ],
+          "setAnimatorFloat": [
+            {
+              "name": "FlyMotionHor",
+              "normalizeEnd": 0.0
+            },
+            {
+              "name": "FlyMotionVer",
+              "normalizeEnd": 0.0
+            }
+          ]
+        },
+        "NormalFly": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Fly": []
+          },
+          "blendMove": "BlendMove",
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ],
+          "setAnimatorFloat": [
+            {
+              "name": "FlyMotionHor",
+              "normalizeEnd": 0.0
+            },
+            {
+              "name": "FlyMotionVer",
+              "normalizeEnd": 0.0
+            }
+          ]
+        },
+        "HitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "HitThrow": []
+          },
+          "canSyncMove": true,
+          "remoteForceCloseAirMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ]
+        },
+        "HitThrowDrop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "HitThrowDrop": []
+          },
+          "canSyncMove": true,
+          "remoteForceCloseAirMove": true
+        },
+        "HitThrowToGround": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "HitThrowToGround": []
+          },
+          "canSyncMove": true,
+          "remoteForceCloseAirMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "Activated_Hit_H": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [],
+            "Activated_Die": []
+          }
+        },
+        "SpecialState": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RandomAction01": [],
+            "RandomAction02": []
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Warning": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Warning": [
+              "Monster_Sylph_Electric_Warning"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ElectricBullet": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "ElectricBullet": [
+              "Monster_Sylph_Electric_ElectricBullet",
+              "Audio_Sylph_Electric_ElectricBullet"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FlyHor_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "FlyHor_BS": [
+              "Monster_Sylph_Electric_FlyHor_BS",
+              "Audio_Sylph_Electric_FlyHor_BS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FlyHor_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "FlyHor_Loop": [
+              "Monster_Sylph_Electric_FlyHor_Loop"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FlyHor_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "FlyHor_AS": [
+              "Audio_Sylph_Electric_FlyHor_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Deathrattle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Deathrattle": [
+              "Monster_Sylph_Die",
+              "Monster_Sylph_Electric_Deathrattle_PlayOnce"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Activated": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Activated_BS": [
+              "Monster_Sylph_Electric_Activated_Transform",
+              "Audio_Sylph_Common_Activated_BS"
+            ],
+            "Activated_AS": [
+              "Audio_Sylph_Common_Activated_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Activated_JumpAtk_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Activated_JumpAtk_BS": [
+              "Monster_Sylph_Electric_Activated_JumpAtk_BS",
+              "Audio_Sylph_Electric_Activated_JumpAtk_BS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Activated_JumpAtk_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Activated_JumpAtk_Loop": [
+              "Monster_Sylph_Electric_Activated_JumpAtk_Loop"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Activated_JumpAtk_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.01,
+          "animatorStates": {
+            "Activated_JumpAtk_AS": [
+              "Monster_Sylph_Electric_Activated_JumpAtk_AS",
+              "Audio_Sylph_Electric_Activated_JumpAtk_AS"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Activated_Deathrattle_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Activated_Deathrattle_BS": [
+              "Monster_Sylph_Electric_Deathrattle_PlayOnce",
+              "Audio_Sylph_Electric_Activated_DeathRattle_BS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Activated_Deathrattle_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Activated_Deathrattle_Loop": [
+              "Audio_Sylph_Electric_Activated_DeathRattle_Loop"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Activated_Deathrattle_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Activated_Deathrattle_AS": [
+              "Audio_Sylph_Electric_Activated_DeathRattle_AS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Unactivated": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Unactivated": [
+              "Audio_Sylph_Rock_Unactivated"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

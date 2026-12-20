@@ -1,0 +1,1874 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_FireElectricBall",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_FireTailRangeSpearElectric",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_FireChargeAttackElectric",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Electric_Cooperate_Pose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_LaserAttack_JumpToStart_Electric",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_JumpWall_JumpToStart_Electric_SP",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_PushCollider_Switch",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_JumpUpToWall",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_JumpWall_Timer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_JumpWall_Weak",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Electric_JumpWall_FireMagicBall",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Boss_JumpToWall_HidePushCollider",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_FitAttack_JumpToPos_Electric",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Electric_SetBornPos",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_JumpToAlertPos_Electric",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_LaserAttack_HidePushCollider",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Electric_DieWithIce",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Electric_Initial_Params",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Electric_Run",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_FireLaserElectric",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Electric_JumpAtk",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Boss_JumpWallBackSetPos",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_JumpBrokenRock",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_Electric_Swim_FireTailRangeSpear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_FitCharge_Electric",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_ChargeAttackArea_Electric",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_EatBlackBall",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Drake_DeepSea_ElementBurst_JumpToStartPos_Electric",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "network": {
+      "syncSkill": true
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "profiling": {},
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 100.0,
+          "viewRange": 100.0
+        },
+        "LowAlert": {
+          "feelRange": 10.0,
+          "viewRange": 10.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        },
+        "LowAlert": {
+          "DefaultPoses": "LowAlert"
+        }
+      }
+    },
+    "skillGCD": 3.0,
+    "skills": {
+      "1": {
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert",
+          "Alert_Jump"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "101": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 5.0,
+          "pose": [
+            103
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "Blink",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAtk01",
+          "NormalAtk02",
+          "NormalAtk03"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 5.0,
+          "pose": [
+            102,
+            103
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 3.0,
+        "name": "Blink",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TailAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 50.0,
+          "pose": [
+            101,
+            102,
+            103
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "MagicBallAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MagicBallAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101,
+            102
+          ]
+        },
+        "cd": 25.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 15.0,
+        "name": "JumpWallAttack",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "JumpWall_StandBy",
+          "JumpWall_JumpToStart_BS",
+          "JumpWall_JumpToStart_AS",
+          "JumpWall_BS",
+          "JumpWall_Idle",
+          "JumpWall_Attack",
+          "JumpWall_WeakBS",
+          "JumpWall_WeakLoop",
+          "JumpWall_WeakAS",
+          "JumpWall_WeakBackToGroundBS",
+          "JumpWall_WeakBackToGroundDuring",
+          "JumpWall_WeakBackToGroundAS"
+        ],
+        "triggerCDOnStart": true,
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "9001": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101,
+            102
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "Random",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "BattleShow"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "701": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 10.0,
+          "pose": [
+            101,
+            102,
+            103
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "Blink",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "ChargeAttack_BS",
+          "ChargeAttack_Loop",
+          "ChargeAttack_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "702": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101,
+            102,
+            103
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 7.5,
+        "name": "ChargeAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "ChargeAttack_BS",
+          "ChargeAttack_Loop",
+          "ChargeAttack_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "801": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 20.0,
+          "pose": [
+            101,
+            102,
+            103
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 3.0,
+        "name": "TailRangeAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TailRangeAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "802": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 3.0,
+        "name": "TailRangeAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "TailRangeAttack"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "3": [
+          401,
+          701,
+          801
+        ],
+        "4": [
+          701,
+          801
+        ],
+        "5": [
+          702,
+          802
+        ]
+      },
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatEdgeDistance": 100.0,
+      "clearThreatTargetDistance": 100.0,
+      "resistTauntLevel": "Monster_TauntLevel_5",
+      "PCFOPJDNJFA": true,
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101,
+            102,
+            103
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "CLLCHOPLIHF": 5,
+          "COGIPAALLPM": 20.0,
+          "NFMJLCDMOEO": 30.0,
+          "EPBJILKKBMM": 99.0,
+          "NJICLOPJHIC": ""
+        },
+        "MIGMAAGAGIL": {
+          "102": {
+            "HFFPNGLFAHB": 1,
+            "CLLCHOPLIHF": 5,
+            "COGIPAALLPM": 20.0,
+            "NFMJLCDMOEO": 30.0,
+            "EPBJILKKBMM": 99.0,
+            "NJICLOPJHIC": ""
+          }
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "AMBEGNKNHAK",
+        "condition": {
+          "pose": [
+            201
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "ANIEJLGBILJ": 0.0,
+          "OIINGNDOJJL": 0.0,
+          "IDHILJJBJMC": 1.0,
+          "IMAACDJOIBC": 1.0,
+          "JGJLMCKLAPN": 3.0,
+          "BEKGBIJPMIP": 33.0,
+          "NJICLOPJHIC": "",
+          "IHGAGOBHGPE": [
+            "NormalIdle",
+            "SwimWalk",
+            "Swim",
+            "SwimAttack",
+            "SwimSkill"
+          ]
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.2,
+          "LFPJHFGPPGF": 5.0,
+          "GPPKOANMLLD": 7.5,
+          "NBHNFHJIPPJ": 7.5,
+          "CGLJIIMPDOA": 25.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_drake_deepSea_common_jumpWall_weakLoop"
+          },
+          "currentStateName": "JumpWall_WeakLoop"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_drake_deepSea_common_jumpWall_weakLoop"
+          },
+          "currentStateName": "JumpWall_WeakLoop"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 0.3,
+      "z": 0.5
+    },
+    "offsetType": "Character",
+    "radiusOffset": 0.6,
+    "size": "Grand",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "cameraAdjustMap": {
+    "default": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "enterRadius": 30.0,
+      "enterShape": "CircleR30",
+      "exitRadius": 50.0,
+      "exitShape": "CircleR50",
+      "fov": 47.5,
+      "heightAdjust": 1.0,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 50.0,
+      "sphericalYUp": 50.0,
+      "zoom": 10.0
+    }
+  },
+  "combat": {
+    "animEvents": {
+      "RushAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 50.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "size": {
+            "x": 6.0,
+            "y": 3.0,
+            "z": 4.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk01": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "enBreak": 50.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.0,
+              "y": -1.0,
+              "z": -0.7
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 4.0,
+          "radius": 4.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk02": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "enBreak": 50.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 1.5,
+              "y": -1.0,
+              "z": 1.0
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 4.0,
+          "radius": 5.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk03": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeRange": 0.06,
+            "shakeTime": 0.24,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 3.5,
+              "y": -1.0,
+              "z": -0.5
+            }
+          },
+          "height": 4.0,
+          "radius": 4.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "TailMeleeAttack": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.3,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "elementType": "Electric",
+            "enBreak": 50.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": -0.5,
+              "z": 0.0
+            }
+          },
+          "height": 3.0,
+          "radius": 8.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "JumpAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 25.0,
+            "shakeRange": 0.16,
+            "shakeTime": 0.24,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": -0.5,
+              "z": 0.0
+            }
+          },
+          "height": 3.5,
+          "radius": 6.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Common",
+      "dieEndTime": 1.5,
+      "dieForceDisappearTime": 2.5,
+      "dieShaderData": "MonsterDie",
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 250.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.5,
+    "mass": 10000.0,
+    "modelHeight": 4.0,
+    "useGrassDisplacement": true,
+    "viewSize": 3.0,
+    "AOKPAJABCKP": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby",
+      "NormalMove/WalkForward"
+    ],
+    "maxPitchDegree": 20.0,
+    "maxYawDegree": 10.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 501
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 601
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 701
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 801
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 901
+    }
+  ],
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "facingMove": "FourDirection",
+    "moveOnWater": true,
+    "velocityForce": {
+      "excludeForces": [
+        "WindZoneType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "specialPoint": {
+    "bulletAim": "RootNode",
+    "elementAbsorb": "RootNode",
+    "elementDrop": "RootNode",
+    "elementPendant": "",
+    "ignoreTransform": true,
+    "selectedPointRadius": 2.5,
+    "selectedPoints": [
+      "LockPoint"
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Walk_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward_BS": [
+              "Monster_Drake_DeepSea_Electric_RushBSEffect",
+              "Audio_Monster_Drake_Deepsea_Common_WalkForward_BS"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Walk_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward_AS": [
+              "Monster_Drake_DeepSea_Electric_RushASEffect",
+              "Audio_Monster_Drake_Deepsea_Common_WalkForward_AS"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward_Loop": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WalkFree": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkFree": [
+              "Audio_Monster_Drake_Deepsea_Common_WalkFree"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "SwimWalk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SwimWalk": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Turn": [
+              "Audio_Monster_Drake_Deepsea_Common_Turn"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Turn2": [
+              "Audio_Monster_Drake_Deepsea_Common_Turn"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn3": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Turn3": [
+              "Audio_Monster_Drake_Deepsea_Common_Turn"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Monster_Drake_Deepsea_Common_Hit_L"
+            ],
+            "Hit_H": [
+              "Audio_Monster_Drake_Deepsea_Common_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": [],
+            "HitThrowToGround": [
+              "Audio_Monster_Drake_Deepsea_Common_AirDie"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die_01": [
+              "Audio_Monster_Drake_Deepsea_Common_Die_01"
+            ],
+            "Die_02": [
+              "Audio_Monster_Drake_Deepsea_Common_Hit_H"
+            ]
+          }
+        },
+        "Alert_Jump": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert_Jump": [
+              "Monster_Drake_DeepSea_JumpToAlertPos_Electric",
+              "Audio_Monster_Drake_Deepsea_Common_Alert_Jump"
+            ]
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Monster_Drake_DeepSea_AlertEffect",
+              "Audio_Monster_Drake_Deepsea_Common_Alert"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtk01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk01": [
+              "Monster_Drake_DeepSea_MeleeAttack1",
+              "Audio_Monster_Drake_Deepsea_Common_NormalAtk01"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtk02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk02": [
+              "Monster_Drake_DeepSea_MeleeAttack2",
+              "Audio_Monster_Drake_Deepsea_Common_NormalAtk02"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtk03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk03": [
+              "Monster_Drake_DeepSea_MeleeAttack3",
+              "Audio_Monster_Drake_Deepsea_Common_NormalAtk03"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TailAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TailAttack": [
+              "Monster_Drake_DeepSea_Electric_TailMeleeAttack",
+              "Audio_Monster_Drake_Deepsea_Electrick_TailAttackElectrick"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MagicBallAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MagicBallAttack": [
+              "Monster_Drake_DeepSea_MagicBallElectric",
+              "Audio_Monster_Drake_Deepsea_Common_MagicBallAttack"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_JumpToStart_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpWall_JumpToStart_BS": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_BS"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "JumpToIcePillar"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_JumpToStart_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpWall_JumpToStart_AS": [
+              "Monster_Drake_DeepSea_JumpWall_JumpToStart_Electric_SP",
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_During"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpWall_BS": [
+              "Monster_Drake_DeepSea_JumpWall_Timer",
+              "Audio_Monster_Drake_Deepsea_Common_JumpWall_BS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_Idle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpWall_Idle": [
+              "Monster_Drake_DeepSea_JumpWallAtk_Loop"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_Attack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "JumpWall_Attack": [
+              "Monster_Drake_DeepSea_Electric_JumpWall_FireMagicBall",
+              "Audio_Monster_Drake_Deepsea_Common_JumpWall_Attack"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_WeakBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpWall_WeakBS": [
+              "Monster_Drake_DeepSea_JumpWall_DropWeakEffect",
+              "Audio_Monster_Drake_Deepsea_Common_JumpWall_WeakBS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_WeakLoop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpWall_WeakLoop": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_WeakAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpWall_WeakAS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_BackWarning": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpWall_BackWarning": [
+              "Monster_Drake_DeepSea_Boss_JumpWallBackSetPos"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_WeakBackToGroundBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpWall_WeakBackToGroundBS": [
+              "Monster_Drake_DeepSea_JumpWallBackDust",
+              "Audio_Monster_Drake_Deepsea_Common_JumpWall_WeakBackToGroundBS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_WeakBackToGroundDuring": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpWall_WeakBackToGroundDuring": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpWall_WeakBackToGroundDuring"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpWall_WeakBackToGroundAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpWall_WeakBackToGroundAS": [
+              "Monster_Drake_DeepSea_Electric_JumpWallBackAttack",
+              "Audio_Monster_Drake_Deepsea_Common_JumpWall_WeakBackToGroundAS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToFit_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToFit_BS": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToFit_During": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToFit_During": [
+              "Monster_Drake_DeepSea_FitAttack_JumpToPos_Electric",
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_During"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToFit_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToFit_AS": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FitAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "FitAttack_BS": [
+              "Monster_Drake_DeepSea_Electric_FitAttack_TailEffect",
+              "Audio_Monster_Drake_Deepsea_Common_FitAttack_BS"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FitAttack_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "FitAttack_Loop": [
+              "Monster_Drake_DeepSea_Boss_Fit_Sync"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FitAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "FitAttack_AS": [
+              "Audio_Monster_Drake_Deepsea_Common_FitAttack_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToLaser_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToLaser_BS": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToLaser_During": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToLaser_During": [
+              "Monster_Drake_DeepSea_LaserAttack_JumpToPos_Electric",
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_During"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToLaser_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToLaser_AS": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack_Animove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "LaserAttack_Animove": [
+              "Monster_Drake_DeepSea_Electric_LaserAttack_EffectBS",
+              "Audio_Monster_Drake_Deepsea_Electric_LaserAttack_Animov"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack_Promove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "LaserAttack_Promove": [
+              "Audio_Monster_Drake_Deepsea_Common_LaserAttack_Promove"
+            ]
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack_FireLaser": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "LaserAttack_FireLaser": [
+              "Monster_Drake_DeepSea_Boss_Fit_Sync",
+              "Monster_Drake_DeepSea_Electric_LaserFire",
+              "Audio_Monster_Drake_Deepsea_25Electric_LaserAttack_FireLaser_VO"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "LaserAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "LaserAttack_AS": [
+              "Audio_Monster_Drake_Deepsea_Common_FitAttack_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ChargeAttack_BS": [
+              "Monster_Drake_DeepSea_ChargeAttackElectricBS",
+              "Audio_Monster_Drake_Deepsea_Common_ChargeAttack_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAttack_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ChargeAttack_Loop": [
+              "Audio_Monster_Drake_Deepsea_Common_ChargeAttack_Loop"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ChargeAttack_AS": [
+              "Audio_Monster_Drake_Deepsea_Common_ChargeAttack_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TailRangeAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TailRangeAttack": [
+              "Monster_Drake_DeepSea_TailRangeElectricAttack",
+              "Audio_Monster_Drake_Deepsea_Common_TailRangeAttack"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToSwim_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToSwim_BS": []
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToSwim_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToSwim_AS": [
+              "Monster_Drake_DeepSea_GoToSwim",
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_During"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Swim": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Swim": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SwimAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SwimAttack": [
+              "Monster_Drake_DeepSea_Electric_SwimAttack",
+              "Audio_Monster_Drake_Deepsea_Common_SwimAttack"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SwimSkill": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SwimSkill": [
+              "Monster_Drake_DeepSea_Electric_SwimAttack",
+              "Audio_Monster_Drake_Deepsea_Common_SwimAttack"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpAttack_BS": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpAttack": [
+              "Monster_Drake_DeepSea_Electric_JumpAtk",
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_During"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpAttack_AS": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BattleShow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BattleShow": [
+              "Monster_Drake_DeepSea_AlertEffect",
+              "Audio_Monster_Drake_Deepsea_Common_Alert"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Improve": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Improve": [
+              "Monster_Drake_DeepSea_EatBall",
+              "Audio_Monster_Drake_Deepsea_Common_Improve_Absorb"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "GoDying": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "GoDying": [
+              "Audio_Monster_Drake_Deepsea_Common_Die_01"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Dying": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Dying": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BackToLife": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BackToLife": [
+              "Audio_Monster_Drake_Deepsea_Common_BackToLife"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToElementBurst_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToElementBurst_BS": [
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpToElementBurst_During": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpToElementBurst_During": [
+              "Monster_Drake_DeepSea_ElementBurst_JumpToPos_Electric",
+              "Audio_Monster_Drake_Deepsea_Common_JumpToFit_During"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ElementBurst": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ElementBurst_BS": [
+              "Monster_Drake_DeepSea_Electric_ElementBurstBS",
+              "Audio_Monster_Drake_Deepsea_Electric_ElementAttack_BS"
+            ],
+            "ElementBurst_Loop": [
+              "Monster_Drake_DeepSea_Boss_Fit_Sync",
+              "Audio_Monster_Drake_Deepsea_Common_ChargeAttack_Loop"
+            ],
+            "ElementBurst_AS": [
+              "Audio_Monster_Drake_Deepsea_Common_ChargeAttack_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ElementBurst_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ElementBurst_Recover": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

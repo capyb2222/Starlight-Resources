@@ -1,0 +1,1844 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_HitSpecial",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Pose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_RepairPose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_CoilHanler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_ReturnToBorn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Alert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Freeze",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Move_Effect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_CoilEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Recover_Effect_Ousia_Coil02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Recover_Effect_Pneuma_Coil02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_RangeAttack01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_NormalAttack01_L_Damage",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_NormalAttack01_R_Damage",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_NormalAttack01_All_Damage",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Ousia_RushMove_Damage_01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Ousia_RushMove_Damage_02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Ousia_RushMove_DamageHandle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Ousia_MeleeAttack01_DamageHandle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Recover_Ousia",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_Recover_Pneuma",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_RecoverEffect_Pneuma",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Excavator_RecoverEffect_Ousia",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "buddySetting": {
+      "buddyFeatureTagIDs": [
+        4025
+      ],
+      "enable": true
+    },
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "profiling": {},
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 3.0,
+          "viewRange": 6.0
+        },
+        "Work": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "viewRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        },
+        "WorkTemplate": {
+          "DefaultPoses": "Work"
+        }
+      }
+    },
+    "skillGCD": 2.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 1.0
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 2.0
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 3.0
+      },
+      {
+        "skillGroupCDID": 5,
+        "skillGroupCDTime": 15.0
+      }
+    ],
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pose": [
+            1,
+            11,
+            21
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "Alert",
+        "publicCDGroup": "",
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "111": {
+        "castCondition": {
+          "pose": [
+            201,
+            9002,
+            9003
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "Ousia_Alert",
+        "publicCDGroup": "",
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Ousia_Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "121": {
+        "castCondition": {
+          "pose": [
+            301,
+            9001
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "Pneuma_Alert",
+        "publicCDGroup": "",
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Pneuma_Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 3.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 3.0,
+        "initialCDUpperRange": 5.0,
+        "name": "NormalAttack01",
+        "priority": 3,
+        "publicCDGroup": "MachinaIustitia_Elite_MeleeAtk",
+        "stateIDs": [
+          "NormalAttack02_BS",
+          "NormalAttack02_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "202": {
+        "castCondition": {
+          "pickRangeMax": 8.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 12.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 7.0,
+        "initialCDUpperRange": 3.0,
+        "name": "NormalAttack02",
+        "priority": 3,
+        "publicCDGroup": "MachinaIustitia_Elite_MeleeAtk",
+        "stateIDs": [
+          "NormalAttack01_BS",
+          "NormalAttack01_Loop",
+          "NormalAttack01_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "211": {
+        "castCondition": {
+          "pickRangeMax": 30.0,
+          "pickRangeMin": 8.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 4.0,
+        "cdUpperRange": 3.0,
+        "combatSkillType": "RangedAttack",
+        "faceTarget": true,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 6.0,
+        "initialCDUpperRange": 3.0,
+        "name": "Rangeattack01",
+        "priority": 2,
+        "publicCDGroup": "MachinaIustitia_Elite_RangeAtk",
+        "stateIDs": [
+          "RangeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 5.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Ousia_NormalAttack01",
+        "priority": 3,
+        "publicCDGroup": "MachinaIustitia_Elite_MeleeAtk",
+        "stateIDs": [
+          "Ousia_NormalAttack01_BS",
+          "Ousia_NormalAttack01_AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "311": {
+        "castCondition": {
+          "castRangeMax": 25.0,
+          "castRangeMin": 10.0,
+          "pickRangeMax": 25.0,
+          "pickRangeMin": 10.0,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 3.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Ousia_RushMove01",
+        "priority": 3,
+        "publicCDGroup": "MachinaIustitia_Elite_MeleeAtk",
+        "skillGroupCDID": 2,
+        "stateIDs": [
+          "Ousia_RushMove_BS",
+          "Ousia_RushMove_Loop",
+          "Ousia_RushMove_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "312": {
+        "castCondition": {
+          "castRangeMax": 8.0,
+          "pickRangeMax": 8.0,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 7.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "Ousia_MeleeAttack01",
+        "priority": 3,
+        "publicCDGroup": "MachinaIustitia_Elite_MeleeAtk",
+        "skillGroupCDID": 2,
+        "stateIDs": [
+          "Ousia_RushMove02_BS",
+          "Ousia_RushMove02_Loop",
+          "Ousia_RushMove02_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "321": {
+        "castCondition": {
+          "castRangeMax": 8.0,
+          "pickRangeMax": 8.0,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 15.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Ousia_MeleeAttack01",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 5,
+        "stateIDs": [
+          "Ousia_MeleeAttack01_AS",
+          "Ousia_MeleeAttack01_Loop",
+          "Ousia_MeleeAttack01_BS"
+        ],
+        "FLIBAPAEACB": "",
+        "LAKBPBANCLN": [
+          "MachinaIustitia_Elite_MeleeAtk",
+          "MachinaIustitia_Excavator_MeleeAttack01"
+        ]
+      },
+      "322": {
+        "castCondition": {
+          "castRangeMax": 8.0,
+          "pickRangeMax": 8.0,
+          "pose": [
+            201
+          ]
+        },
+        "cd": 15.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "name": "Ousia_MeleeAttack01",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 5,
+        "stateIDs": [
+          "Ousia_MeleeAttack01_AS",
+          "Ousia_MeleeAttack01_Loop",
+          "Ousia_MeleeAttack01_BS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": "",
+        "LAKBPBANCLN": [
+          "MachinaIustitia_Elite_MeleeAtk",
+          "MachinaIustitia_Excavator_MeleeAttack01"
+        ]
+      },
+      "501": {
+        "castCondition": {
+          "pose": [
+            102
+          ]
+        },
+        "cd": 99999.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 1.0,
+        "name": "Passive_Activate",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "OusiaActivate"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "511": {
+        "castCondition": {
+          "globalValues": [
+            "_MACHINAIUSTITIA_SELFRECOVER_"
+          ],
+          "globalValuesTargetType": "SELF",
+          "pose": [
+            101
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "name": "Active_Activate",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "stateIDs": [
+          "OusiaActivate"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatByLostPath": true,
+      "clearThreatTimerByLostPath": 15.0,
+      "resistTauntLevel": "Monster_TauntLevel_3",
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.8
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        },
+        {
+          "x": 25.0,
+          "y": 0.3
+        },
+        {
+          "x": 30.0,
+          "y": 0.2
+        }
+      ],
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "AMBEGNKNHAK",
+        "condition": {
+          "pose": [
+            101,
+            201,
+            301
+          ]
+        },
+        "enable": true,
+        "MIGMAAGAGIL": {
+          "301": {
+            "ANIEJLGBILJ": 0.0,
+            "IDHILJJBJMC": 0.4,
+            "JGJLMCKLAPN": 2.5,
+            "IMAACDJOIBC": 3.0,
+            "BEKGBIJPMIP": 15.0,
+            "NJICLOPJHIC": "",
+            "IHGAGOBHGPE": [
+              "SurroundTurn",
+              "Turn"
+            ]
+          }
+        },
+        "ILGCJHFAKKK": {
+          "ANIEJLGBILJ": 0.0,
+          "IDHILJJBJMC": 0.4,
+          "BEKGBIJPMIP": 2.0,
+          "JGJLMCKLAPN": 2.5,
+          "IMAACDJOIBC": 3.0,
+          "NJICLOPJHIC": "",
+          "IHGAGOBHGPE": [
+            "SurroundTurn",
+            "Turn"
+          ]
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1,
+            11,
+            21
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.3,
+          "LFPJHFGPPGF": 3.0,
+          "GPPKOANMLLD": 5.0,
+          "NBHNFHJIPPJ": 5.0,
+          "CGLJIIMPDOA": 15.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Plough_LP"
+          },
+          "currentStateName": "Plough",
+          "otherStateNames": [
+            "Plough"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Vfx_Monster_MachinaIustitia_Excavator_Ousia_MeleeAttack01_Loop_LP"
+          },
+          "currentStateName": "Ousia_MeleeAttack01_Loop",
+          "otherStateNames": [
+            "Ousia_MeleeAttack01_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Plough_LP"
+          },
+          "currentStateName": "PloughOnGround",
+          "otherStateNames": [
+            "PloughOnGround"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Ousia_RushMove_Loop_LP"
+          },
+          "currentStateName": "Ousia_RushMove_Loop",
+          "otherStateNames": [
+            "Ousia_RushMove_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Ousia_RushMove_Loop_LP"
+          },
+          "currentStateName": "Ousia_RushMove02_Loop",
+          "otherStateNames": [
+            "Ousia_RushMove02_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "Walk",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "Run",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "WalkLToR",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "WalkRToL",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "TurnLeft",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "TurnRight",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Plough_LP"
+          },
+          "currentStateName": "Plough",
+          "otherStateNames": [
+            "Plough"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Vfx_Monster_MachinaIustitia_Excavator_Ousia_MeleeAttack01_Loop_LP"
+          },
+          "currentStateName": "Ousia_MeleeAttack01_Loop",
+          "otherStateNames": [
+            "Ousia_MeleeAttack01_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Plough_LP"
+          },
+          "currentStateName": "PloughOnGround",
+          "otherStateNames": [
+            "PloughOnGround"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Ousia_RushMove_Loop_LP"
+          },
+          "currentStateName": "Ousia_RushMove_Loop",
+          "otherStateNames": [
+            "Ousia_RushMove_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Ousia_RushMove_Loop_LP"
+          },
+          "currentStateName": "Ousia_RushMove02_Loop",
+          "otherStateNames": [
+            "Ousia_RushMove02_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "Walk",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "Run",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "WalkLToR",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "WalkRToL",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "TurnLeft",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_MachinaIustitia_Excavator_01_Walk_LP"
+          },
+          "currentStateName": "TurnRight",
+          "otherStateNames": [
+            "Walk",
+            "Run",
+            "WalkLToR",
+            "WalkRToL",
+            "TurnLeft",
+            "TurnRight"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "enableSelfAdapt": true,
+    "offset": {
+      "y": -0.5
+    },
+    "offsetType": "Character",
+    "radiusOffset": 1.0,
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "NormalAtk01_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.35,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.5,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 1.25,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk01_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.35,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.5,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 1.25,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk01_03": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeRange": 0.1,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 3.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "onGround": true
+          },
+          "height": 1.25,
+          "radius": 2.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Ousia_NormalAttack01_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeRange": 0.1,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 3.5,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "onGround": true
+          },
+          "height": 1.25,
+          "radius": 3.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Ousia_NormalAttack01_Loop": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.1,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Fire",
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeRange": 0.1,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackSphere",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "attachPointName": "SawCore",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "useRotation": true
+          },
+          "radius": 1.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Ousia_NormalAttack01_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeRange": 0.1,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 3.5,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "onGround": true
+          },
+          "height": 1.25,
+          "radius": 3.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Ousia_MeleeAttack01_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeRange": 0.1,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "onGround": true
+          },
+          "height": 1.25,
+          "radius": 6.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Ousia_MeleeAttack01_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeRange": 0.1,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "onGround": true
+          },
+          "height": 1.25,
+          "radius": 6.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Common",
+      "dieEndTime": 1.5,
+      "dieForceDisappearTime": 3.0,
+      "dieShaderData": "MonsterDie",
+      "hasAnimatorDie": true,
+      "useRagDoll": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 300.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 5.0,
+    "mass": 10000.0,
+    "modelHeight": 4.0,
+    "scale": 1.2,
+    "useGrassDisplacement": true,
+    "viewSize": 1.5,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "GrabAttachPoint"
+    },
+    "sheathPoint": ""
+  },
+  "headControl": {
+    "animStates": [
+      "NormalMove/Walk",
+      "NormalIdle/Standby",
+      "NormalMove/Run"
+    ],
+    "maxPitchDegree": 0.0,
+    "maxYawDegree": 90.0,
+    "speed": 0.5,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    },
+    "Pneuma": {
+      "initialPoseID": 21
+    },
+    "Ousia": {
+      "initialPoseID": 11
+    },
+    "Grab": {
+      "initialPoseID": 9001,
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "9001"
+        }
+      }
+    },
+    "Plough": {
+      "initialPoseID": 9002,
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "9002"
+        }
+      }
+    },
+    "Plough_Move": {
+      "initialPoseID": 9003,
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "9003"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 202
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 211
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 311
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 321
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 411
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType"
+      ]
+    },
+    "yawSpeedRatio": 0.4,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "partControl": {
+    "parts": [
+      {
+        "angularSpeed": 1200.0,
+        "defaultEnable": false,
+        "doOnUnEabled": "RotateToForward",
+        "forwardBy": "NamedTransform",
+        "forwardByTransName": "GatlinControl01",
+        "limitHorizontal": 29.0,
+        "limitVertical": 5.0,
+        "partRootName": "GatlinControl",
+        "rotateBy": "ForwardTransLocal",
+        "MCKFMEJNGLC": true,
+        "FLCACLGFODK": ""
+      }
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [],
+            "Run": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "SurroundTurn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkLToR": [],
+            "WalkRToL": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "followAnimRotation": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnRight": [],
+            "TurnLeft": []
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "followAnimRotation": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "HitSpecial": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitSpecial_Ousia": [
+              "Audio_Monster_MachinaIustitia_Excavator_01_HitSpecial_Ousia"
+            ],
+            "HitSpecial_Pneuma": [
+              "Audio_Monster_MachinaIustitia_Excavator_01_HitSpecial_Pneuma"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitSpecialTrigger"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "HitSpecialTrigger"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Monster_MachinaIustitia_Excavator_01_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Die_RagDoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die_RagDoll": []
+          },
+          "enableRagDoll": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "OusiaActivate": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "OusiaActivate": [
+              "Monster_MachinaIustitia_Excavator_ReCover_Ousia",
+              "Audio_Monster_MachinaIustitia_Excavator_01_OusiaActivate"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Plough": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Plough": []
+          },
+          "canDoSkill": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "PloughOnGround": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "PloughOnGround": []
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Pneuma_Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Pneuma_Alert": [
+              "Monster_MachinaIustitia_Excavator_Alert",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Pneuma_Alert"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_Alert": [
+              "Monster_MachinaIustitia_Excavator_Alert",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_Alert"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Monster_MachinaIustitia_Excavator_Alert"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack01_BS": [
+              "Monster_MachinaIustitia_Excavator_NormalAtk01_BS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_NormalAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAttack02_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack02_BS": [
+              "Monster_MachinaIustitia_Excavator_NormalAtk01_BS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_NormalAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAttack01_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack01_Loop": [
+              "Monster_MachinaIustitia_Excavator_NormalAtk01_Loop",
+              "Audio_Monster_MachinaIustitia_Excavator_01_NormalAttack01_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack01_AS": [
+              "Monster_MachinaIustitia_Excavator_NormalAtk01_AS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_NormalAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAttack02_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack02_AS": [
+              "Monster_MachinaIustitia_Excavator_NormalAtk01_AS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_NormalAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack01": [
+              "Monster_MachinaIustitia_Excavator_RangeAttack01",
+              "Audio_Monster_MachinaIustitia_Excavator_01_RangeAttack01"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_NormalAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_NormalAttack01_BS": [
+              "Monster_MachinaIustitia_Excavator_Ousia_RushMove_BS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_NormalAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_NormalAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_NormalAttack01_AS": [
+              "Monster_MachinaIustitia_Excavator_Ousia_RushMove_AS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_NormalAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_RushMove_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_RushMove_BS": [
+              "Monster_MachinaIustitia_Excavator_Ousia_RushMove_BS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_NormalAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_RushMove_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_RushMove_Loop": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_RushMove_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_RushMove_AS": [
+              "Monster_MachinaIustitia_Excavator_Ousia_RushMove_AS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_NormalAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_RushMove02_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_RushMove02_BS": [
+              "Monster_MachinaIustitia_Excavator_Ousia_RushMove_BS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_NormalAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_RushMove02_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_RushMove02_Loop": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_RushMove02_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_RushMove02_AS": [
+              "Monster_MachinaIustitia_Excavator_Ousia_RushMove_AS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_NormalAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_MeleeAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_MeleeAttack01_BS": [
+              "Monster_MachinaIustitia_Excavator_Ousia_MeleeAttack01_BS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_MeleeAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_MeleeAttack01_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_MeleeAttack01_Loop": [
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_MeleeAttack01_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Ousia_MeleeAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ousia_MeleeAttack01_AS": [
+              "Monster_MachinaIustitia_Excavator_Ousia_MeleeAttack01_AS",
+              "Audio_Monster_MachinaIustitia_Excavator_01_Ousia_MeleeAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": "",
+  "EOFBFGONICN": {
+    "KAENAKOCGIC": 5.0,
+    "HOEJLPNCMAD": true,
+    "FLHHOLEBFBO": "",
+    "INBPIPMAMOA": "SphericalWheelRoot",
+    "PPBCELPLPON": [
+      "TurnRight",
+      "TurnLeft",
+      "WalkLToR",
+      "WalkRToL",
+      "Pneuma_NormalAttack01"
+    ]
+  }
+}

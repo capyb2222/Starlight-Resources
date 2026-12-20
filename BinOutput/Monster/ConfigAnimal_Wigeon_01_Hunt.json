@@ -1,0 +1,657 @@
+{
+  "abilities": [
+    {
+      "abilityID": "AIStateInitial",
+      "abilityName": "Animal_Wigeon_AIStateInitial",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Random",
+      "abilityName": "Animal_Wigeon_Random",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "FlyDown",
+      "abilityName": "Animal_Wigeon_FlyDown",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "FlyUp",
+      "abilityName": "Animal_Wigeon_FlyUp",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ToWander",
+      "abilityName": "Animal_Wigeon_ToWander",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ToIdle",
+      "abilityName": "Animal_Wigeon_ToIdle",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Animal_Wigeon_Flee",
+      "abilityName": "Animal_Wigeon_Flee",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Bird_Feather",
+      "abilityName": "Animal_Wigeon_FlyEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Animal_Wigeon_Disappear",
+      "abilityName": "Animal_Wigeon_Disappear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Boar_Hunt_BeCaptured_Disappear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Hunt_Sneak_Attract_Effect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Hunt_AlertHideBillboard",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Wigeon_Hunt_Disappear",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "moveCategory": "Water",
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT",
+        "FEAR"
+      ],
+      "Surround": [
+        "HIT",
+        "SURROUND"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 7.0,
+          "hearAttractionRange": 8.0,
+          "sensitivity": 2.5,
+          "viewRange": 7.0
+        }
+      }
+    },
+    "skillGCD": 2.5,
+    "skills": {
+      "2": {
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "101": {
+        "castCondition": {
+          "pose": [
+            2
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 25.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.5,
+        "initialCDUpperRange": 5.0,
+        "name": "Personality_101",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality_101"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "102": {
+        "castCondition": {
+          "pose": [
+            2
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 25.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.5,
+        "initialCDUpperRange": 5.0,
+        "name": "Personality_102",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality_102"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "103": {
+        "castCondition": {
+          "pose": [
+            2
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 25.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.5,
+        "initialCDUpperRange": 5.0,
+        "name": "Personality_103",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality_103"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pose": [
+            2
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 5.0,
+        "initialCDUpperRange": 5.0,
+        "name": "ToWander",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "ToWander"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "202": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 20.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 20.0,
+        "initialCDUpperRange": 20.0,
+        "name": "ToIdle",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "ToIdle"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1001": {
+        "castCondition": {
+          "pose": [
+            1,
+            2
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "SurroundAction",
+        "publicCDGroup": "",
+        "skillType": "ActionPoint",
+        "stateIDs": [
+          "SurroundAction"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatTargetDistance": 15.0,
+      "clearThreatTimerByDistance": 1.0,
+      "feelThreatGrow": 67.0,
+      "threatDecreaseSpeed": 100.0,
+      "viewAttenuation": [
+        {
+          "x": 5.0,
+          "y": 1.0
+        },
+        {
+          "x": 10.0,
+          "y": 0.75
+        }
+      ],
+      "viewThreatGrow": 35.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    }
+  },
+  "animal": {
+    "tickAbilityElement": false,
+    "CDDNIMDGKPC": false
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 0.6
+    },
+    "offsetType": "Character",
+    "showDistance": 50.0,
+    "showHPBar": true,
+    "size": "Small",
+    "CJGIKBIDGPA": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "captureGroup": {
+    "defaultConfig": {
+      "captureEffect": "Eff_SceneObj_CatchAnimal_CaughtSuccess"
+    }
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Animal_Lv2"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 2.0,
+      "dieForceDisappearTime": 10.0,
+      "fallWhenAirDie": false
+    },
+    "property": {
+      "endureType": "Monster_Minion",
+      "weight": 40.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 0.7,
+    "mass": 9999999.0,
+    "scale": 1.5,
+    "viewSize": 1.5
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "globalValue": {
+    "initServerGlobalValues": {
+      "SGV_STAGE": 1.0
+    },
+    "serverGlobalValues": [
+      "SGV_STAGE"
+    ]
+  },
+  "initialPoses": {
+    "Default": {},
+    "FlyDown": {
+      "initialPoseID": 901,
+      "initialPoseParams": {
+        "boolParams": {
+          "FlyState": "true"
+        }
+      }
+    },
+    "Idle": {
+      "initialPoseID": 2,
+      "initialPoseParams": {
+        "boolParams": {
+          "FlyState": "false",
+          "WanderState": "false"
+        }
+      }
+    },
+    "Hunt_Sneak": {
+      "initialPoseID": 1001,
+      "initialPoseParams": {
+        "boolParams": {
+          "HuntSneak": "true"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 102
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 103
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "moveOnWater": true,
+    "moveOnWaterDepth": 0.1,
+    "JIKDFHNBPDD": false,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [
+              "Audio_Wigeon_Standby"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [
+              "Audio_Wigeon_Walk"
+            ],
+            "LandWalk": [
+              "Audio_Wigeon_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Run": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Run": [
+              "Audio_Wigeon_Run"
+            ],
+            "Scard": [
+              "Animal_Wigeon_Scard",
+              "Audio_Wigeon_TakeOff"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "FlyDown": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FlyDown": [
+              "Audio_Wigeon_Land"
+            ],
+            "Land": [
+              "Audio_Wigeon_Land"
+            ],
+            "LandToGround": [
+              "Animal_Wigeon_LandToGround",
+              "Audio_Wigeon_LandToGround"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "FlyUp": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TakeOff": [
+              "Animal_Wigeon_TakeOff",
+              "Audio_Wigeon_LandToGround"
+            ],
+            "FlyUp": [
+              "Audio_Wigeon_FlyUp"
+            ],
+            "Disappear": [
+              "Animal_Wigeon_Disappear",
+              "Audio_Wigeon_FlyUp"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Wigeon_Standby"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Animal_Wigeon_Die"
+            ],
+            "Die_Disappear": [
+              "Animal_Wigeon_Disappear"
+            ]
+          }
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Animal_Wigeon_Alert"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ToWander": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ToWander": [
+              "Animal_Wigeon_ToWander",
+              "Audio_Wigeon_Standby"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ToIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ToIdle": [
+              "Animal_Wigeon_ToIdle",
+              "Audio_Wigeon_Standby"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality_101": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality_101": [
+              "Animal_Wigeon_Personality1",
+              "Audio_Wigeon_Personality_101"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality_102": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality_102": [
+              "Animal_Wigeon_Personality_102",
+              "Animal_Wigeon_Personality2",
+              "Audio_Wigeon_Personality_102"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality_103": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality_103": [
+              "Audio_Wigeon_Personality_103"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SurroundAction": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SurroundAction01": [
+              "Animal_Wigeon_Personality1",
+              "Animal_Wigeon_ToIdle",
+              "Audio_Wigeon_Personality_101"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Attract": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Attract": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Search": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Search": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

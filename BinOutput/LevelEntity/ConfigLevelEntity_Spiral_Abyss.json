@@ -1,0 +1,199 @@
+{
+  "Level_Spiral_Abyss_Charge_Empty": {},
+  "Level_Spiral_Abyss_Charge_Speed": {},
+  "Level_Spiral_Abyss_SheildUp_CostReduce": {},
+  "Level_Spiral_Abyss_Ball_AttackSpeed_Heal": {},
+  "Level_Spiral_Abyss_Ball_MoveSpeed_Defenc": {},
+  "Level_Spiral_Abyss_AttackSpeed": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_AttackSpeed",
+        "abilityName": "Team_Spiral_Abyss_AttackSpeed",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss",
+        "abilityName": "Avatar_Spiral_Abyss",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Charge": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_ElmentCharge",
+        "abilityName": "Team_Spiral_Abyss_ElmentCharge",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss",
+        "abilityName": "Avatar_Spiral_Abyss",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_CostReduce": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_CostReduce",
+        "abilityName": "Team_Spiral_Abyss_CostReduce",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss",
+        "abilityName": "Avatar_Spiral_Abyss",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_SheildUp": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_SheildUp",
+        "abilityName": "Team_Spiral_Abyss_SheildUp",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss",
+        "abilityName": "Avatar_Spiral_Abyss",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Ball_Heal": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_Ball_Heal",
+        "abilityName": "Team_Spiral_Abyss_Ball_Heal",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss_Ball",
+        "abilityName": "Avatar_Spiral_Abyss_Ball",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Ball_AttackSpeed": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_Ball_AttackSpeed",
+        "abilityName": "Team_Spiral_Abyss_Ball_AttackSpeed",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss_Ball",
+        "abilityName": "Avatar_Spiral_Abyss_Ball",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Ball_MoveSpeed": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_Ball_MoveSpeed",
+        "abilityName": "Team_Spiral_Abyss_Ball_MoveSpeed",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss_Ball",
+        "abilityName": "Avatar_Spiral_Abyss_Ball",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Ball_Defence": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_Ball_Defence",
+        "abilityName": "Team_Spiral_Abyss_Ball_Defence",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss_Ball",
+        "abilityName": "Avatar_Spiral_Abyss_Ball",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Fire": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_Fire",
+        "abilityName": "Team_Spiral_Abyss_Fire",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss_Element",
+        "abilityName": "Avatar_Spiral_Abyss_Element",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Water": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_Water",
+        "abilityName": "Team_Spiral_Abyss_Water",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss_Element",
+        "abilityName": "Avatar_Spiral_Abyss_Element",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Ice": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_Ice",
+        "abilityName": "Team_Spiral_Abyss_Ice",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss_Element",
+        "abilityName": "Avatar_Spiral_Abyss_Element",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Spiral_Abyss_Electric": {
+    "teamAbilities": [
+      {
+        "abilityID": "Team_Spiral_Abyss_Electric",
+        "abilityName": "Team_Spiral_Abyss_Electric",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "Avatar_Spiral_Abyss_Element",
+        "abilityName": "Avatar_Spiral_Abyss_Element",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

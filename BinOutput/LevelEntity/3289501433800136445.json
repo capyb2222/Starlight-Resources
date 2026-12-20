@@ -1,0 +1,55 @@
+{
+  "Level_Monster_Rerir_Quest": {
+    "teamAbilities": [
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Rerir_AvatarSkillControl",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Rerir_AvatarSkill_Break",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Rerir_AvatarSkill_Light",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Rerir_AvatarSkill_Aino",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Rerir_AvatarRevive",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "TeamAbility_Task_6_1_Boss_CharacterManager",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "TeamAbility_Task_6_1_BossFight_Team_QTESuccess",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "TeamAbility_Task_6_1_BossFight_Team_QTEFail",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Monster_Rerir_LohenQuest": {
+    "teamAbilities": [
+      {
+        "abilityID": "",
+        "abilityName": "Monster_Rerir_Control_LohenQuest_QTE",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

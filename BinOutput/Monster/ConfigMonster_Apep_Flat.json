@@ -1,0 +1,190 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Apep_Flat_MovingState",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 120.0
+    },
+    "enable": true,
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 25.0,
+          "viewPanoramic": true,
+          "viewRange": 100.0
+        }
+      }
+    },
+    "skillGCD": 0.5,
+    "skills": {
+      "301": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 9999.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "RushMoveL",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RushMoveL",
+          "RushMoveL_Turn",
+          "RushMoveL_Move"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatEdgeDistance": 999.0,
+      "clearThreatTargetDistance": 999.0,
+      "clearThreatTimerByTargetOutOfZone": 999.0,
+      "resistTauntLevel": "Monster_TauntLevel_5",
+      "BCBKALJAIGL": ""
+    }
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "radiusOffset": 1.0,
+    "showDistance": 200.0,
+    "showHPBar": true,
+    "size": "Grand",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Boss_Lv5"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 1.0,
+      "dieForceDisappearTime": 3.5,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 20000.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 30.0,
+    "mass": 1000.0,
+    "scale": 1.5,
+    "AOKPAJABCKP": true,
+    "CEGGKBLICCM": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "normalBetweenCamera": {
+      "detectDitherRange": 5.0
+    }
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby",
+      "NormalIdle/Born"
+    ],
+    "maxPitchDegree": 30.0,
+    "maxYawDegree": 60.0,
+    "speed": 3.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 211
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 231
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 241
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [
+              "Audio_monster_Apep_Stage2_Flat_gadgetchange"
+            ],
+            "Standby": [
+              "Audio_monster_Apep_Stage2_Flat_run"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

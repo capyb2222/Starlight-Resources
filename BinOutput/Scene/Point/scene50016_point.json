@@ -1,0 +1,72 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 40000007,
+      "pos": {
+        "x": 97.18858,
+        "y": 7.814568,
+        "z": 399.631
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 8.23,
+        "length": 100.0,
+        "useHeight": true,
+        "width": 80.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 40000007,
+      "pos": {
+        "x": 97.78393,
+        "y": -31.9275,
+        "z": 400.7783
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 100.0,
+        "length": 100.0,
+        "useHeight": true,
+        "width": 80.0
+      },
+      "stringParam": "",
+      "triggerFlag": "NoReviveRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "forces": {
+    "1": {
+      "$type": "ConfigAirflowField",
+      "alias": "",
+      "enterEffect": "Eff_Windfield_Enter",
+      "gadgetId": 40200001,
+      "pos": {
+        "x": 25.25967,
+        "y": -11.0,
+        "z": 276.939
+      },
+      "scale": 2.0,
+      "stayEffect": "Eff_Windfield_Stay",
+      "velocity": 50.0,
+      "FMBOLMCMJLB": ""
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

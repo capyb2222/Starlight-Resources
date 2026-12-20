@@ -1,0 +1,26 @@
+{
+  "points": {
+    "1": {
+      "$type": "SceneBuildingPoint",
+      "alias": "",
+      "buildingType": "BeyondHallCrystal",
+      "gadgetId": 77402000,
+      "pos": {
+        "x": 499.342,
+        "y": 563.227,
+        "z": 556.999
+      },
+      "showOnLockedArea": true,
+      "tranPos": {
+        "x": 495.0,
+        "y": 563.0,
+        "z": 558.0
+      },
+      "tranRot": {
+        "y": 106.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

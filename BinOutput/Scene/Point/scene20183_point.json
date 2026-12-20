@@ -1,0 +1,68 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": 386.3433,
+        "z": 485.8217
+      },
+      "size": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "tranPos": {
+        "x": -12.762229,
+        "y": 2.3,
+        "z": 61.640995
+      }
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 460.7903,
+        "y": 24.88098,
+        "z": 487.4863
+      },
+      "rot": {
+        "y": 270.0
+      },
+      "tranPos": {
+        "x": 460.7903,
+        "y": 24.88098,
+        "z": 487.4863
+      },
+      "tranRot": {
+        "y": 270.0
+      }
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "disableClientTrigger": true,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 403.4299,
+        "y": 41.85697,
+        "z": 487.2732
+      },
+      "rot": {
+        "y": 90.0
+      },
+      "tranPos": {
+        "x": 403.4299,
+        "y": 41.85697,
+        "z": 487.2732
+      },
+      "tranRot": {
+        "y": 90.0
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

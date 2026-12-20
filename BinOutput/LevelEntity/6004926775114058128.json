@@ -1,0 +1,11 @@
+{
+  "Level_BrickBreakerV2_Dungeon": {
+    "teamAbilities": [
+      {
+        "abilityID": "ActivityAbility_BreakoutV2_Team_Common",
+        "abilityName": "ActivityAbility_BreakoutV2_Team_Common",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

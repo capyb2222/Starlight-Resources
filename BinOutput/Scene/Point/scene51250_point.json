@@ -1,0 +1,249 @@
+{
+  "points": {
+    "1": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3122.656,
+        "y": 355.5932,
+        "z": 4454.159
+      },
+      "rot": {
+        "y": 339.7473
+      },
+      "tranPos": {
+        "x": 3122.656,
+        "y": 355.5932,
+        "z": 4454.159
+      },
+      "tranRot": {
+        "y": 339.7473
+      }
+    },
+    "10": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3075.691,
+        "y": 363.2587,
+        "z": 4515.918
+      },
+      "rot": {
+        "y": 105.3579
+      },
+      "tranPos": {
+        "x": 3075.691,
+        "y": 363.2587,
+        "z": 4515.918
+      },
+      "tranRot": {
+        "y": 105.3579
+      }
+    },
+    "11": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3358.197,
+        "y": 379.7502,
+        "z": 4834.937
+      },
+      "tranPos": {
+        "x": 3358.197,
+        "y": 379.7502,
+        "z": 4834.937
+      }
+    },
+    "12": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3391.446,
+        "y": 394.8737,
+        "z": 4966.858
+      },
+      "rot": {
+        "y": 212.7669
+      },
+      "tranPos": {
+        "x": 3391.446,
+        "y": 394.8737,
+        "z": 4966.858
+      },
+      "tranRot": {
+        "y": 212.7669
+      }
+    },
+    "13": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3497.973,
+        "y": 304.5445,
+        "z": 4985.334
+      },
+      "rot": {
+        "y": 257.7338
+      },
+      "tranPos": {
+        "x": 3497.973,
+        "y": 304.5445,
+        "z": 4985.334
+      },
+      "tranRot": {
+        "y": 252.9623
+      }
+    },
+    "2": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3553.794,
+        "y": 417.521,
+        "z": 4988.836
+      },
+      "tranPos": {
+        "x": 3553.794,
+        "y": 417.521,
+        "z": 4988.8364
+      }
+    },
+    "3": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3465.453,
+        "y": 403.4118,
+        "z": 5049.035
+      },
+      "rot": {
+        "y": 212.7669
+      },
+      "tranPos": {
+        "x": 3465.453,
+        "y": 403.4118,
+        "z": 5049.035
+      },
+      "tranRot": {
+        "y": 212.7669
+      }
+    },
+    "4": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3158.655,
+        "y": 425.0,
+        "z": 4599.563
+      },
+      "tranPos": {
+        "x": 3158.655,
+        "y": 425.0,
+        "z": 4599.563
+      }
+    },
+    "5": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3335.371,
+        "y": 421.2405,
+        "z": 4786.495
+      },
+      "tranPos": {
+        "x": 3335.371,
+        "y": 421.2405,
+        "z": 4786.495
+      }
+    },
+    "6": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3055.161,
+        "y": 418.8309,
+        "z": 4727.854
+      },
+      "tranPos": {
+        "x": 3055.161,
+        "y": 418.8309,
+        "z": 4727.854
+      }
+    },
+    "7": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3396.138,
+        "y": 368.0145,
+        "z": 4886.212
+      },
+      "tranPos": {
+        "x": 3396.138,
+        "y": 368.0145,
+        "z": 4886.212
+      }
+    },
+    "8": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 3277.43,
+        "y": 429.4674,
+        "z": 4911.336
+      },
+      "rot": {
+        "y": 263.9221
+      },
+      "tranPos": {
+        "x": 3277.43,
+        "y": 429.4674,
+        "z": 4911.336
+      },
+      "tranRot": {
+        "y": 263.9221
+      }
+    },
+    "9": {
+      "$type": "VirtualTransPoint",
+      "alias": "",
+      "markIconTypeName": "",
+      "portalShape": "",
+      "pos": {
+        "x": 2938.508,
+        "y": 426.1348,
+        "z": 4615.021
+      },
+      "tranPos": {
+        "x": 2938.508,
+        "y": 426.1348,
+        "z": 4615.021
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

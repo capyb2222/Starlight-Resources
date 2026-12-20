@@ -1,0 +1,618 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "TribalWarrior_ReturnToBorn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_TribalWarrior_Male_Standard_Chainsword_Shamansaurus_WeaponVisibilityManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Standard_Chainsword_StateManager_AC",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Standard_Chainsword_ChainsawRotationManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Standard_Chainsword_Shamansaurus_AttackSteer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "MonsterAffix_ShaderLerpDurationToZero",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Standard_Chainsword_Shamansaurus_IceBlade_Trigger_AC",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_AC_CommandThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_AC_CommonDieEff",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "command": {
+      "enable": true,
+      "PFIPJNDKFMG": true
+    },
+    "defendArea": {
+      "defendRange": 1000.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01"
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 1000.0,
+          "viewPanoramic": true,
+          "viewRange": 1000.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 4.0,
+    "skills": {
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 13.5,
+          "pose": [
+            2
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "IceBlade",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "IceBlade"
+        ],
+        "triggerCDOnStart": true,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "COMMAND",
+        "THREAT",
+        "AWAKE_TARGET"
+      ]
+    },
+    "threat": {
+      "abilityGlobalValueScoreSystem": {
+        "caredGlobalValueName": "_MONSTER_TAUNTLEVEL_AC",
+        "compareOperation": "Greater",
+        "enable": true,
+        "max": 20.0,
+        "weight": 6
+      },
+      "auxScoreChangeTargetCD": 0.5,
+      "clearThreatEdgeDistance": 1000.0,
+      "clearThreatTargetDistance": 1000.0,
+      "clearThreatTimerByDistance": 20.0,
+      "clearThreatTimerByTargetOutOfZone": 2.5,
+      "feelThreatGrow": 1000.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "targetDistanceScoreSystem": {
+        "enable": true,
+        "max": 90.0,
+        "value": 90.0,
+        "weight": 300
+      },
+      "threatBroadcastRange": 0.0,
+      "threatDecreaseSpeed": 5.0,
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 1.25
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        }
+      ],
+      "viewThreatGrow": 1000.0,
+      "GKGMHKOCHJL": true,
+      "BCBKALJAIGL": "",
+      "LBGJHDFEEKE": {
+        "enable": true,
+        "max": 180.0,
+        "value": 180.0,
+        "weight": 1
+      }
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "NMOFDCOJNPG",
+        "condition": {
+          "pose": [
+            1001
+          ]
+        },
+        "enable": true
+      },
+      {
+        "$type": "DEBBAECGHNG",
+        "condition": {
+          "pose": [
+            1001
+          ]
+        },
+        "enable": true
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            1,
+            2
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "KBGEGEDNLED": 10.0,
+          "COGIPAALLPM": 13.0,
+          "NFMJLCDMOEO": 13.5,
+          "EPBJILKKBMM": 1000.0,
+          "LNBEHOKJPKD": false,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "combat": {
+    "animEvents": {
+      "AE_TribeUlt_Burst": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Range",
+            "damagePercentage": 0.6,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Ice",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 650.0,
+              "hitLevel": "Heavy"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackSphere",
+          "radius": 4.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_IceBlade_Slash": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.75,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Ice",
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Eremite_Dancer_BoomerangBullet",
+          "attenuationTag": "IceBlade",
+          "hitPattern": {
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "y": 0.5
+            }
+          },
+          "fanAngle": 145.0,
+          "height": 2.1,
+          "radius": 3.15,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Humanoid",
+      "weight": 100.0,
+      "EALDBOKNKGK": false
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.1,
+    "mass": 250.0,
+    "modelHeight": 2.1,
+    "scale": 1.05,
+    "useGrassDisplacement": true,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR",
+      "equip02": "WeaponL"
+    },
+    "sheathPoint": ""
+  },
+  "headControl": {
+    "animStates": [
+      "Born",
+      "NormalIdle",
+      "NormalMove",
+      "Turn",
+      "BeHit",
+      "Alert",
+      "MeleeAttack02",
+      "MeleeAttack03",
+      "FloatB",
+      "MeditationAlert"
+    ],
+    "maxPitchDegree": 25.0,
+    "maxYawDegree": 90.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1001,
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "1001"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 901
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "positionModifyExtra": true,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "canSyncMove": true
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "PreCombat": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "BossStand_Idle": [],
+            "Meditation_Idle": [
+              "Monster_Tribalwarrior_Male_Standard_Chainsword_Shamansaurus_Meditation"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_WalkBack"
+            ],
+            "WalkBack": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_WalkBack"
+            ],
+            "WalkRight": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_WalkL"
+            ],
+            "WalkLeft": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_WalkL"
+            ],
+            "Run": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_Run"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnLeft": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_WalkL"
+            ],
+            "TurnRight": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_WalkL"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirDie"
+            }
+          ]
+        },
+        "BeHitThrowToStandby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "HitThrowToGround": [
+              "Audio_monster_natlan_tribalWarrior_Male_chainsword_shamansaurus_HitThrow_vo",
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_HitThrowGround"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirDie",
+              "normalizeEnd": 0.4
+            }
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Tribalwarrior_Male_Strong_Chainsword_Drillhead_Die_AC",
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_Die"
+            ],
+            "SwimDie_BS": [],
+            "SwimDie": [
+              "Monster_Human_SwimDie"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Die_RagDoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AirDie": [
+              "Monster_Tribalwarrior_Male_Strong_Chainsword_AirDie_AC",
+              "Monster_Tribalwarrior_Male_Standard_Chainsword_Shamansaurus_AirDie_HideWeapon"
+            ]
+          },
+          "enableRagDoll": true
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Alert": [
+              "Monster_Undead01_Warning",
+              "Monster_Tribalwarrior_Male_Standard_Chainsword_Shamansaurus_Alert",
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Hookwalker_Alert",
+              "Audio_monster_natlan_tribalWarrior_Male_chainsword_shamansaurus_alert_01_vo"
+            ]
+          }
+        },
+        "MeditationAlert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "MeditationAlert": [
+              "Audio_Monster_Tribalwarrior_Female_Slim_SlingShot_Mosasaurus_Alert"
+            ]
+          }
+        },
+        "SheathWeapon": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "SheathWeapon": [
+              "Audio_Monster_Tribalwarrior_Male_Strong_Chainsword_Drillhead_SheathWeapon"
+            ]
+          }
+        },
+        "IceBlade": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "IceBlade": [
+              "Monster_Tribalwarrior_Male_Standard_Chainsword_Shamansaurus_IceBlade_AC",
+              "Audio_Monster_Tribalwarrior_Male_Standard_Chainsword_Shamansaurus_IceBlade",
+              "Audio_monster_natlan_tribalWarrior_Male_chainsword_shamansaurus_iceBlade_01_vo",
+              "Activity_V5_7_AC_CommandThreat"
+            ]
+          },
+          "handleAnimatorStateImmediately": true
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "uiSetting": {
+    "PJLCIEODCAL": {
+      "AKLEJLJPANB": {
+        "JIKKGAPCAEP": {
+          "HFGOBNOLNEA": 999.0
+        }
+      },
+      "ANCCCDKAAPM": {
+        "iconPath": "",
+        "prefabName": "InLevelAutoChessPage_HPBarBoard",
+        "type": "AutoChessUnit"
+      },
+      "CDAPOPIENKN": {
+        "attachPointName": "BillboardAttach",
+        "localOffset": {
+          "x": -0.05
+        },
+        "GOILNPFPMPG": true,
+        "DPLNEIKCOPH": {
+          "y": 0.25
+        }
+      }
+    }
+  },
+  "FKJGIFMBPME": true,
+  "EKOIGEJIPBI": ""
+}

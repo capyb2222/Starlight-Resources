@@ -1,0 +1,47 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 500.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 90.97411,
+        "y": -4.435606,
+        "z": -111.2329
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 8.32,
+        "length": 1.51,
+        "useHeight": true,
+        "width": 32.56
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "withGO": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "forces": {
+    "1": {
+      "$type": "ConfigAirflowField",
+      "alias": "",
+      "enterEffect": "Eff_Windfield_Enter",
+      "gadgetId": 40200001,
+      "pos": {
+        "x": 99.41113,
+        "y": 0.5,
+        "z": -41.82896
+      },
+      "stayEffect": "Eff_Windfield_Stay",
+      "unlocked": true,
+      "velocity": 5.0,
+      "FMBOLMCMJLB": ""
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

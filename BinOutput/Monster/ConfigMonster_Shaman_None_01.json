@@ -1,0 +1,1907 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_WeakState_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_Alert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialDieFlag_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_Watcher_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_Reminder_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_RigidBodyFreeze_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_NormalState01_NormalAttack01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_NormalState01_RangeAttack02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_State01_SceneCut",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_State01_SuperJumpAttack01_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState01_SuperJumpAttack01_Pos_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState02_Shield_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState02_State02_SenceCut_02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState02_FruitAttack01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState02_BreakFloor_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState02_JumpMove_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState03_Shield_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState03_TriggerBullet_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState03_WhirlRush_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState03_FallingAttack01_RushMove",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_SpecialState03_Current_Target_Effect_Handler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Shaman_None_Provoke_Handler",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "command": {
+      "enable": true
+    },
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        101,
+        111,
+        301,
+        1301
+      ]
+    },
+    "network": {
+      "syncSkill": true
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 100.0,
+          "viewRange": 100.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 0.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 5.0
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 10.0
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 15.0
+      },
+      {
+        "skillGroupCDID": 4,
+        "skillGroupCDTime": 3.0
+      },
+      {
+        "skillGroupCDID": 5,
+        "skillGroupCDTime": 2.0
+      },
+      {
+        "skillGroupCDID": 6,
+        "skillGroupCDTime": 10.0
+      },
+      {
+        "skillGroupCDID": 7,
+        "skillGroupCDTime": 30.0
+      },
+      {
+        "skillGroupCDID": 8,
+        "skillGroupCDTime": 30.0
+      }
+    ],
+    "skills": {
+      "1": {
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "MGNLHIDCHNB": ""
+      },
+      "101": {
+        "castCondition": {
+          "pickRangeMax": 8.0,
+          "pose": [
+            111
+          ]
+        },
+        "cd": 1.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "NormalAttack01",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAttack01"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "121": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 35.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "RangeAttack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangeAttack01_BS",
+          "RangeAttack01_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "122": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "RangeAttack02_Combo",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangeAttack02_BS01",
+          "RangeAttack02_AS01",
+          "RangeAttack02_BS02",
+          "RangeAttack02_AS02"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 1.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "SpecialState01_01",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "State01_SceneCut_BS",
+          "State01_SceneCut_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "203": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 3.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "SpecialState01_02",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "State01_SceneCut_BS",
+          "State01_SceneCut_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "212": {
+        "castCondition": {
+          "pose": [
+            201
+          ]
+        },
+        "cd": 30.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 6.0,
+        "name": "SuperJumpAttack01_01",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SuperJumpAttack02_BS",
+          "SuperJumpAttack02_Loop_01",
+          "SuperJumpAttack02_Loop_02",
+          "SuperJumpAttack02_Loop_03",
+          "SuperJumpAttack02_Loop_04",
+          "SuperJumpAttack02_Loop_05",
+          "02_In_Wand_S_01",
+          "02_In_Wand_S_02",
+          "02_In_Wand_S_03",
+          "02_In_Wand_S_04",
+          "SuperJumpAttack02_InWand",
+          "SuperJumpAttack02_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "213": {
+        "castCondition": {
+          "pose": [
+            201
+          ]
+        },
+        "cd": 30.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 8.0,
+        "name": "SuperJumpAttack01_02",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SuperJumpAttack03_BS",
+          "SuperJumpAttack03_Loop_01",
+          "SuperJumpAttack03_Loop_02",
+          "SuperJumpAttack03_Loop_03",
+          "SuperJumpAttack03_Loop_04",
+          "SuperJumpAttack03_Loop_05",
+          "03_In_Wand_S_01",
+          "03_In_Wand_S_02",
+          "03_In_Wand_S_03",
+          "03_In_Wand_S_04",
+          "SuperJumpAttack03_AS",
+          "SuperJumpAttack03_InWand"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "301": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 1.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "SpecialState02_01",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "State02_SceneCut_01_BS",
+          "State02_SceneCut_01_AS",
+          "FruitAttack01_BS",
+          "FruitAttack01_Loop",
+          "FruitAttack01_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "311": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 20.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 8.0,
+        "name": "SpecialState02_02",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "State02_SceneCut_01_BS",
+          "State02_SceneCut_01_AS",
+          "FruitAttack01_BS",
+          "FruitAttack01_Loop",
+          "FruitAttack01_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "331": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 20.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.0,
+        "name": "JumpMove_01",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "JumpMove_BS",
+          "JumpMove_Loop",
+          "JumpMove_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "401": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 1.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "SpecialState03_01",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 7,
+        "stateIDs": [
+          "State03_SceneCut_02_AS",
+          "State03_SceneCut_02_BS",
+          "WhirlRush02_BS",
+          "WhirlRush02_Loop_01",
+          "WhirlRush02_Loop_AS",
+          "WhirlRush01_Fall_BS",
+          "FallDown_Loop",
+          "FallDown_AS"
+        ],
+        "triggerGCD": false,
+        "MGNLHIDCHNB": ""
+      },
+      "411": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 30.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "WhirlRush01",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 7,
+        "stateIDs": [
+          "State03_SceneCut_02_AS",
+          "State03_SceneCut_02_BS",
+          "WhirlRush02_BS",
+          "WhirlRush02_Loop_01",
+          "WhirlRush02_Loop_AS",
+          "WhirlRush01_Fall_BS",
+          "FallDown_Loop",
+          "FallDown_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "431": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 30.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "FallingAttack01",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "State03_SceneCut_03_AS",
+          "State03_SceneCut_03_BS",
+          "FallingAttack01_BS",
+          "FallingAttack01_Loop_01",
+          "FallingAttack01_Loop_02",
+          "FallingAttack01_AS",
+          "FallDown_BS",
+          "FallDown_Loop",
+          "FallDown_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "432": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 30.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "FallingAttack01_Elite",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 7,
+        "stateIDs": [
+          "State03_SceneCut_03_AS",
+          "State03_SceneCut_03_BS",
+          "FallingAttack01_BS",
+          "FallingAttack01_Loop_01",
+          "FallingAttack01_Loop_02",
+          "FallingAttack01_AS",
+          "FallDown_BS",
+          "FallDown_Loop",
+          "FallDown_AS"
+        ],
+        "MGNLHIDCHNB": ""
+      },
+      "901": {
+        "castCondition": {
+          "pose": [
+            111
+          ]
+        },
+        "cd": 25.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 2.0,
+        "name": "Angry_01",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Provoke_01"
+        ],
+        "triggerGCD": false,
+        "MGNLHIDCHNB": ""
+      },
+      "902": {
+        "castCondition": {
+          "pose": [
+            301,
+            401
+          ]
+        },
+        "cd": 1.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "Angry_02",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Provoke_01"
+        ],
+        "triggerGCD": false,
+        "MGNLHIDCHNB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "1": [
+          201,
+          203,
+          901
+        ],
+        "2": [
+          301,
+          311,
+          331,
+          901
+        ],
+        "3": [
+          401,
+          411,
+          431,
+          901
+        ],
+        "4": [
+          301,
+          203,
+          901,
+          411,
+          432
+        ]
+      },
+      "PNCBHMFFADK": ""
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "COMMAND",
+        "THREAT"
+      ]
+    },
+    "threat": {
+      "clearThreatEdgeDistance": 7.5,
+      "clearThreatTargetDistance": 100.0,
+      "clearThreatTimerByDistance": 8.0,
+      "feelThreatGrow": 100.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "threatDecreaseSpeed": 10.0,
+      "viewThreatGrow": 35.0,
+      "JEMDNKKGCGJ": true,
+      "HAOJGEDIKNI": ""
+    },
+    "JDPGJIOEPDC": [
+      {
+        "$type": "NHHFFMEKLHJ",
+        "condition": {
+          "pose": [
+            1000
+          ]
+        },
+        "enable": true,
+        "BACIKNJMOOE": {
+          "LCMKGBPHKBH": 0.0,
+          "BKCDKCHHAGO": 20.0,
+          "NOBGCGBOLCA": 20.0,
+          "OBPGEPLKGPF": 99.0,
+          "HNNAKOHDIFJ": ""
+        }
+      },
+      {
+        "$type": "PJMKGEJCJPB",
+        "enable": true,
+        "BACIKNJMOOE": {
+          "HNNAKOHDIFJ": "",
+          "PJBCCIOMGAM": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_vo_monster_shaman_rock_supportAttack"
+          },
+          "currentStateName": "SupportAttack"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_vo_monster_shaman_rock_supportAttack"
+          },
+          "currentStateName": "Dance"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_vo_monster_shaman_rock_supportAttack"
+          },
+          "currentStateName": "SupportAttack"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_vo_monster_shaman_rock_supportAttack"
+          },
+          "currentStateName": "Dance"
+        }
+      ]
+    },
+    "destroyEvent": {
+      "text": "Stop_vo_monster_shaman_rock_supportAttack"
+    },
+    "disableEvent": {
+      "text": "Stop_vo_monster_shaman_rock_supportAttack"
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "enableSelfAdapt": true,
+    "offset": {
+      "x": -0.1,
+      "y": -0.1
+    },
+    "offsetType": "Character",
+    "radiusOffset": 0.32,
+    "showHPBar": true,
+    "size": "Big",
+    "FOFKFKBCKFG": "UI_TopBarV2_EliteIcon"
+  },
+  "cameraAdjustMap": {
+    "default": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "enterRadius": 25.0,
+      "enterShape": "CircleR25",
+      "exitRadius": 30.0,
+      "exitShape": "CircleR30",
+      "fov": 47.5,
+      "heightAdjust": 0.75,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 50.0,
+      "sphericalYUp": 50.0,
+      "zoom": 9.5,
+      "OHFIGBDCIOM": true
+    },
+    "SuperJump_State_Camera": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "enterRadius": 25.0,
+      "enterShape": "CircleR25H12_5B",
+      "exitRadius": 30.0,
+      "exitShape": "CircleR30H15B",
+      "fov": 47.5,
+      "heightAdjust": 1.25,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "shapeCenterOffset": {
+        "y": -3.0
+      },
+      "sphericalY": 10.0,
+      "sphericalYDown": 50.0,
+      "sphericalYUp": 50.0,
+      "zoom": 11.5,
+      "GGLGMLJGOAM": 1.0,
+      "OHFIGBDCIOM": true
+    },
+    "SuperJump_State03_Camera": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "enterRadius": 25.0,
+      "enterShape": "CircleR25H12_5B",
+      "exitRadius": 30.0,
+      "exitShape": "CircleR30H15B",
+      "fov": 47.5,
+      "heightAdjust": 2.25,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "shapeCenterOffset": {
+        "y": -3.0
+      },
+      "sphericalY": 10.0,
+      "sphericalYDown": 50.0,
+      "sphericalYUp": 50.0,
+      "zoom": 12.5,
+      "GGLGMLJGOAM": 1.0,
+      "OHFIGBDCIOM": true
+    },
+    "FloorFall_Camera": {
+      "autoTurnEndMax": 145.0,
+      "autoTurnEndMin": 100.0,
+      "autoTurnStartMax": 40.0,
+      "autoTurnStartMin": 50.0,
+      "enterRadius": 25.0,
+      "enterShape": "CircleR25H12_5B",
+      "exitRadius": 30.0,
+      "exitShape": "CircleR30H15B",
+      "fov": 47.5,
+      "heightAdjust": 0.75,
+      "lockSphericalY": false,
+      "priority": 1.0,
+      "sphericalY": 10.0,
+      "sphericalYDown": 50.0,
+      "sphericalYUp": 50.0,
+      "zoom": 11.5,
+      "GGLGMLJGOAM": 1.0,
+      "OHFIGBDCIOM": true
+    }
+  },
+  "combat": {
+    "animEvents": {
+      "Shaman_Rock_MeleeAttack": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "DIEKDGNBHLH": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "x": -1.0,
+              "y": -0.3
+            },
+            "shakeDistance": 25.0,
+            "shakeRange": 0.2,
+            "shakeTime": 0.15,
+            "shakeType": "HitVector",
+            "OFGBHFBAEKK": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "MALCHCIBBBC": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 150.0,
+          "radius": 3.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieDisappearEffectDelay": 1.5,
+      "dieEndTime": 2.0,
+      "dieForceDisappearTime": 4.0,
+      "dieShaderData": "MonsterDie",
+      "hasAnimatorDie": true,
+      "BEOKLIIJOBN": true,
+      "DJKFJDBFJJH": true,
+      "EDKPGLFDDLG": true,
+      "GCPBNALGGHJ": true,
+      "IGOFADFEMKB": true,
+      "PCAIDBJKFGA": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Humanoid",
+      "weight": 150.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 3.0,
+    "mass": 10000.0,
+    "reconnectSupport": true,
+    "scale": 3.0,
+    "viewSize": 1.25,
+    "BGFPDLDLDDH": true,
+    "ICGECOIJGDL": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR"
+    },
+    "sheathPoint": ""
+  },
+  "headControl": {
+    "GDEBOPFMJAH": "Body",
+    "JAIHOPOKCIM": "Head",
+    "IGINLJPKIEG": "Neck"
+  },
+  "initialPoses": {
+    "Default": {},
+    "Dance": {
+      "initialPoseID": 9012,
+      "initialPoseParams": {
+        "boolParams": {
+          "Dance": "true"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 111
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 271,
+      "keyID": 311
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "COMIFEPNGEC": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType",
+        "WindZoneType"
+      ]
+    },
+    "yawSpeedRatio": 0.4,
+    "CHONNHALFOL": false,
+    "JOJNNLNKDGB": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "WalkToStandby": [],
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [
+              "Audio_Shaman_Water_Walk",
+              "Audio_Shaman_Wind_Walk_Vo"
+            ],
+            "Run": [
+              "Audio_Shaman_Water_Run",
+              "Audio_Shaman_Wind_Run_Vo"
+            ],
+            "Escape": [
+              "Audio_Shaman_Water_Run",
+              "Audio_Shaman_Wind_Escape_Vo"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Turn_Left": [
+              "Audio_Shaman_Water_Turn"
+            ],
+            "Turn_Right": [
+              "Audio_Shaman_Water_Turn"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die_Ragdoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Shaman_None_Die",
+              "Audio_Monster_Shaman_None_01_Die"
+            ],
+            "AirDie": [
+              "Monster_Shaman_None_Die",
+              "Audio_Monster_Shaman_None_01_AirDie"
+            ],
+            "Special01_Die": [
+              "Monster_Shaman_None_Die",
+              "Audio_Monster_Shaman_None_01_Special02_Die"
+            ],
+            "Special02_Die": [
+              "Monster_Shaman_None_Die",
+              "Audio_Monster_Shaman_None_01_Special02_Die"
+            ],
+            "Special03_Die": [
+              "Monster_Shaman_None_Die",
+              "Audio_Monster_Shaman_None_01_Special03_Die"
+            ],
+            "Special01_Weak_Die": [
+              "Monster_Shaman_None_Die",
+              "Audio_Monster_Shaman_None_01_Weak_Die"
+            ],
+            "Special02_Weak_Die": [
+              "Monster_Shaman_None_Die",
+              "Audio_Monster_Shaman_None_01_Weak_Die"
+            ],
+            "Special03_Weak_Die": [
+              "Monster_Shaman_None_Die",
+              "Audio_Monster_Shaman_None_01_Weak_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "Provoke_Trigger"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Audio_Monster_Shaman_None_01_Alert"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "NormalAttack01": [
+              "Monster_Shaman_None_NormalState01_NormalAttack01",
+              "Audio_Monster_Shaman_None_01_NormalAttack01"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "RangeAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "RangeAttack01_BS": [
+              "Monster_Shaman_None_NormalState01_RangeAttack01",
+              "Audio_Monster_Shaman_None_01_RangeAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "RangeAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack01_AS": [
+              "Audio_Monster_Shaman_None_01_RangeAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "RangeAttack02_BS01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack02_BS01": [
+              "Monster_Shaman_None_NormalState01_RangeAttack01",
+              "Audio_Monster_Shaman_None_01_RangeAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "RangeAttack02_BS02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack02_BS02": [
+              "Monster_Shaman_None_NormalState01_RangeAttack01",
+              "Audio_Monster_Shaman_None_01_RangeAttack02_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "RangeAttack02_AS01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack02_AS01": [
+              "Audio_Monster_Shaman_None_01_RangeAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "RangeAttack02_AS02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack02_AS02": [
+              "Audio_Monster_Shaman_None_01_RangeAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Provoke_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Provoke_01": [
+              "Audio_Monster_Shaman_None_01_Provoke"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "Provoke_Trigger"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "Provoke_Trigger"
+          ]
+        },
+        "State01_SceneCut_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "State01_SceneCut_BS": [
+              "Monster_Shaman_None_SpecialState01_Effect",
+              "Monster_Shaman_None_SpecialState01_PhaseChange",
+              "Audio_Monster_Shaman_None_01_State01_SceneCut_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "State01_SceneCut_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "State01_SceneCut_AS": [
+              "Monster_Shaman_None_SpecialState01_AS_Effect",
+              "Audio_Monster_Shaman_None_01_State01_SceneCut_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack02_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack02_BS": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_BS",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack02_Loop_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack02_Loop_01": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop_L",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop2_01"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack02_Loop_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack02_Loop_02": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack02_Loop_03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack02_Loop_03": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack02_Loop_04": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack02_Loop_04": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack02_Loop_05": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack02_Loop_05": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "02_In_Wand_S_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "02_In_Wand_S_01": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "02_In_Wand_S_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "02_In_Wand_S_02": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "02_In_Wand_S_03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "02_In_Wand_S_03": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "02_In_Wand_S_04": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "02_In_Wand_S_04": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack02_InWand": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack02_InWand": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack02_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack02_AS": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_AS",
+              "Monster_Shaman_None_Weak_Property_Handler",
+              "Audio_Monster_Shaman_None_01_FallAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack03_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack03_BS": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_BS",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack03_Loop_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack03_Loop_01": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop_L",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop2_01"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack03_Loop_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack03_Loop_02": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack03_Loop_03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack03_Loop_03": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack03_Loop_04": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack03_Loop_04": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack03_Loop_05": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack03_Loop_05": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop",
+              "Monster_Shaman_None_SpecialState01_FallAttack01_RushMove",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack03_InWand": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack03_InWand": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "03_In_Wand_S_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "03_In_Wand_S_01": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "03_In_Wand_S_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "03_In_Wand_S_02": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "03_In_Wand_S_03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "03_In_Wand_S_03": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "03_In_Wand_S_04": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "03_In_Wand_S_04": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SuperJumpAttack03_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SuperJumpAttack03_AS": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_AS",
+              "Monster_Shaman_None_Weak_Property_Handler",
+              "Audio_Monster_Shaman_None_01_FallAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "InWand_Hit_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "InWand_Hit_BS": [
+              "Audio_Monster_Shaman_None_01_Hit_H"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "InWand_Hit_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "InWand_Hit_Loop": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "InWand_Hit_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "InWand_Hit_AS": [
+              "Audio_Monster_Shaman_None_01_SpecialState02_Weak_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "State02_SceneCut_01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "State02_SceneCut_01_BS": [
+              "Monster_Shaman_None_SpecialState02_PhaseChange",
+              "Monster_Shaman_None_SpecialState02_Effect",
+              "Audio_Monster_Shaman_None_01_State02_SceneCut_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "State02_SceneCut_01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "State02_SceneCut_01_AS": [
+              "Monster_Shaman_None_SpecialState02_AS_Effect",
+              "Audio_Monster_Shaman_None_01_State01_SceneCut_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SpecialState02_Weak_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpecialState02_Weak_BS": [
+              "Monster_Shaman_None_Weak",
+              "Audio_Monster_Shaman_None_01_SpecialState02_Weak_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SpecialState02_Weak_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpecialState02_Weak_Loop": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "SpecialState02_Weak_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpecialState02_Weak_AS": [
+              "Audio_Monster_Shaman_None_01_SpecialState02_Weak_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FruitAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FruitAttack01_BS": [
+              "Audio_Monster_Shaman_None_01_FruitAttack01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FruitAttack01_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FruitAttack01_Loop": [
+              "Monster_Shaman_None_SpecialState02_FruitAttack01",
+              "Monster_Shaman_None_ForceSyncAnimation",
+              "Audio_Monster_Shaman_None_01_FruitAttack01_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FruitAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FruitAttack01_AS": [
+              "Monster_Shaman_None_Weak_Property_Handler",
+              "Audio_Monster_Shaman_None_01_FruitAttack01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "JumpMove_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpMove_BS": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_BS",
+              "Monster_Shaman_None_SpecialState02_JumpMove_Pos",
+              "Audio_Monster_Shaman_None_01_JumpMove_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "JumpMove_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpMove_Loop": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop_L",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop2_01"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "JumpMove_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpMove_AS": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_AS",
+              "Audio_Monster_Shaman_None_01_JumpMove_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "WhirlRush02_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WhirlRush02_BS": [
+              "Monster_Shaman_None_SpecialState03_WhirlRush01_BS",
+              "Audio_Monster_Shaman_None_01_WhirlRush01_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "WhirlRush02_Loop_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WhirlRush02_Loop_01": [
+              "Monster_Shaman_None_ForceSyncAnimation"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "WhirlRush02_Loop_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WhirlRush02_Loop_AS": [
+              "Monster_Shaman_None_SpecialState03_WhirlRush01_AS",
+              "Audio_Monster_Shaman_None_01_WhirlRush01_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "WhirlRush01_Fall_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WhirlRush01_Fall_BS": [
+              "Audio_Monster_Shaman_None_01_FallDown_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FallDown_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FallDown_BS": [
+              "Audio_Monster_Shaman_None_01_FallDown_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FallDown_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FallDown_Loop": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FallDown_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FallDown_AS": [
+              "Audio_Monster_Shaman_None_01_FallDown_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "State03_SceneCut_02_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "State03_SceneCut_02_BS": [
+              "Monster_Shaman_None_SpecialState03_Effect",
+              "Audio_Monster_Shaman_None_01_State03_SceneCut_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "State03_SceneCut_02_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "State03_SceneCut_02_AS": [
+              "Monster_Shaman_None_SpecialState03_AS_Effect",
+              "Audio_Monster_Shaman_None_01_State01_SceneCut_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "State03_SceneCut_03_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "State03_SceneCut_03_BS": [
+              "Monster_Shaman_None_SpecialState03_Effect",
+              "Audio_Monster_Shaman_None_01_State03_SceneCut_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "State03_SceneCut_03_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "State03_SceneCut_03_AS": [
+              "Monster_Shaman_None_SpecialState03_AS_Effect",
+              "Audio_Monster_Shaman_None_01_State01_SceneCut_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FallingAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FallingAttack01_BS": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_BS",
+              "Audio_Monster_Shaman_None_01_JumpMove_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FallingAttack01_Loop_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FallingAttack01_Loop_01": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_Loop_L",
+              "Monster_Shaman_None_SpecialState03_FallingAttack01_RushMove_02",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop2_01"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FallingAttack01_Loop_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FallingAttack01_Loop_02": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_M",
+              "Monster_Shaman_None_SpecialState03_FallingAttack01_RushMove",
+              "Monster_Shaman_None_ForceSyncAnimation",
+              "Audio_Monster_Shaman_None_01_SuperJumpAttack02_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "FallingAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FallingAttack01_AS": [
+              "Monster_Shaman_None_SpecialState01_FallAttack01_AS",
+              "Audio_Monster_Shaman_None_01_JumpMove_AS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        }
+      },
+      "OGKAJIKILJG": ""
+    }
+  },
+  "OAGKOEFHMOM": ""
+}

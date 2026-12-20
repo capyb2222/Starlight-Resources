@@ -1,0 +1,461 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Pneuma",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Coil_02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_Pose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_RepairPose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_ResetState",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_CoilHanler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_CoilEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_HitSpecial_Common",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_Recover_Pneuma",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_RecoverEffect_Pneuma",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_Recover_Ousia",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_RecoverEffect_Ousia",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_Recover_Effect_Extra",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_Steer_MvM2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_Attack02_MvM2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_5_6_MvM2_CommonMonsterThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_5_6_MVM_CommonThreatObject_Defender",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_5_6_MVM_NavObstacle_2x2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_5_6_MVM_HideHealthBar",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_React_MvM2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_MachinaIustitia_Ruggiero02_Attack05_MvM2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_5_6_MVM2_MassManager",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "buddySetting": {
+      "buddyFeatureTagIDs": [
+        4025
+      ],
+      "enable": true
+    },
+    "command": {
+      "enable": true,
+      "PFIPJNDKFMG": true
+    },
+    "defendArea": {
+      "defendRange": 14.0
+    },
+    "enable": true,
+    "neurons": {
+      "DefaultSetting": []
+    },
+    "profiling": {
+      "lodStrategy": "Best"
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 14.0,
+          "hearAttractionRange": 14.0,
+          "viewPanoramic": true,
+          "viewRange": 14.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 0.0,
+    "skills": {
+      "611": {
+        "castCondition": {
+          "pickRangeMax": 14.0,
+          "pose": [
+            301
+          ]
+        },
+        "cd": 3.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "Attack02",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Attack02",
+          "Attack02_Loop1",
+          "Attack02_Loop2"
+        ],
+        "triggerCDOnStart": true,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "THREAT"
+      ],
+      "IANONPEPCMO": 14.0,
+      "JDMEGHEBHBN": true,
+      "BLJFAKJOLOH": {
+        "type": "Target",
+        "HFMJKCHNPIE": 101
+      }
+    },
+    "threat": {
+      "auxScoreChangeTargetCD": 2.0,
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatTimerByTargetOutOfZone": 0.5,
+      "feelThreatGrow": 1000.0,
+      "resistTauntLevel": "Monster_TauntLevel_3",
+      "targetDistanceScoreSystem": {
+        "enable": true,
+        "max": 1000.0,
+        "value": 14.0,
+        "weight": 100
+      },
+      "threatBroadcastRange": 0.0,
+      "threatDecreaseSpeed": 1.0,
+      "viewAttenuation": [
+        {
+          "x": 15.0,
+          "y": 10.0
+        },
+        {
+          "x": 200.0
+        }
+      ],
+      "viewThreatGrow": 1000.0,
+      "GKGMHKOCHJL": true,
+      "OOHPOBHNHCN": true,
+      "BCBKALJAIGL": "",
+      "FOCCCJPFJAG": [
+        "_MVM_ATTACK_FLYTARGET"
+      ]
+    }
+  },
+  "audio": {
+    "animAudio": {},
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "forceShowDistance": 1000.0,
+    "offsetType": "Character",
+    "radiusOffset": 0.4,
+    "showDistance": 1000.0,
+    "showHPBar": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Common",
+      "dieEndTime": 1.5,
+      "dieForceDisappearTime": 3.5,
+      "dieShaderData": "MonsterDie",
+      "hasAnimatorDie": true,
+      "useRagDoll": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 99999.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.0,
+    "mass": 999999.0,
+    "modelHeight": 2.8,
+    "scale": 1.2,
+    "useGrassDisplacement": true,
+    "viewSize": 1.2,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 611
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType"
+      ]
+    },
+    "yawSpeedRatio": 0.5,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "specialPoint": {
+    "bulletAim": "Fx_ChestNode",
+    "elementAbsorb": "RootNode",
+    "elementDrop": "RootNode",
+    "elementPendant": ""
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "StandbyFree": [],
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Run": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Run": [
+              "Audio_Monster_MachinaIustitia_Ruggiero_02_Run"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Monster_MachinaIustitia_Ruggiero_02_Hit_L"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "HitSpecial1": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitSpecial1": [
+              "Audio_Monster_MachinaIustitia_Ruggiero_02_HitSpecial"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Monster_MachinaIustitia_Ruggiero_02_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Die_RagDoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die_RagDoll": []
+          },
+          "enableRagDoll": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Attack02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Attack02": [
+              "Monster_MachinaIustitia_Ruggiero02_Attack02_MvM2",
+              "Audio_Monster_MachinaIustitia_Ruggiero_02_Attack02"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Attack02_Loop1": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Attack02_Loop1": [
+              "Monster_MachinaIustitia_Ruggiero02_Attack02_MvM2",
+              "Audio_Monster_MachinaIustitia_Ruggiero_02_Attack02_Loop"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Attack02_Loop2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Attack02_Loop2": [
+              "Monster_MachinaIustitia_Ruggiero02_Attack02_MvM2",
+              "Audio_Monster_MachinaIustitia_Ruggiero_02_Attack02_Loop"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Attack05": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Attack05": [
+              "Monster_MachinaIustitia_Ruggiero02_Attack05_MvM2",
+              "Audio_Monster_MachinaIustitia_Ruggiero_02_Attack05"
+            ]
+          },
+          "canDoSkill": true,
+          "canDoSkillStart": 0.7,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

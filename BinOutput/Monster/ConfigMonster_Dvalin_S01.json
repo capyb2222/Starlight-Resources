@@ -1,0 +1,451 @@
+{
+  "abilities": [
+    {
+      "abilityID": "Dvalin_S01_Enviroment",
+      "abilityName": "Dvalin_S01_Enviroment",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_StateCommon",
+      "abilityName": "Dvalin_S01_StateCommon",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_StateController",
+      "abilityName": "Dvalin_S01_StateController",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_TriggerElementBall_Wind",
+      "abilityName": "Dvalin_S01_TriggerElementBall_Wind",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_EnergyBullet",
+      "abilityName": "Dvalin_S01_EnergyBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_TrackBullet",
+      "abilityName": "Dvalin_S01_TrackBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_SpeedUp",
+      "abilityName": "Dvalin_S01_SpeedUp",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_WingRing",
+      "abilityName": "Dvalin_S01_WingRing",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_EnergyBullet_Process",
+      "abilityName": "Dvalin_S01_EnergyBullet_Process",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_TrackBullet_Process",
+      "abilityName": "Dvalin_S01_TrackBullet_Process",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Dvalin_S01_BeHit",
+      "abilityName": "Dvalin_S01_BeHit",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 120.0,
+      "enable": false
+    },
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "network": {
+      "resetHpOnSpawn": false
+    },
+    "sensing": {
+      "enable": false
+    },
+    "skills": {
+      "103": {
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Life_Warning"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "210": {
+        "castCondition": {
+          "castRangeMax": 3.0,
+          "maxTargetAngleXZ": 90.0,
+          "pickRangeMax": 8.0,
+          "pose": [
+            211,
+            212
+          ]
+        },
+        "cd": 2.0,
+        "enableSkillPrepare": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "Attack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Attack01",
+          "Attack02",
+          "Attack03"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatTargetDistance": 999.0,
+      "resistTauntLevel": "Monster_TauntLevel_5",
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.8
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        },
+        {
+          "x": 25.0,
+          "y": 0.3
+        },
+        {
+          "x": 30.0,
+          "y": 0.2
+        }
+      ],
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            211,
+            212
+          ]
+        },
+        "ILGCJHFAKKK": {
+          "FJDNEABMNFO": 4.0,
+          "DFJJKDMDHOD": 8.0,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "BOHCPIJMFPE": 0.0,
+            "DJEMKGCFLEC": 0.0,
+            "FJIFKBCBDEL": 0.0
+          }
+        }
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            111,
+            211,
+            212
+          ]
+        },
+        "ILGCJHFAKKK": {
+          "KBGEGEDNLED": 0.0,
+          "COGIPAALLPM": 8.0,
+          "NFMJLCDMOEO": 10.0,
+          "EPBJILKKBMM": 99.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "ILGCJHFAKKK": {
+          "LFPJHFGPPGF": 1.5,
+          "NBHNFHJIPPJ": 3.0,
+          "GPPKOANMLLD": 3.75,
+          "ELKFELJHJNA": 7.5,
+          "CGLJIIMPDOA": 15.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {},
+    "destroyEvent": {
+      "text": "Stop_sfx_monster_dvalin_flying_airFlow"
+    },
+    "disableEvent": {
+      "text": "Stop_sfx_monster_dvalin_flying_airFlow"
+    },
+    "enableEvent": {
+      "text": "Play_sfx_monster_dvalin_flying_airFlow"
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": 1.8
+    },
+    "radiusOffset": 1.0,
+    "showDistance": 0.0,
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHitEffect": true,
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Boss_Lv5"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Common",
+      "dieEndTime": 10.0,
+      "dieForceDisappearTime": 10.0,
+      "dieShaderData": "CharacterDie",
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 20000.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "mass": 100000.0,
+    "scale": 1.2,
+    "viewSize": 2.0
+  },
+  "dither": {
+    "normalBetweenCamera": {
+      "detectDitherRange": 150.0
+    }
+  },
+  "globalValue": {
+    "serverGlobalValues": [
+      "SGV_DungeonDifficulty"
+    ]
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "inputKeys": [
+    {
+      "abilityCD": 0.01,
+      "abilityName": "Dvalin_ItanoCircus_01",
+      "inputKeyCode": 257,
+      "keyID": 210
+    },
+    {
+      "abilityCD": 0.01,
+      "abilityName": "Dvalin_ItanoCircus_02",
+      "inputKeyCode": 258,
+      "keyID": 211
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "muteAll": true
+    },
+    "KAOGBOODNNO": false,
+    "OGKECGMENMN": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "partControl": {
+    "parts": [
+      {
+        "angularSpeed": 35.0,
+        "doOnUnEabled": "ToForwardImmediately",
+        "forwardBy": "NamedTransform",
+        "forwardByTransName": "EnergyBulletAnchor",
+        "limitHorizontal": 30.0,
+        "limitVertical": 30.0,
+        "partRootName": "EnergyBullet",
+        "rotateBy": "ForwardTransLocal",
+        "FLCACLGFODK": ""
+      }
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalFly": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalFly": [
+              "Audio_Monster_Dvalin_S01_NormalFly"
+            ]
+          }
+        },
+        "DFM_Fly": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Fly": []
+          }
+        },
+        "DFM_Up_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Up_BS": [
+              "DFM_Up_BS",
+              "Audio_Monster_Dvalin_S01_Right_BS"
+            ]
+          }
+        },
+        "DFM_Up_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Up_Loop": []
+          }
+        },
+        "DFM_Up_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Up_AS": [
+              "Audio_Monster_Dvalin_S01_Right_AS"
+            ]
+          }
+        },
+        "DFM_Down_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Down_BS": [
+              "DFM_Down_BS",
+              "Audio_Monster_Dvalin_S01_Right_BS"
+            ]
+          }
+        },
+        "DFM_Down_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Down_Loop": []
+          }
+        },
+        "DFM_Down_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Down_AS": [
+              "Audio_Monster_Dvalin_S01_Right_AS"
+            ]
+          }
+        },
+        "DFM_Left_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Left_BS": [
+              "DFM_Left_BS",
+              "Audio_Monster_Dvalin_S01_Right_BS"
+            ]
+          }
+        },
+        "DFM_Left_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Left_Loop": []
+          }
+        },
+        "DFM_Left_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Left_AS": [
+              "Audio_Monster_Dvalin_S01_Right_AS"
+            ]
+          }
+        },
+        "DFM_Right_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Right_BS": [
+              "DFM_Right_BS",
+              "Audio_Monster_Dvalin_S01_Right_BS"
+            ]
+          }
+        },
+        "DFM_Right_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Right_Loop": []
+          }
+        },
+        "DFM_Right_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "DFM_Right_AS": [
+              "Audio_Monster_Dvalin_S01_Right_AS"
+            ]
+          }
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Monster_Dvalin_S01_Die"
+            ]
+          }
+        },
+        "SpeedUp": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SpeedUp": [
+              "Monster_Dvalin_S01_SpeedUp",
+              "Audio_Monster_Dvalin_S01_SpeedUp"
+            ]
+          }
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

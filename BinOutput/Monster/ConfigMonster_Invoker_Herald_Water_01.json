@@ -1,0 +1,1514 @@
+{
+  "abilities": [
+    {
+      "abilityID": "AnimatorSteer",
+      "abilityName": "Invoker_Herald_Water_AnimatorSteer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "EquipController",
+      "abilityName": "Invoker_Herald_Water_EquipController",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Disappear",
+      "abilityName": "Invoker_Herald_Water_Disappear",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "WhirlWind",
+      "abilityName": "Invoker_Herald_Water_WhirlWind",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "SlashAtk01",
+      "abilityName": "Invoker_Herald_Water_SlashAtk01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "SlashAtk02",
+      "abilityName": "Invoker_Herald_Water_SlashAtk02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ChargeAtk",
+      "abilityName": "Invoker_Herald_Water_ChargeAtk_Detect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ChargeAtk01",
+      "abilityName": "Invoker_Herald_Water_ChargeAtk01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "ChargeAtk02",
+      "abilityName": "Invoker_Herald_Water_ChargeAtk02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "StateControl",
+      "abilityName": "Invoker_Herald_Water_StateControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Transform",
+      "abilityName": "Invoker_Herald_Water_Transform",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "NeverCombat": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 15.0
+        },
+        "NeverCombat": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        },
+        "NeverCombatTemplate": {
+          "DefaultPoses": "NeverCombat"
+        }
+      }
+    },
+    "skillGCD": 2.0,
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            301,
+            302,
+            401,
+            402
+          ]
+        },
+        "cd": 1.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "NormalAtk01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAtkBS",
+          "NormalAtk01",
+          "NormalAtkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "211": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            301,
+            302,
+            401
+          ]
+        },
+        "cd": 3.0,
+        "cdUpperRange": 2.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "NormalAtk01_Plus",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAtkBS",
+          "NormalAtk01",
+          "NormalAtk02",
+          "NormalAtkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "221": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            402
+          ]
+        },
+        "cd": 4.0,
+        "cdUpperRange": 4.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "NormalAtk01_PlusPlus",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAtkBS",
+          "NormalAtk01",
+          "NormalAtk02",
+          "NormalAtk03_01",
+          "NormalAtk03_02",
+          "NormalAtk03",
+          "NormalAtkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "231": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            401,
+            402
+          ]
+        },
+        "cd": 3.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "NormalAtk02_Plus",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAtkBS",
+          "NormalAtk02",
+          "NormalAtk03_01",
+          "NormalAtk03_02",
+          "NormalAtk03",
+          "NormalAtkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "pickRangeMax": 20.0,
+          "pickRangeMin": 7.0,
+          "pose": [
+            301,
+            302
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "SlashAtk01",
+        "publicCDGroup": "Invoker_RangeAtk",
+        "stateIDs": [
+          "SlashAtk01",
+          "SlashAtkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "311": {
+        "castCondition": {
+          "pickRangeMax": 20.0,
+          "pickRangeMin": 7.0,
+          "pose": [
+            302,
+            401
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "SlashAtk02",
+        "priority": 4,
+        "publicCDGroup": "Invoker_RangeAtk",
+        "stateIDs": [
+          "SlashAtk01",
+          "SlashAtk02",
+          "SlashAtkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "321": {
+        "castCondition": {
+          "pickRangeMax": 20.0,
+          "pickRangeMin": 7.0,
+          "pose": [
+            401,
+            402
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "SlashAtk02_Plus",
+        "priority": 4,
+        "publicCDGroup": "Invoker_RangeAtk",
+        "stateIDs": [
+          "SlashAtk01",
+          "SlashAtk02",
+          "SlashAtkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "pickRangeMax": 15.0,
+          "pose": [
+            301,
+            302,
+            401,
+            402
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 20.0,
+        "name": "ChargeAtk01",
+        "priority": 2,
+        "publicCDGroup": "Invoker_ChargeAtk",
+        "stateIDs": [
+          "ChargeAtk01BS",
+          "ChargeAtk01",
+          "ChargeAtk01AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "411": {
+        "castCondition": {
+          "pickRangeMax": 15.0,
+          "pose": [
+            401,
+            402
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "ChargeAtk02",
+        "priority": 1,
+        "publicCDGroup": "Invoker_ChargeAtk",
+        "stateIDs": [
+          "ChargeAtk02BS",
+          "ChargeAtk02",
+          "ChargeAtk02AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "pickRangeMax": 10.0,
+          "pose": [
+            301,
+            302
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "name": "WhirlWind",
+        "priority": 3,
+        "publicCDGroup": "Invoker_RangeAtk",
+        "stateIDs": [
+          "WhirlWindBS",
+          "WhirlWind",
+          "WhirlWindLoopBS",
+          "WhirlWindLoop",
+          "WhirlWindAS",
+          "WhirlWindOver"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "511": {
+        "castCondition": {
+          "pickRangeMax": 10.0,
+          "pose": [
+            401,
+            402
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "WhirlWind",
+        "priority": 3,
+        "publicCDGroup": "Invoker_RangeAtk",
+        "stateIDs": [
+          "WhirlWindBS",
+          "WhirlWind",
+          "WhirlWindLoopBS",
+          "WhirlWindLoop",
+          "WhirlWindAS",
+          "WhirlWindOver"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "601": {
+        "castCondition": {
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 10.0,
+          "pose": [
+            301,
+            302,
+            401,
+            402
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "MoveForward",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RushMoveBS",
+          "RushMove",
+          "RushMoveAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "602": {
+        "castCondition": {
+          "pickRangeMax": 30.0,
+          "pickRangeMin": 15.0,
+          "pose": [
+            301,
+            302,
+            401,
+            402
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "MoveForward",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RushMoveBS",
+          "RushMove",
+          "RushMoveAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "611": {
+        "castCondition": {
+          "pickRangeMax": 2.0,
+          "pose": [
+            301,
+            302,
+            401,
+            402
+          ]
+        },
+        "cd": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "MoveBack",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RushMoveBS",
+          "RushMove",
+          "RushMoveAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "621": {
+        "castCondition": {
+          "minTargetAngleXZ": 90.0,
+          "pickRangeMax": 5.0,
+          "pose": [
+            301,
+            302,
+            401,
+            402
+          ]
+        },
+        "cd": 3.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "MoveBack_Turn",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Turn",
+          "RushMoveBS",
+          "RushMove",
+          "RushMoveAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatByLostPath": true,
+      "resistTauntLevel": "Monster_TauntLevel_3",
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            301,
+            302,
+            401,
+            402
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.8,
+          "HFFPNGLFAHB": 1,
+          "COGIPAALLPM": 3.0,
+          "NFMJLCDMOEO": 5.0,
+          "EPBJILKKBMM": 99.0,
+          "LNBEHOKJPKD": false,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 0,
+          "DLCGFKOLIOL": 1.0,
+          "DKGALPOKBNL": 2.0,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            201
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "GPPKOANMLLD": 7.5,
+          "CGLJIIMPDOA": 15.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "x": -0.5
+    },
+    "offsetType": "Character",
+    "showDistance": 36.0,
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "NormalAtk01_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.25,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Water",
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -0.2
+            }
+          },
+          "fanAngle": 180.0,
+          "height": 2.5,
+          "radius": 2.3,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk01_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.25,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Water",
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -1.7,
+              "y": 1.5,
+              "z": 0.4
+            }
+          },
+          "size": {
+            "x": 4.2,
+            "y": 4.5,
+            "z": 2.5
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk02": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.35,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Water",
+            "enBreak": 100.0,
+            "strikeType": "Spear",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -2.5,
+              "y": 1.0,
+              "z": 0.0
+            }
+          },
+          "size": {
+            "x": 7.0,
+            "y": 3.0,
+            "z": 2.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk03_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.35,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Water",
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByEntity",
+              "angleOffset": {
+                "x": 0.0,
+                "y": -30.0,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": 1.5,
+              "y": 0.0,
+              "z": -0.2
+            }
+          },
+          "fanAngle": 240.0,
+          "height": 2.0,
+          "radius": 2.3,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "NormalAtk03_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Water",
+            "enBreak": 100.0,
+            "strikeType": "Slash",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.75,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 2.0,
+          "radius": 3.25,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "WhirlWind": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.4,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Water",
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Monster_Invoker_Herald_Attenuation_1",
+          "attenuationTag": "Invoker_Herald_Attenuation_1",
+          "hitPattern": {
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -3.0,
+              "y": 2.0,
+              "z": 0.25
+            }
+          },
+          "size": {
+            "x": 6.0,
+            "y": 6.0,
+            "z": 2.5
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "TransformAtk": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "elementType": "Water",
+            "enBreak": 200.0,
+            "strikeType": "Default",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": -1.0,
+              "z": 0.0
+            }
+          },
+          "height": 4.0,
+          "radius": 10.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Avatar_Common",
+      "dieEndTime": 2.5,
+      "dieForceDisappearTime": 5.0,
+      "dieShaderData": "AvatarDie",
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Humanoid",
+      "weight": 150.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 3.0,
+    "mass": 10000.0,
+    "modelHeight": 3.0,
+    "useGrassDisplacement": true,
+    "viewSize": 2.0,
+    "ALNEIFEIBAK": true,
+    "CEGGKBLICCM": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby",
+      "NormalMove/Walk"
+    ],
+    "maxPitchDegree": 5.0,
+    "maxYawDegree": 10.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 101,
+      "initialPoseParams": {
+        "boolParams": {
+          "WanderState": "false"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 251
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 221
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 311
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 411
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 501
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 601
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 611
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 621
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Invoker_Born",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "monsterSizeType": "StoopType",
+    "moveOnWater": true,
+    "positionModifyState": "Walk",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [],
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [
+              "Audio_Monster_Invoker_Herald_Water_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Monster_Invoker_Herald_Water_HitL"
+            ],
+            "Hit_H": [
+              "Audio_Monster_Invoker_Herald_Water_HitH"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Invoker_Herald_Water_Die",
+              "Audio_Monster_Invoker_Herald_Water_Die"
+            ]
+          }
+        },
+        "Disappear": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Disappear": [
+              "Monster_Invoker_Herald_Water_Disappear"
+            ]
+          }
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Monster_Invoker_Herald_Water_Alert",
+              "Audio_Monster_Invoker_Herald_Water_AlertBS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtkBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk01BS": [],
+            "NormalAtk02BS": [],
+            "NormalAtk03BS": [],
+            "NormalAtk01BS_Plus": [],
+            "NormalAtk02BS_Plus": [],
+            "NormalAtk03BS_Plus": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtk01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk01": [
+              "Monster_Invoker_Herald_Water_NormalAtk01",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk01",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk01_VO"
+            ],
+            "NormalAtk01_Plus": [
+              "Monster_Invoker_Herald_Water_NormalAtk01",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk01",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk01_VO"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtk02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk02": [
+              "Monster_Invoker_Herald_Water_NormalAtk02",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk02",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk02_VO"
+            ],
+            "NormalAtk02_Plus": [
+              "Monster_Invoker_Herald_Water_NormalAtk02",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk02",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk02_VO"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtk03_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk03_01": [
+              "Monster_Invoker_Herald_Water_NormalAtk03_01",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk03",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk03_VO"
+            ],
+            "NormalAtk03_01_Plus": [
+              "Monster_Invoker_Herald_Water_NormalAtk03_01",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk03",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk03_VO_Plus"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtk03_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk03_02": [
+              "Monster_Invoker_Herald_Water_NormalAtk03_02",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk03",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk03_VO"
+            ],
+            "NormalAtk03_02_Plus": [
+              "Monster_Invoker_Herald_Water_NormalAtk03_02",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk03",
+              "Audio_Monster_Invoker_Herald_Water_NormalAtk03_VO_Plus"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtk03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk03": [],
+            "NormalAtk03_Plus": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAtkAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAtk01AS": [],
+            "NormalAtk02AS": [],
+            "NormalAtk03AS": [],
+            "NormalAtk01AS_Plus": [],
+            "NormalAtk02AS_Plus": [],
+            "NormalAtk03AS_Plus": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SlashAtk01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SlashAtk01": [
+              "Monster_Invoker_Herald_Water_SlashAtk01",
+              "Audio_Monster_Invoker_Herald_Water_SlashAtk01",
+              "Audio_Monster_Invoker_Herald_Water_SlashAtk_01_VO"
+            ],
+            "SlashAtk01_Plus": [
+              "Monster_Invoker_Herald_Water_SlashAtk01",
+              "Audio_Monster_Invoker_Herald_Water_SlashAtk01",
+              "Audio_Monster_Invoker_Herald_Water_SlashAtk_01_VO"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SlashAtk02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SlashAtk02": [
+              "Monster_Invoker_Herald_Water_SlashAtk02",
+              "Audio_Monster_Invoker_Herald_Water_SlashAtk02",
+              "Audio_Monster_Invoker_Herald_Water_SlashAtk_02_VO_Plus"
+            ],
+            "SlashAtk02_Plus": [
+              "Monster_Invoker_Herald_Water_SlashAtk02",
+              "Audio_Monster_Invoker_Herald_Water_SlashAtk02",
+              "Audio_Monster_Invoker_Herald_Water_SlashAtk_02_VO_Plus"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SlashAtkAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SlashAtk01AS": [],
+            "SlashAtk02AS": [],
+            "SlashAtk01AS_Plus": [],
+            "SlashAtk02AS_Plus": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAtk01BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ChargeAtk01BS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAtk01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ChargeAtk01": [
+              "Monster_Invoker_Herald_Water_ChargeAtk01",
+              "Audio_Monster_Invoker_Herald_Water_ChargeAtk01",
+              "Audio_Monster_Invoker_Herald_Water_ChargeAtk01_VO"
+            ],
+            "ChargeAtk01_Plus": [
+              "Monster_Invoker_Herald_Water_ChargeAtk01",
+              "Audio_Monster_Invoker_Herald_Water_ChargeAtk01",
+              "Audio_Monster_Invoker_Herald_Water_ChargeAtk01_VO_Plus"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAtk01AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ChargeAtk01AS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAtk02BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ChargeAtk02BS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAtk02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ChargeAtk02": [
+              "Monster_Invoker_Herald_Water_ChargeAtk02",
+              "Audio_Monster_Invoker_Herald_Water_ChargeAtk02"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ChargeAtk02AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ChargeAtk02AS": [
+              "Monster_Invoker_Herald_Water_ChargeAtk02AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RushMoveBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MoveForwardBS": [
+              "Monster_Invoker_Herald_Water_MoveForwardBS",
+              "Audio_Monster_Invoker_Herald_Water_MoveForwardBS"
+            ],
+            "MoveBackBS": [
+              "Monster_Invoker_Herald_Water_MoveBackBS",
+              "Audio_Monster_Invoker_Herald_Water_MoveForwardBS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RushMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MoveForward": [],
+            "MoveBack": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RushMoveAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MoveForwardAS": [
+              "Monster_Invoker_Herald_Water_MoveForwardAS",
+              "Audio_Monster_Invoker_Herald_Water_MoveForwardAS"
+            ],
+            "MoveBackAS": [
+              "Monster_Invoker_Herald_Water_MoveBackAS",
+              "Audio_Monster_Invoker_Herald_Water_MoveForwardAS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MoveBackL": [
+              "Monster_Invoker_Herald_Water_MoveBackL",
+              "Audio_Monster_Invoker_Herald_Water_MoveForwardBS"
+            ],
+            "MoveBackR": [
+              "Monster_Invoker_Herald_Water_MoveBackR",
+              "Audio_Monster_Invoker_Herald_Water_MoveForwardBS"
+            ]
+          },
+          "canSteer": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TransformBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "TransformBS": [
+              "Monster_Invoker_Herald_Water_TransformBS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Transform": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Transform": [
+              "Monster_Invoker_Herald_Water_Transform",
+              "Audio_Monster_Invoker_Herald_Water_Transform"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "TransformAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "TransformAS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WhirlWindBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.8,
+          "animatorStates": {
+            "WhirlWindBS": [
+              "Monster_Invoker_Herald_Water_WhirlWindBS",
+              "Audio_Monster_Invoker_Herald_Water_WhirlWindBS",
+              "Audio_Monster_Invoker_Herald_Water_WhirlWind_VO"
+            ],
+            "WhirlWindBS_Plus": [
+              "Monster_Invoker_Herald_Water_WhirlWindBS",
+              "Audio_Monster_Invoker_Herald_Water_WhirlWindBS",
+              "Audio_Monster_Invoker_Herald_Water_WhirlWind_VO_Plus"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WhirlWind": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.8,
+          "animatorStates": {
+            "WhirlWind": [],
+            "WhirlWind_Plus": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WhirlWindLoopBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "WhirlWindLoopBS": [
+              "Monster_Invoker_Herald_Water_WhirlWindLoopBS"
+            ],
+            "WhirlWindLoopBS_Plus": [
+              "Monster_Invoker_Herald_Water_WhirlWindLoopBS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WhirlWindLoop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "WhirlWindLoop": [
+              "Monster_Invoker_Herald_Water_WhirlWindLoop"
+            ],
+            "WhirlWindLoopAS": [
+              "Monster_Invoker_Herald_Water_WhirlWindLoopAS",
+              "Audio_Monster_Invoker_Herald_Water_WhirlWindAS"
+            ],
+            "WhirlWindLoop_Plus": [
+              "Monster_Invoker_Herald_Water_WhirlWindLoop"
+            ],
+            "WhirlWindLoopAS_Plus": [
+              "Monster_Invoker_Herald_Water_WhirlWindLoopAS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WhirlWindAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "WhirlWindAS": [
+              "Monster_Invoker_Herald_Water_WhirlWindAS",
+              "Audio_Monster_Invoker_Herald_Water_WhirlWindAS"
+            ],
+            "WhirlWindAS_Plus": [
+              "Monster_Invoker_Herald_Water_WhirlWindAS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WhirlWindOver": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WhirlWindOver": [],
+            "WhirlWindOver_Plus": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

@@ -1,0 +1,665 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Boltbug_Abyss_StateManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Boltbug_Abyss_BoundedLogic",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Boltbug_Abyss_HitControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Boltbug_Abyss_Teleport",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Boltbug_Abyss_BodyEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "MonsterAffix_Boltbug_Abyss_ExplodeArea",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "decisionArchetype": "Animal_AlwaysFollowPath",
+    "defendArea": {
+      "defendRange": 35.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "NeverCombat": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0,
+          "sourcelessHitAttractionRange": 20.0
+        },
+        "NeverCombat": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting",
+          "101": "DefaultSetting",
+          "201": "DefaultSetting",
+          "301": "DefaultSetting"
+        },
+        "NeverCombatTemplate": {
+          "DefaultPoses": "NeverCombat",
+          "101": "NeverCombat",
+          "201": "NeverCombat",
+          "301": "NeverCombat"
+        }
+      }
+    },
+    "threat": {
+      "feelThreatGrow": 0.0,
+      "threatBroadcastRange": 0.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "DEBBAECGHNG",
+        "MIGMAAGAGIL": {
+          "201": {
+            "FILIPJDLOPK": "",
+            "GGMPHGOBMPE": "",
+            "KBJKBHJPOCG": "",
+            "MHJPFLEKFKD": "",
+            "PLAHINAJEOO": "",
+            "NJICLOPJHIC": "Faster"
+          }
+        },
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "FILIPJDLOPK": "",
+          "GGMPHGOBMPE": "",
+          "KBJKBHJPOCG": "",
+          "MHJPFLEKFKD": "",
+          "PLAHINAJEOO": "",
+          "NJICLOPJHIC": "Default"
+        }
+      }
+    ],
+    "KBMKHMBNIEL": {
+      "Default": {
+        "EFCEAAPHMDG": 0.2,
+        "GNOAHEOFLPG": 0.4,
+        "OLBDOHADOMO": 0.4,
+        "GIADHDAPJMC": 1.2,
+        "CNBFFEHONGB": 2.0,
+        "EPEGGFNEBPL": 2.0,
+        "EGEBEPCEBBB": 4.0,
+        "GJLBHJAFODB": 4.0,
+        "ACKEFPBBONJ": 4.5
+      },
+      "Faster": {
+        "EFCEAAPHMDG": 0.2,
+        "GNOAHEOFLPG": 0.4,
+        "OLBDOHADOMO": 0.4,
+        "GIADHDAPJMC": 1.2,
+        "CNBFFEHONGB": 2.0,
+        "EGEBEPCEBBB": 4.0,
+        "EPEGGFNEBPL": 4.0,
+        "GJLBHJAFODB": 4.0,
+        "ACKEFPBBONJ": 9.0
+      }
+    }
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Standby",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Walk",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Bounded_AS",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Teleport_BS",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Teleport_AS",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Teleport_AS_2",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Standby",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Walk",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Bounded_AS",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Teleport_BS",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Teleport_AS",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Monster_Boltbug_Abyss_Standby_Wing_LP"
+          },
+          "currentStateName": "Teleport_AS_2",
+          "otherStateNames": [
+            "Standby",
+            "Walk",
+            "Bounded_AS",
+            "Teleport_AS_2"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "combat": {
+    "animEvents": {
+      "GasAttack": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damageExtra": 250.0,
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "trueDamage": true,
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Boltbug_Abyss_GasAttack",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "onGround": true
+          },
+          "height": 1.5,
+          "radius": 3.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitAutoRedirect": false,
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 0.01,
+      "dieForceDisappearTime": 10.0
+    },
+    "property": {
+      "defense": 999999.0,
+      "endureType": "Monster_Demiboss_Humanoid",
+      "hp": 999999.0,
+      "isLockHP": true,
+      "weight": 100000.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 3.0,
+    "mass": 100000000.0,
+    "muteElementStickUI": true,
+    "scale": 4.8,
+    "viewSize": 1.6,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0,
+    "JILAEHGKJNK": true
+  },
+  "globalValue": {
+    "initServerGlobalValues": {
+      "SGV_BoltbugAbyss_WeakProgress": 0.0,
+      "SGV_BoltbugAbyss_WeakTime": 7.0
+    },
+    "serverGlobalValues": [
+      "SGV_BoltbugAbyss_WeakProgress",
+      "SGV_BoltbugAbyss_WeakTime"
+    ]
+  },
+  "initialPoses": {
+    "Default": {},
+    "Normal": {
+      "initialPoseID": 101,
+      "initialPoseParams": {
+        "boolParams": {
+          "Normal": "true"
+        }
+      }
+    },
+    "SpeedyOne": {
+      "initialPoseID": 201,
+      "initialPoseParams": {
+        "boolParams": {
+          "Speedy": "true"
+        }
+      }
+    },
+    "AggressiveOne": {
+      "initialPoseID": 301,
+      "initialPoseParams": {
+        "boolParams": {
+          "Aggressive": "true"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 401
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "DHICIDKBPND": true,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "muteAll": true
+    },
+    "yawSpeedRatio": 1.8,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [
+              "Audio_Wisp_Wind_Standby"
+            ]
+          }
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [
+              "Audio_Wisp_Wind_Standby"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ],
+          "ELDFMOLGLPO": true
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [
+              "Audio_Wisp_Wind_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "GasAttack",
+            "DoSkill"
+          ],
+          "ELDFMOLGLPO": true
+        },
+        "GasAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "GasAttack": [
+              "Monster_Boltbug_Abyss_GasAttack",
+              "Audio_Monster_Boltbug_Abyss_GasAttack"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "GasAttack",
+            "DoSkill"
+          ]
+        },
+        "Teleport_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Teleport_BS": [
+              "Audio_Monster_Boltbug_Abyss_Teleport"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "GasAttack"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "GasAttack",
+            "DoSkill",
+            "Teleport"
+          ]
+        },
+        "Teleport_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Teleport_Loop": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "DoSkill",
+            "Teleport"
+          ]
+        },
+        "Teleport_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Teleport_AS": [
+              "Monster_Boltbug_Abyss_Teleport_AS"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Teleport_AS_2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Teleport_AS_2": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Bounded_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Bounded_BS": [
+              "Audio_Monster_Boltbug_Abyss_Bounded"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "GasAttack"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "GasAttack",
+            "DoSkill",
+            "FinishWeakLoop"
+          ]
+        },
+        "Bounded_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Bounded_Loop": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "FinishWeakLoop"
+          ]
+        },
+        "Bounded_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Bounded_AS": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "FinishWeakLoop"
+          ]
+        },
+        "Weak_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Weak_BS": [
+              "Monster_Boltbug_Abyss_Weak_BS",
+              "Audio_Monster_Boltbug_Abyss_Weak_BS"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "GasAttack",
+            "RopeBound",
+            "FinishWeakLoop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "GasAttack",
+            "DoSkill",
+            "FinishWeakLoop"
+          ]
+        },
+        "Weak_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Weak_Loop": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Weak_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Weak_AS": [
+              "Audio_Monster_Boltbug_Abyss_Weak_AS"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

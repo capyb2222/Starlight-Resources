@@ -1,0 +1,844 @@
+{
+  "entities": {
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70290264,
+      "pos": {
+        "x": 1304.348,
+        "y": 621.7987,
+        "z": 4584.844
+      },
+      "shape": {
+        "$type": "ConfigShapeCircle",
+        "height": 12.0,
+        "radius": 8.0,
+        "useHeight": true
+      },
+      "stringParam": "",
+      "tag": 110002,
+      "tranPos": {
+        "x": 1303.724,
+        "y": 622.5319,
+        "z": 4586.209
+      },
+      "triggerFlag": "LevelCamera",
+      "FPCEKHEBKCO": 116000202,
+      "JPHBBJNFGNN": {},
+      "JCKKEKFGEJP": {
+        "EBFBPJCOLPN": {},
+        "OJEMBNNOLOF": {},
+        "EBOPOBLKJIN": {
+          "$type": "EJDFPOMIAHH",
+          "followOffset": {
+            "x": 7.64,
+            "y": 4.24,
+            "z": -2.37
+          },
+          "targetPosition": {
+            "x": 0.2,
+            "y": 2.85,
+            "z": 2.7
+          },
+          "KCAFCHBEFFF": true,
+          "OEGHCNKCNHG": true
+        }
+      }
+    },
+    "4": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70290264,
+      "pos": {
+        "x": 1649.664,
+        "y": 598.5352,
+        "z": 4649.136
+      },
+      "shape": {
+        "$type": "ConfigShapeCircle",
+        "height": 9.0,
+        "radius": 6.0
+      },
+      "stringParam": "",
+      "tag": 110004,
+      "triggerFlag": "LevelCamera",
+      "FPCEKHEBKCO": 116000301,
+      "JPHBBJNFGNN": {},
+      "JCKKEKFGEJP": {
+        "EBFBPJCOLPN": {},
+        "OJEMBNNOLOF": {},
+        "EBOPOBLKJIN": {
+          "$type": "EJDFPOMIAHH",
+          "followOffset": {
+            "x": 3.74,
+            "y": 4.63,
+            "z": -6.29
+          },
+          "targetPosition": {
+            "x": -3.2,
+            "y": 3.28,
+            "z": 1.58
+          },
+          "KCAFCHBEFFF": true,
+          "OEGHCNKCNHG": true
+        }
+      }
+    },
+    "5": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70290264,
+      "pos": {
+        "x": 1558.613,
+        "y": 568.3033,
+        "z": 4331.154
+      },
+      "shape": {
+        "$type": "ConfigShapeCircle",
+        "height": 9.0,
+        "radius": 8.0
+      },
+      "stringParam": "",
+      "tag": 110005,
+      "triggerFlag": "LevelCamera",
+      "KGMHCENIDHG": 60004,
+      "JPHBBJNFGNN": {},
+      "JCKKEKFGEJP": {
+        "EBFBPJCOLPN": {},
+        "OJEMBNNOLOF": {},
+        "EBOPOBLKJIN": {
+          "$type": "EJDFPOMIAHH",
+          "followOffset": {
+            "x": -4.14,
+            "y": 3.36,
+            "z": 5.07
+          },
+          "targetPosition": {
+            "x": -0.51,
+            "y": 6.35,
+            "z": -0.62
+          },
+          "KCAFCHBEFFF": true,
+          "OEGHCNKCNHG": true
+        }
+      }
+    },
+    "6": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 1464.081,
+        "y": 167.0,
+        "z": 3953.46
+      },
+      "shape": {
+        "$type": "ConfigShapeCircle",
+        "height": 20.0,
+        "radius": 15.0,
+        "useHeight": true
+      },
+      "stringParam": "",
+      "tag": 110006,
+      "tranPos": {
+        "x": 1314.76,
+        "y": 606.0,
+        "z": 4700.896
+      },
+      "triggerFlag": "LevelCamera",
+      "KGMHCENIDHG": 60006,
+      "FPCEKHEBKCO": 116000404,
+      "JPHBBJNFGNN": {},
+      "JCKKEKFGEJP": {
+        "EBFBPJCOLPN": {},
+        "OJEMBNNOLOF": {},
+        "EBOPOBLKJIN": {
+          "$type": "EJDFPOMIAHH",
+          "followOffset": {
+            "x": -2.05,
+            "y": 6.51,
+            "z": 5.39
+          },
+          "targetPosition": {
+            "x": -0.892,
+            "y": 4.806,
+            "z": 0.09
+          },
+          "KCAFCHBEFFF": true
+        }
+      }
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1547.87,
+        "y": 675.885,
+        "z": 4525.223
+      },
+      "rot": {
+        "x": 358.45,
+        "y": 215.839,
+        "z": 7.163002
+      },
+      "tranPos": {
+        "x": 1549.7135,
+        "y": 680.0959,
+        "z": 4531.6533
+      },
+      "tranRot": {
+        "y": 148.72736
+      },
+      "KGMHCENIDHG": 60001
+    },
+    "10": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110002,
+      "mapVisibility": "OnUnlocked",
+      "portalShape": "",
+      "pos": {
+        "x": 1767.704,
+        "y": 574.7742,
+        "z": 4657.03
+      },
+      "rot": {
+        "x": 359.0286,
+        "y": 2.380128,
+        "z": 4.692122
+      },
+      "tranPos": {
+        "x": 1764.4198,
+        "y": 574.16315,
+        "z": 4652.1157
+      },
+      "tranRot": {
+        "y": 196.87
+      },
+      "KGMHCENIDHG": 60003,
+      "FPCEKHEBKCO": 116000301
+    },
+    "11": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1423.678,
+        "y": 178.54,
+        "z": 4056.642
+      },
+      "rot": {
+        "y": 13.59998
+      },
+      "tranPos": {
+        "x": 1425.8075,
+        "y": 179.42003,
+        "z": 4045.2512
+      },
+      "tranRot": {
+        "x": -0.00024042079,
+        "y": 165.92386,
+        "z": 0.00011959326
+      },
+      "KGMHCENIDHG": 60006,
+      "FPCEKHEBKCO": 116000404
+    },
+    "12": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1542.55,
+        "y": 346.6197,
+        "z": 3638.39
+      },
+      "tranPos": {
+        "x": 1551.8627,
+        "y": 351.01862,
+        "z": 3640.648
+      },
+      "tranRot": {
+        "x": 0.00018961367,
+        "y": 46.880802,
+        "z": 0.00021281342
+      },
+      "KGMHCENIDHG": 60008,
+      "FPCEKHEBKCO": 116000404
+    },
+    "13": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 1334.827,
+        "y": 129.723,
+        "z": 4006.228
+      },
+      "rot": {
+        "y": 20.35905
+      },
+      "tranPos": {
+        "x": 1337.2532,
+        "y": 129.18654,
+        "z": 4002.661
+      },
+      "tranRot": {
+        "y": 218.4558
+      },
+      "FPCEKHEBKCO": 116000501
+    },
+    "14": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110002,
+      "isModelHidden": true,
+      "portalShape": "",
+      "pos": {
+        "x": 1615.634,
+        "y": -495.9014,
+        "z": 3609.308
+      },
+      "rot": {
+        "x": -2.668043E-08,
+        "y": 194.757
+      },
+      "tranPos": {
+        "x": 1615.8848,
+        "y": -494.54633,
+        "z": 3602.7544
+      },
+      "tranRot": {
+        "x": 4.8287788E-05,
+        "y": 269.2354,
+        "z": 0.00023663316
+      },
+      "KGMHCENIDHG": 60009,
+      "FPCEKHEBKCO": 116000702
+    },
+    "15": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110002,
+      "isModelHidden": true,
+      "portalShape": "",
+      "pos": {
+        "x": 1523.195,
+        "y": -414.7794,
+        "z": 3574.882
+      },
+      "rot": {
+        "x": -1.388139E-05,
+        "y": 31.9062,
+        "z": 5.653401E-05
+      },
+      "tranPos": {
+        "x": 1520.414,
+        "y": -413.4242,
+        "z": 3566.2305
+      },
+      "tranRot": {
+        "x": -0.00021667802,
+        "y": 269.16714,
+        "z": -0.00029208264
+      },
+      "KGMHCENIDHG": 60005,
+      "FPCEKHEBKCO": 116000701
+    },
+    "16": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110002,
+      "portalShape": "",
+      "pos": {
+        "x": 1378.053,
+        "y": 238.3012,
+        "z": 3538.236
+      },
+      "rot": {
+        "x": 4.422055,
+        "y": 9.514085,
+        "z": 359.4603
+      },
+      "tranPos": {
+        "x": 1382.41,
+        "y": 236.05801,
+        "z": 3541.7583
+      },
+      "tranRot": {
+        "x": 359.3823,
+        "y": 114.43296,
+        "z": 4.412099
+      },
+      "KGMHCENIDHG": 60008,
+      "FPCEKHEBKCO": 116000601
+    },
+    "17": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1606.951,
+        "y": 160.6492,
+        "z": 3974.681
+      },
+      "rot": {
+        "x": 3.282071,
+        "y": 165.0461,
+        "z": 0.350477
+      },
+      "tranPos": {
+        "x": 1599.852,
+        "y": 164.63759,
+        "z": 3965.7686
+      },
+      "tranRot": {
+        "x": 1.9990255,
+        "y": 106.181145,
+        "z": 357.37247
+      },
+      "KGMHCENIDHG": 60006,
+      "FPCEKHEBKCO": 116000404
+    },
+    "18": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "areaId": 600,
+      "dungeonIds": [
+        1197
+      ],
+      "dungeonQuestConditionList": {},
+      "gadgetId": 70010006,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "mapVisibility": "Never",
+      "portalShape": "",
+      "pos": {
+        "x": 1559.444,
+        "y": 571.7824,
+        "z": 4323.36
+      },
+      "titleTextID": "UI_STC_Intee_DungeonEntry",
+      "tranPos": {
+        "x": 1559.4445,
+        "y": 571.7824,
+        "z": 4323.36
+      },
+      "KGMHCENIDHG": 60004
+    },
+    "19": {
+      "$type": "DungeonExit",
+      "alias": "",
+      "areaId": 600,
+      "entryPointId": 18,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 1558.919,
+        "y": 572.3049,
+        "z": 4322.426
+      },
+      "tranPos": {
+        "x": 1558.9187,
+        "y": 572.30493,
+        "z": 4322.4263
+      },
+      "unlocked": true,
+      "KGMHCENIDHG": 60004
+    },
+    "2": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1417.813,
+        "y": 825.2186,
+        "z": 4849.252
+      },
+      "rot": {
+        "x": 0.8031386,
+        "y": 27.08724,
+        "z": 359.2195
+      },
+      "tranPos": {
+        "x": 1412.035,
+        "y": 824.8566,
+        "z": 4859.44
+      },
+      "tranRot": {
+        "y": 197.2224
+      },
+      "FPCEKHEBKCO": 116000101
+    },
+    "20": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "areaId": 600,
+      "dungeonIds": [
+        1201
+      ],
+      "dungeonQuestConditionList": {},
+      "gadgetId": 70010006,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "mapVisibility": "Never",
+      "portalShape": "",
+      "pos": {
+        "x": 1515.152,
+        "y": 351.9889,
+        "z": 3601.536
+      },
+      "removeEntityIfLocked": true,
+      "rot": {
+        "y": 42.60874
+      },
+      "size": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "titleTextID": "UI_STC_Intee_DungeonEntry",
+      "tranPos": {
+        "x": 1515.1516,
+        "y": 351.98892,
+        "z": 3601.5364
+      },
+      "tranRot": {
+        "y": 42.60874
+      },
+      "KGMHCENIDHG": 60008,
+      "FPCEKHEBKCO": 116000404
+    },
+    "21": {
+      "$type": "DungeonExit",
+      "alias": "",
+      "areaId": 600,
+      "entryPointId": 20,
+      "pos": {
+        "x": 1581.159,
+        "y": 353.6526,
+        "z": 3667.215
+      },
+      "rot": {
+        "y": 226.4921
+      },
+      "tranPos": {
+        "x": 1581.159,
+        "y": 353.6526,
+        "z": 3667.215
+      },
+      "tranRot": {
+        "y": 226.4921
+      },
+      "unlocked": true,
+      "KGMHCENIDHG": 60008,
+      "FPCEKHEBKCO": 116000404
+    },
+    "22": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "areaId": 600,
+      "dungeonIds": [
+        1202
+      ],
+      "dungeonQuestConditionList": {},
+      "gadgetId": 70010006,
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "mapVisibility": "Never",
+      "portalShape": "",
+      "pos": {
+        "x": 1500.028,
+        "y": 226.797,
+        "z": 3980.022
+      },
+      "removeEntityIfLocked": true,
+      "rot": {
+        "y": 184.9778
+      },
+      "size": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "titleTextID": "UI_STC_Intee_DungeonEntry",
+      "tranPos": {
+        "x": 1500.028,
+        "y": 226.797,
+        "z": 3980.022
+      },
+      "tranRot": {
+        "y": 184.9778
+      },
+      "KGMHCENIDHG": 60006,
+      "FPCEKHEBKCO": 116000404
+    },
+    "23": {
+      "$type": "DungeonExit",
+      "alias": "",
+      "areaId": 600,
+      "entryPointId": 22,
+      "pos": {
+        "x": 1476.494,
+        "y": 242.5571,
+        "z": 3915.362
+      },
+      "rot": {
+        "y": 122.8728
+      },
+      "tranPos": {
+        "x": 1476.494,
+        "y": 242.5571,
+        "z": 3915.362
+      },
+      "unlocked": true,
+      "KGMHCENIDHG": 60006,
+      "FPCEKHEBKCO": 116000404
+    },
+    "24": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1361.08,
+        "y": 223.35,
+        "z": 3836.8
+      },
+      "rot": {
+        "x": -2.668043E-08,
+        "y": 326.9301
+      },
+      "tranPos": {
+        "x": 1348.3463,
+        "y": 227.66377,
+        "z": 3830.6086
+      },
+      "tranRot": {
+        "x": -0.00028158477,
+        "y": 144.0605,
+        "z": 7.920532E-05
+      },
+      "KGMHCENIDHG": 60007,
+      "FPCEKHEBKCO": 116000404
+    },
+    "26": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "gadgetId": 70360001,
+      "isForbidAvatarAutoUseSpring": true,
+      "isForbidAvatarRevive": true,
+      "mapVisibility": "Never",
+      "portalShape": "",
+      "pos": {
+        "x": 1499.241,
+        "y": 706.7032,
+        "z": 4589.598
+      },
+      "rot": {
+        "y": 316.4887
+      },
+      "tranPos": {
+        "x": 1500.9598,
+        "y": 705.6586,
+        "z": 4589.4194
+      },
+      "tranRot": {
+        "y": 318.49213
+      },
+      "type": "TOWER"
+    },
+    "27": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1355.71,
+        "y": 339.177,
+        "z": 3506.41
+      },
+      "rot": {
+        "y": 69.784
+      },
+      "tranPos": {
+        "x": 1343.2089,
+        "y": 345.23285,
+        "z": 3502.3906
+      },
+      "tranRot": {
+        "x": 2.4925615E-05,
+        "y": 343.3819,
+        "z": -0.0002839456
+      },
+      "KGMHCENIDHG": 60008,
+      "FPCEKHEBKCO": 116000404
+    },
+    "28": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1461.13,
+        "y": 254.0,
+        "z": 3776.82
+      },
+      "rot": {
+        "y": 296.84
+      },
+      "tranPos": {
+        "x": 1460.6349,
+        "y": 257.6329,
+        "z": 3787.1135
+      },
+      "tranRot": {
+        "x": -5.9764297E-05,
+        "y": 37.52474,
+        "z": 0.00027869563
+      },
+      "FPCEKHEBKCO": 116000404
+    },
+    "3": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1477.611,
+        "y": 610.7745,
+        "z": 4548.678
+      },
+      "rot": {
+        "x": 355.9335,
+        "y": 344.648,
+        "z": 4.959217
+      },
+      "tranPos": {
+        "x": 1475.115,
+        "y": 612.3701,
+        "z": 4542.7817
+      },
+      "tranRot": {
+        "y": 124.04927
+      },
+      "KGMHCENIDHG": 60001
+    },
+    "5": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1573.415,
+        "y": 572.765,
+        "z": 4378.309
+      },
+      "rot": {
+        "x": 18.235,
+        "y": 225.634,
+        "z": 350.854
+      },
+      "tranPos": {
+        "x": 1566.4965,
+        "y": 574.148,
+        "z": 4381.3584
+      },
+      "tranRot": {
+        "y": 189.49364
+      },
+      "KGMHCENIDHG": 60004
+    },
+    "7": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110010,
+      "portalShape": "",
+      "pos": {
+        "x": 1669.404,
+        "y": 550.4814,
+        "z": 4495.92
+      },
+      "rot": {
+        "x": 8.635859,
+        "y": 85.59927,
+        "z": 356.8612
+      },
+      "tranPos": {
+        "x": 1672.304,
+        "y": 556.916,
+        "z": 4491.3
+      },
+      "tranRot": {
+        "y": 228.7517
+      }
+    },
+    "9": {
+      "$type": "SceneTransPoint",
+      "alias": "",
+      "areaId": 600,
+      "exploreRatio": 10,
+      "gadgetId": 70110002,
+      "mapVisibility": "OnUnlocked",
+      "portalShape": "",
+      "pos": {
+        "x": 1355.818,
+        "y": 606.1406,
+        "z": 4741.73
+      },
+      "rot": {
+        "x": 359.4761,
+        "y": 301.0659,
+        "z": 358.4388
+      },
+      "tranPos": {
+        "x": 1350.507,
+        "y": 607.03,
+        "z": 4736.046
+      },
+      "tranRot": {
+        "y": 245.5
+      },
+      "KGMHCENIDHG": 60002,
+      "FPCEKHEBKCO": 116000201
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

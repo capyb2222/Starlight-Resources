@@ -1,0 +1,119 @@
+{
+  "ActivityAbility_Challenge_FallingAttack": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_FallingBuff",
+        "abilityName": "ActivityAbility_SuperTrial_FallingBuff",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_FallingBuff": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_FallingBuff",
+        "abilityName": "ActivityAbility_SuperTrial_FallingBuff",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_FallingAreaAttack": {
+    "teamAbilities": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_FallingAreaAttack",
+        "abilityName": "ActivityAbility_SuperTrial_FallingAreaAttack",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_ShieldDamageUp": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_ShieldDamageUp",
+        "abilityName": "ActivityAbility_SuperTrial_ShieldDamageUp",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_GainShieldAreaAttack": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_GainShieldAreaAttack",
+        "abilityName": "ActivityAbility_SuperTrial_GainShieldAreaAttack",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_HealingDamageUp": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_HealingDamageUp",
+        "abilityName": "ActivityAbility_SuperTrial_HealingDamageUp",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_HealingReviveElemEnergy": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_HealingReviveElemEnergy",
+        "abilityName": "ActivityAbility_SuperTrial_HealingReviveElemEnergy",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_ElementMasteryUp": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_ElementMasteryUp",
+        "abilityName": "ActivityAbility_SuperTrial_ElementMasteryUp",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_ElementReactionAttack": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_ElementReactionAttack",
+        "abilityName": "ActivityAbility_SuperTrial_ElementReactionAttack",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_MeleeDamageUp": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_MeleeDamageUp",
+        "abilityName": "ActivityAbility_SuperTrial_MeleeDamageUp",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_MeleeAreaAttack": {
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_MeleeAreaAttack",
+        "abilityName": "ActivityAbility_SuperTrial_MeleeAreaAttack",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_RangeNoEnemyAttackUp": {
+    "teamAbilities": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_RangeNoEnemyAttackUp",
+        "abilityName": "ActivityAbility_SuperTrial_RangeNoEnemyAttackUp",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "ActivityAbility_SuperTrial_RangeNoEnemyStaminaReduction": {
+    "teamAbilities": [
+      {
+        "abilityID": "ActivityAbility_SuperTrial_RangeNoEnemyStaminaReduction",
+        "abilityName": "ActivityAbility_SuperTrial_RangeNoEnemyStaminaReduction",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

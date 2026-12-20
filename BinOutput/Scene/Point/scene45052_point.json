@@ -1,0 +1,110 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 37.68103,
+        "y": 170.6629,
+        "z": -83.15967
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "height": 40.0,
+        "length": 50.0,
+        "useHeight": true,
+        "width": 50.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -2.517758,
+        "y": 141.5239,
+        "z": -85.6758
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "height": 40.0,
+        "length": 70.0,
+        "useHeight": true,
+        "width": 70.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "3": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -59.62683,
+        "y": 111.2472,
+        "z": -112.5371
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "height": 40.0,
+        "length": 70.0,
+        "useHeight": true,
+        "width": 70.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "4": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -54.8681,
+        "y": 82.70012,
+        "z": -61.9874
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "height": 40.0,
+        "length": 70.0,
+        "useHeight": true,
+        "width": 70.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "5": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -74.6074,
+        "y": 52.2347,
+        "z": -11.2401
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "height": 40.0,
+        "length": 70.0,
+        "useHeight": true,
+        "width": 70.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

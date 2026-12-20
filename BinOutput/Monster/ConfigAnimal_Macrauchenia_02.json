@@ -1,0 +1,789 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Macrauchenia_StompControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Macrauchenia_SpineHitControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Macrauchenia_HeadHitControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Macrauchenia_StompOnce",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Macrauchenia_Small_ColliderControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Common_Initial",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 30.0
+    },
+    "enable": true,
+    "friendliness": 1,
+    "profiling": {
+      "lodStrategy": "Best"
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 20.0
+        }
+      }
+    },
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pose": [
+            0
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.5,
+        "initialCDUpperRange": 5.0,
+        "name": "LookAround",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality1"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "102": {
+        "castCondition": {
+          "pose": [
+            0,
+            101
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.5,
+        "initialCDUpperRange": 5.0,
+        "name": "LookAround",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Personality1"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "111": {
+        "castCondition": {
+          "pose": [
+            0
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.5,
+        "initialCDUpperRange": 5.0,
+        "name": "LookAround_Special",
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality2"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "112": {
+        "castCondition": {
+          "pose": [
+            0,
+            101
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 2.5,
+        "initialCDUpperRange": 5.0,
+        "name": "LookAround_Special",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Personality2"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatTargetDistance": 30.0,
+      "clearThreatTimerByDistance": 1.0,
+      "feelThreatGrow": 1000.0,
+      "threatDecreaseSpeed": 500.0,
+      "viewThreatGrow": 0.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "NMOFDCOJNPG",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "AFCPOGCGABN": 0.5,
+          "EGHMNHHBKDM": 0.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      }
+    ]
+  },
+  "animal": {
+    "tickAbilityElement": false,
+    "CDDNIMDGKPC": false
+  },
+  "audio": {
+    "overrideEmitterName": "",
+    "KPINDNIGIIB": [
+      {
+        "name": "Macrauchenia_Audio_HeadSync",
+        "NOFGDDDGBGC": "Head"
+      }
+    ],
+    "DIEDPDEIDBD": [
+      {
+        "$type": "FMPIKLKIIPN",
+        "GHLBKPHCADP": [
+          {
+            "$type": "MKIMFBIBAMN",
+            "paramName": "PoseID",
+            "DHAOHNGBMNG": true,
+            "PMBEPNIPIDJ": "__DefaultSync__",
+            "ALBHMOOPLFB": {
+              "text": "Param_Macrauchenia_PoseID"
+            }
+          }
+        ],
+        "GJBKFCHJAOL": {
+          "$type": "OKBIGEIIAIE",
+          "interval": 5
+        }
+      }
+    ]
+  },
+  "combat": {
+    "animEvents": {
+      "Stomp_LB": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 30.0,
+            "shakeRange": 0.45,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -2.5,
+              "y": 0.0,
+              "z": -1.8
+            }
+          },
+          "height": 1.5,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Stomp_LF": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 30.0,
+            "shakeRange": 0.45,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 1.7,
+              "y": 0.0,
+              "z": -1.2
+            }
+          },
+          "height": 1.5,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Stomp_RB": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 30.0,
+            "shakeRange": 0.45,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -2.0,
+              "y": 0.0,
+              "z": 1.8
+            }
+          },
+          "height": 1.5,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Stomp_RF": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 30.0,
+            "shakeRange": 0.45,
+            "shakeTime": 0.15,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 1.5,
+              "y": 0.0,
+              "z": 1.2
+            }
+          },
+          "height": 1.5,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Walk_Stomp_LB": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 15.0,
+            "shakeRange": 0.2,
+            "shakeTime": 0.1,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -1.6,
+              "y": 0.0,
+              "z": -1.4
+            }
+          },
+          "height": 1.5,
+          "radius": 0.75,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Walk_Stomp_LF": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 15.0,
+            "shakeRange": 0.2,
+            "shakeTime": 0.1,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 4.0,
+              "y": 0.0,
+              "z": -1.8
+            }
+          },
+          "height": 1.5,
+          "radius": 0.75,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Walk_Stomp_RB": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 15.0,
+            "shakeRange": 0.2,
+            "shakeTime": 0.1,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -1.5,
+              "y": 0.0,
+              "z": 1.4
+            }
+          },
+          "height": 1.5,
+          "radius": 0.75,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "Walk_Stomp_RF": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": -1.0
+            },
+            "shakeDistance": 15.0,
+            "shakeRange": 0.2,
+            "shakeTime": 0.1,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 4.0,
+              "y": 0.0,
+              "z": 1.8
+            }
+          },
+          "height": 1.5,
+          "radius": 0.75,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitAutoRedirect": false,
+      "hitBloodEffect": "",
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "denyLockOn": true,
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Default"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 0.01,
+      "dieForceDisappearTime": 10.0
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "isLockHP": true,
+      "weight": 100000.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "disableTickDistance": 100000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "mass": 100000000.0,
+    "muteElementStickUI": true,
+    "scale": 0.6,
+    "shadowViewSizeRatio": 0.0,
+    "useGrassDisplacement": true,
+    "viewSize": 2.4,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "normalBetweenCamera": {
+      "detectDitherRange": 15.0
+    },
+    "showDitherDuration": 2.0,
+    "LMBNMHBEAKA": 0.2
+  },
+  "globalValue": {
+    "serverGlobalValues": [
+      "SGV_Animal_Macrauchenia_JustStomp"
+    ]
+  },
+  "initialPoses": {
+    "Default": {},
+    "Eat_Low": {
+      "initialPoseID": 2,
+      "initialPoseParams": {
+        "boolParams": {
+          "Eat_Low": "true"
+        }
+      }
+    },
+    "Eat_High": {
+      "initialPoseID": 3,
+      "initialPoseParams": {
+        "boolParams": {
+          "Eat_High": "true"
+        }
+      }
+    },
+    "DefaultNoSkill": {
+      "initialPoseID": 4,
+      "initialPoseParams": {
+        "boolParams": {
+          "DefaultNoSkill": "true"
+        }
+      }
+    }
+  },
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "DHICIDKBPND": true,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "muteAll": true
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [
+              "Audio_Animal_Macrauchenia_Eat01"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [
+              "Audio_Animal_Macrauchenia_Eat01"
+            ],
+            "HitH_Spine": [
+              "Animal_Macrauchenia_HitH_Spine_Reaction"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Walk": [
+              "Animal_Macrauchenia_Walk",
+              "Audio_Animal_Macrauchenia_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Personality1": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality1_BS": [
+              "Audio_Animal_Macrauchenia_Personality1_BS"
+            ],
+            "Personality1_Loop": [],
+            "Personality1_WatchRight": [],
+            "Personality1_WatchLeft": [],
+            "Personality1_AS": [
+              "Audio_Animal_Macrauchenia_Personality1_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Personality2": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality2": [
+              "Audio_Animal_Macrauchenia_Personality2"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    },
+    "HitReactionLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndex": 1,
+      "layerIndexName": "HitReactionLayer",
+      "stateIDs": {
+        "Stomp": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Stomp_LB": [
+              "Animal_Macrauchenia_Stomp_LB",
+              "Audio_Animal_Macrauchenia_Stomp"
+            ],
+            "Stomp_LF": [
+              "Animal_Macrauchenia_Stomp_LF",
+              "Audio_Animal_Macrauchenia_Stomp"
+            ],
+            "Stomp_RB": [
+              "Animal_Macrauchenia_Stomp_RB",
+              "Audio_Animal_Macrauchenia_Stomp"
+            ],
+            "Stomp_RF": [
+              "Animal_Macrauchenia_Stomp_RF",
+              "Audio_Animal_Macrauchenia_Stomp"
+            ],
+            "HitL_Head": [],
+            "HitH_Head": [
+              "Audio_Animal_Macrauchenia_HitH_Head"
+            ]
+          },
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "GOFIENEPEFK": 4.0,
+  "EKOIGEJIPBI": ""
+}

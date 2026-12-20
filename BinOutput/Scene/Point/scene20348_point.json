@@ -1,0 +1,21 @@
+{
+  "points": {
+    "1": {
+      "$type": "DungeonEntry",
+      "alias": "",
+      "dungeonQuestConditionList": {},
+      "inteeIcon": "UI_Icon_Intee_Talk",
+      "portalShape": "",
+      "pos": {
+        "x": 3864.398,
+        "y": 445.0012,
+        "z": -550.0117
+      },
+      "rot": {
+        "y": 194.271
+      },
+      "titleTextID": "UI_STC_Intee_DungeonEntry"
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

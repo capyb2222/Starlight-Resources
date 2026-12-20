@@ -1,0 +1,11 @@
+{
+  "Level_VarkaChallenge": {
+    "teamAbilities": [
+      {
+        "abilityID": "",
+        "abilityName": "LupiBoreas_AvatarSpecialSkill_Controller",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "points": {
+    "1": {
+      "$type": "SceneBuildingPoint",
+      "alias": "",
+      "areaId": 20180,
+      "buildingType": "FakeTower",
+      "gadgetId": 70380341,
+      "pos": {
+        "x": -826.3391,
+        "y": 201.7562,
+        "z": 2294.501
+      },
+      "rot": {
+        "y": 199.5995
+      },
+      "showOnLockedArea": true,
+      "tranPos": {
+        "x": -826.3391,
+        "y": 201.7562,
+        "z": 2294.501
+      },
+      "type": "TOWER",
+      "unlocked": true
+    },
+    "6": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "effectiveType": "Mirror",
+      "gadgetId": 70010006,
+      "isActive": true,
+      "pos": {
+        "x": -824.7755,
+        "y": 202.2055,
+        "z": 2296.315
+      },
+      "tranPos": {
+        "x": -824.77545,
+        "y": 202.20554,
+        "z": 2296.315
+      }
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

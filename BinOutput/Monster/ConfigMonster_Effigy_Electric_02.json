@@ -1,0 +1,2207 @@
+{
+  "abilities": [
+    {
+      "abilityID": "Monster_Effigy_Electric_Steer",
+      "abilityName": "Monster_Effigy_Electric_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_StandyEffect",
+      "abilityName": "Monster_Effigy_Electric_StandyEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_ThunderRush",
+      "abilityName": "Monster_Effigy_Electric_ThunderRush",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkWave1",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkWave1",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkWave2",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkWave2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkWave3",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkWave3",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkWave4",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkWave4",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkWave5",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkWave5",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkWave6",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkWave6",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkWave7",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkWave7",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkWave8",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkWave8",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RangeAtkSetRender",
+      "abilityName": "Monster_Effigy_Electric_RangeAtkSetRender",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_ElectricBarrage_CreateEmitter",
+      "abilityName": "Monster_Effigy_ElectricBarrage_CreateEmitter",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_ElectricBarrage_SetRender",
+      "abilityName": "Monster_Effigy_ElectricBarrage_SetRender",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_ElectricDefence_CreateDefencePartCentre",
+      "abilityName": "Monster_Effigy_ElectricDefence_CreateDefencePartCentre",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_SetCoreOutPose",
+      "abilityName": "Monster_Effigy_Electric_SetCoreOutPose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_SetCoreInPose",
+      "abilityName": "Monster_Effigy_Electric_SetCoreInPose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Core",
+      "abilityName": "Monster_Effigy_Electric_Core",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Shield",
+      "abilityName": "Monster_Effigy_Electric_Shield",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_KillDefencePart",
+      "abilityName": "Monster_Effigy_Electric_KillDefencePart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_SetSelfAttackTarget",
+      "abilityName": "Monster_Effigy_Electric_SetSelfAttackTarget",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RushToCenter",
+      "abilityName": "Monster_Effigy_Electric_RushToCenter",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_AreaAtk",
+      "abilityName": "Monster_Effigy_Electric_AreaAtk",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_ShaderState1ToState2",
+      "abilityName": "Monster_Effigy_Electric_ShaderState1ToState2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_ShaderState2ToState1",
+      "abilityName": "Monster_Effigy_Electric_ShaderState2ToState1",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RebornPose",
+      "abilityName": "Monster_Effigy_Electric_RebornPose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_HpDetect",
+      "abilityName": "Monster_Effigy_Electric_HpDetect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_CreateRebornPart",
+      "abilityName": "Monster_Effigy_Electric_CreateRebornPart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_CreateRebornPart1",
+      "abilityName": "Monster_Effigy_Electric_CreateRebornPart1",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_CreateRebornPart2",
+      "abilityName": "Monster_Effigy_Electric_CreateRebornPart2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_CreateRebornPart3",
+      "abilityName": "Monster_Effigy_Electric_CreateRebornPart3",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_HealHp",
+      "abilityName": "Monster_Effigy_Electric_HealHp",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Die",
+      "abilityName": "Monster_Effigy_Electric_Die",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_SetDyingPose",
+      "abilityName": "Monster_Effigy_Electric_SetDyingPose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_SetRebornPose",
+      "abilityName": "Monster_Effigy_Electric_SetRebornPose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Eggify_Electric_GenerateElemball",
+      "abilityName": "Monster_Eggify_Electric_GenerateElemball",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RandomMove",
+      "abilityName": "Monster_Effigy_Electric_RandomMove",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_RandomMoveStart",
+      "abilityName": "Monster_Effigy_Electric_RandomMoveStart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_BlinkStart",
+      "abilityName": "Monster_Effigy_Electric_BlinkStart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_FindBlinkPoint",
+      "abilityName": "Monster_Effigy_Electric_FindBlinkPoint",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Blink",
+      "abilityName": "Monster_Effigy_Electric_Blink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_BlinkAS",
+      "abilityName": "Monster_Effigy_Electric_BlinkAS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_CoreOutAS",
+      "abilityName": "Monster_Effigy_Electric_CoreOutAS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Common_ElecMuteHurt",
+      "abilityName": "Monster_Common_ElecMuteHurt",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_ReturnToBorn",
+      "abilityName": "Monster_Effigy_ReturnToBorn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_MultiAtk_SyncPos1",
+      "abilityName": "Monster_Effigy_Electric_MultiAtk_SyncPos1",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_MultiAtk_SyncPos2",
+      "abilityName": "Monster_Effigy_Electric_MultiAtk_SyncPos2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_MultiAtk_SyncPos3",
+      "abilityName": "Monster_Effigy_Electric_MultiAtk_SyncPos3",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Elite_SetEffigyEliteFlag",
+      "abilityName": "Monster_Effigy_Electric_Elite_SetEffigyEliteFlag",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Elite_SingleAtkChargeBullet",
+      "abilityName": "Monster_Effigy_Electric_Elite_SingleAtkChargeBullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Elite_RangeAtk_Start",
+      "abilityName": "Monster_Effigy_Electric_Elite_RangeAtk_Start",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Elite_CreateRebornPart",
+      "abilityName": "Monster_Effigy_Electric_Elite_CreateRebornPart",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Elite_CreatePile",
+      "abilityName": "Monster_Effigy_Electric_Elite_CreatePile",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Effigy_Electric_Elite_RangeAtk_Wave1",
+      "abilityName": "Effigy_Electric_Elite_RangeAtk_Wave1",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Effigy_Electric_Elite_RangeAtk_Wave2",
+      "abilityName": "Effigy_Electric_Elite_RangeAtk_Wave2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Effigy_Electric_Elite_RangeAtk_Wave3",
+      "abilityName": "Effigy_Electric_Elite_RangeAtk_Wave3",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Elite_FindBlinkPoint",
+      "abilityName": "Monster_Effigy_Electric_Elite_FindBlinkPoint",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Effigy_Electric_Elite_ExitBattle",
+      "abilityName": "Monster_Effigy_Electric_Elite_ExitBattle",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "profiling": {
+      "lodStrategy": "Best"
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 50.0,
+          "viewPanoramic": true
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 0.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 0,
+        "skillGroupCDTime": 15.0
+      },
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 15.0
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 15.0
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 15.0
+      }
+    ],
+    "skills": {
+      "100": {
+        "castCondition": {
+          "pose": [
+            1,
+            101,
+            201
+          ]
+        },
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.5,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Warning"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 7.5,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "SingleAtk",
+        "publicCDGroup": "",
+        "skillGroupCDID": 0,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "SingleAtk"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "202": {
+        "castCondition": {
+          "pickRangeMax": 25.0,
+          "pickRangeMin": 10.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "10",
+        "name": "SingleAtk",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 0,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "SingleAtk",
+          "SingleAtk_Rush"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 5.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "MultiAtk",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "MultiAtk"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "302": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pickRangeMin": 15.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "10",
+        "name": "MultiAtk",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "MultiAtk",
+          "MultiAtk_Rush"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "pickRangeMax": 50.0,
+          "pickRangeMin": 12.5,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "10",
+        "name": "ElectricRush",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "ElectricRush_BS",
+          "ElectricRush_Loop",
+          "ElectricRush_AS",
+          "MultiAtk"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "402": {
+        "castCondition": {
+          "pickRangeMax": 7.5,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "10",
+        "name": "ElectricRush",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "ElectricRush_BS",
+          "ElectricRush_Loop",
+          "ElectricRush_AS",
+          "RangeAtk"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "403": {
+        "castCondition": {
+          "pickRangeMax": 7.5,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "10",
+        "name": "ElectricRush",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "ElectricRush_BS",
+          "ElectricRush_Loop",
+          "ElectricRush_AS",
+          "RangeAtk_Elite"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "601": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 50.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 45.0,
+        "name": "AreaAtk",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "AreaRush",
+          "AreaAtk"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "602": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 50.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 45.0,
+        "name": "AreaAtk",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "AreaBlink",
+          "AreaAtk"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "701": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 95.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 95.0,
+        "name": "ElectricBarrage",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "ElectricBarrageRush",
+          "ElectricBarrage"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "801": {
+        "castCondition": {
+          "pose": [
+            101
+          ]
+        },
+        "cd": 170.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 170.0,
+        "name": "ElectricDefence",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "ElectricDefenceRush",
+          "ElectricDefence"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "901": {
+        "castCondition": {
+          "pickRangeMax": 70.0,
+          "pickRangeMin": 15.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "RangeAtk",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "RangeAtk"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1001": {
+        "castCondition": {
+          "pickRangeMax": 10.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "FistAtk",
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "FistAtk"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1002": {
+        "castCondition": {
+          "pickRangeMax": 20.0,
+          "pickRangeMin": 10.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "10",
+        "flagTargetReachable": "10",
+        "name": "FistAtk",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "FistAtk",
+          "FistAtk_Rush"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1101": {
+        "castCondition": {
+          "pickRangeMax": 70.0,
+          "pickRangeMin": 15.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "RangeAtk_Elite",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.5,
+        "stateIDs": [
+          "RangeAtk_Elite"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "1": [
+          402,
+          901,
+          601
+        ],
+        "2": [
+          403,
+          602,
+          1101
+        ]
+      },
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatEdgeDistance": 7.5,
+      "clearThreatTargetDistance": 70.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "threatDecreaseSpeed": 100.0,
+      "viewThreatGrow": 35.0,
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "IJFLGKACMKM",
+        "condition": {
+          "pose": [
+            1,
+            101
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 0,
+          "DLCGFKOLIOL": 3.0,
+          "DKGALPOKBNL": 3.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricEscape_BS"
+          },
+          "currentStateName": "ElectricEscape_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricEscape_AS"
+          },
+          "currentStateName": "ElectricEscape_AS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricRushBS"
+          },
+          "currentStateName": "ElectricRush_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricEscape_AS"
+          },
+          "currentStateName": "ElectricRush_AS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_rangeAtk_BS"
+          },
+          "currentStateName": "RangeAtk_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_rangeAtk"
+          },
+          "currentStateName": "RangeAtk_Loop1"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_rangeAtk_AS"
+          },
+          "currentStateName": "RangeAtk_AS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electric_warning"
+          },
+          "currentStateName": "Warning"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_rushMove_BS"
+          },
+          "currentStateName": "RushMove_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_rushMove_BS"
+          },
+          "currentStateName": "AreaAtkRush_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_singleAtk"
+          },
+          "currentStateName": "SingleAtk"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_multiAtk"
+          },
+          "currentStateName": "MultiAtk"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_fistAtk"
+          },
+          "currentStateName": "FistAtk"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_areaAtk"
+          },
+          "currentStateName": "AreaAtk_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricBarrage_BS"
+          },
+          "currentStateName": "ElectricBarrage_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricBarrage_loop1"
+          },
+          "currentStateName": "ElectricBarrage_Loop1"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricBarrage_loop2"
+          },
+          "currentStateName": "ElectricBarrage_Loop2"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricDefence"
+          },
+          "currentStateName": "ElectricDefence_BS"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electric_warning"
+          },
+          "currentStateName": "ElectricDefence_AS2"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricBarrage_loop"
+          },
+          "currentStateName": "FistAtk_Rush"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricBarrage_loop"
+          },
+          "currentStateName": "SingleAtk_Rush"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_effigy_electricBarrage_loop"
+          },
+          "currentStateName": "MultiAtk_Rush"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricEscape_BS"
+          },
+          "currentStateName": "ElectricEscape_BS",
+          "otherStateNames": [
+            "ElectricEscape_AS",
+            "ElectricEscape_Loop1",
+            "ElectricEscape_Loop2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricEscape_BS"
+          },
+          "currentStateName": "ElectricEscape_Loop1",
+          "otherStateNames": [
+            "ElectricEscape_AS"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricEscape_BS"
+          },
+          "currentStateName": "ElectricEscape_Loop2",
+          "otherStateNames": [
+            "ElectricEscape_AS"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricRush_BS"
+          },
+          "currentStateName": "ElectricRush_BS",
+          "otherStateNames": [
+            "ElectricRush_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricRush_BS"
+          },
+          "currentStateName": "ElectricRush_Loop",
+          "otherStateNames": [
+            "ElectricRush_AS"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_rangeAtk_BS"
+          },
+          "currentStateName": "RangeAtk_BS",
+          "otherStateNames": [
+            "RangeAtk_Loop1",
+            "RangeAtk_Loop2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_rushMove"
+          },
+          "currentStateName": "RushMove_Loop",
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_rushMove"
+          },
+          "currentStateName": "AreaAtkRush_Loop",
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_singleAtk"
+          },
+          "currentStateName": "SingleAtk"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_multiAtk"
+          },
+          "currentStateName": "MultiAtk"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_areaAtk"
+          },
+          "currentStateName": "AreaAtk_BS",
+          "otherStateNames": [
+            "AreaAtk_Loop1",
+            "AreaAtk_Loop2",
+            "AreaAtk_AS1",
+            "AreaAtk_AS2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_areaAtk"
+          },
+          "currentStateName": "AreaAtk_Loop1",
+          "otherStateNames": [
+            "AreaAtk_Loop2",
+            "AreaAtk_AS1",
+            "AreaAtk_AS2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_areaAtk"
+          },
+          "currentStateName": "AreaAtk_Loop2",
+          "otherStateNames": [
+            "AreaAtk_AS2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_areaAtk\t"
+          },
+          "currentStateName": "AreaAtk_AS1",
+          "otherStateNames": [
+            "AreaAtk_AS2",
+            "AreaAtk_Loop2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_areaAtk"
+          },
+          "currentStateName": "AreaAtk_AS2"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_rangeAtk"
+          },
+          "currentStateName": "RangeAtk_Loop1",
+          "otherStateNames": [
+            "RangeAtk_Loop2"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_rangeAtk"
+          },
+          "currentStateName": "RangeAtk_Loop2",
+          "otherStateNames": [
+            "RangeAtk_AS"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_fistAtk"
+          },
+          "currentStateName": "FistAtk"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electric_warning"
+          },
+          "currentStateName": "ElectricRush_AS"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electric_warning"
+          },
+          "currentStateName": "MultiAtk"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricBarrage_BS"
+          },
+          "currentStateName": "ElectricBarrage_BS",
+          "otherStateNames": [
+            "ElectricBarrage_Loop1"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricBarrage_loop1"
+          },
+          "currentStateName": "ElectricBarrage_Loop1",
+          "otherStateNames": [
+            "ElectricBarrage_Loop2",
+            "ElectricBarrage_AS1"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricBarrage_loop2"
+          },
+          "currentStateName": "ElectricBarrage_Loop2",
+          "otherStateNames": [
+            "ElectricBarrage_AS1"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricDefence"
+          },
+          "currentStateName": "ElectricDefence_BS",
+          "otherStateNames": [
+            "ElectricDefence_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electric_warning"
+          },
+          "currentStateName": "ElectricDefence_AS2"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricBarrage_loop"
+          },
+          "currentStateName": "FistAtk_Rush"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricBarrage_loop"
+          },
+          "currentStateName": "SingleAtk_Rush"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_effigy_electricBarrage_loop"
+          },
+          "currentStateName": "MultiAtk_Rush"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "enableSelfAdapt": true,
+    "offset": {
+      "y": 1.5
+    },
+    "radiusOffset": 1.0,
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "AtkL01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 1.0,
+            "shakeTime": 0.3,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 180.0,
+          "height": 5.0,
+          "radius": 7.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AtkL02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.7,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 900.0,
+              "hitImpulseY": 600.0,
+              "hitLevel": "Air"
+            },
+            "retreatType": "ByHitDirection",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 3.0,
+              "y": 2.5,
+              "z": 0.5
+            }
+          },
+          "size": {
+            "x": 13.0,
+            "y": 5.0,
+            "z": 5.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AtkL03": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.7,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.8,
+            "shakeTime": 0.25,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 600.0,
+              "hitImpulseY": 600.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 2.5,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 150.0,
+          "height": 3.0,
+          "radius": 6.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AtkL04": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 1.0,
+            "shakeTime": 0.25,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 1000.0,
+              "hitImpulseY": 600.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackSphere",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 4.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "radius": 6.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AtkL05": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 1000.0,
+              "hitImpulseY": 600.0,
+              "hitLevel": "Air"
+            },
+            "retreatType": "ByTangent",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -1.0,
+              "y": 2.5,
+              "z": 0.0
+            }
+          },
+          "size": {
+            "x": 7.0,
+            "y": 4.5,
+            "z": 4.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AtkL06": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 3.0,
+          "radius": 3.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AtkL07": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 1000.0,
+              "hitImpulseY": 600.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 3.0,
+          "radius": 5.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AtkL08": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Electric",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 1.0,
+            "shakeTime": 0.3,
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 1000.0,
+              "hitImpulseY": 600.0,
+              "hitLevel": "Air"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 3.0,
+          "radius": 5.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitAutoRedirect": false,
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieDisappearEffectDelay": 1.0,
+      "dieEndTime": 1.0,
+      "dieForceDisappearTime": 4.0,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Other",
+      "weight": 300.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "Body"
+    },
+    "height": 3.0,
+    "mass": 10000.0,
+    "scale": 1.2
+  },
+  "dither": {
+    "normalBetweenCamera": {
+      "detectDitherRange": 0.0
+    },
+    "showDitherDuration": 2.0
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 901
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 602
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 701
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 801
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 1101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 1001
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "positionModifyState": "None",
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "ToShaderState2"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "ToShaderState1"
+          ]
+        },
+        "Standby_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby_BS": []
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "ToShaderState2"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "ToShaderState1"
+          ]
+        },
+        "Standby_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby_AS": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "ToShaderState2"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "ToShaderState1"
+          ]
+        },
+        "StandbyFree": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "StandbyFree": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "ToShaderState2"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "ToShaderState1"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "ToShaderState1"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": [],
+            "HitThrowToGround": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "ToShaderState1"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Effigy_Electric_Die"
+            ],
+            "SwimDie": [
+              "Monster_Effigy_Electric_Die"
+            ]
+          }
+        },
+        "Dying": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Dying_Blink": [
+              "Monster_Effigy_Electric_BlinkReborn"
+            ],
+            "Dying_AS": [
+              "Monster_Effigy_Electric_Reborn",
+              "Audio_Effigy_SingleAtk_CoreOutAS"
+            ],
+            "Dying_BS": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Warning": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Warning": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "ToShaderState1"
+          ]
+        },
+        "ElectricRush_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElectricRush_BS": [
+              "Monster_Effigy_Electric_ElectricRushBS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ElectricRush_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElectricRush_Loop": [
+              "Monster_Effigy_Electric_ElectricRushLoop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ElectricRush_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElectricRush_AS": [
+              "Monster_Effigy_Electric_ElectricRushAS",
+              "Audio_Effigy_ElecticRush_AS",
+              "Monster_Effigy_Electric_Randomed"
+            ],
+            "ElectricRush_Crash": [
+              "Monster_Effigy_Electric_ElectricRushAS",
+              "Audio_Effigy_ElecticRush_AS",
+              "Monster_Effigy_Electric_Randomed"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "RushCrashTrigger",
+            "RushHitSceneTrigger",
+            "DoSkill",
+            "RushAwayTrigger"
+          ]
+        },
+        "RushAway": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RushAway_BS": []
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RushAway_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RushAway_AS": [
+              "Audio_Effigy_SingleAtk_CoreOutAS"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ElectricBarrage": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElectricBarrage_BS": [
+              "Monster_Effigy_Electric_ElectricBarrageBS"
+            ],
+            "ElectricBarrage_Loop1": [],
+            "ElectricBarrage_AS1": [
+              "Monster_Effigy_Electric_ElectricBarrageAS1"
+            ],
+            "ElectricBarrage_Loop2": [
+              "Monster_Effigy_Electric_ElectricBarrageLoop2"
+            ],
+            "ElectricBarrage_AS2": [
+              "Monster_Effigy_Electric_ElectricBarrageAS2",
+              "Audio_Effigy_SingleAtk_CoreOutAS",
+              "Monster_Effigy_Electric_Randomed"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushAwayTrigger"
+          ]
+        },
+        "ElectricDefence": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElectricDefence_BS": [
+              "Monster_Effigy_Electric_ElectricDefenceBS"
+            ],
+            "ElectricDefence_Loop": [],
+            "ElectricDefence_AS1": [
+              "Monster_Effigy_Electric_ElectricDefenceAS1"
+            ],
+            "ElectricDefence_AS2": [
+              "Monster_Effigy_Electric_Randomed",
+              "Audio_Effigy_SingleAtk_CoreOutAS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "ElectricDefenceStopTrigger",
+            "DoSkill",
+            "RushAwayTrigger"
+          ]
+        },
+        "SingleAtk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SingleAtk": [
+              "Monster_Effigy_Electric_SingleAtk"
+            ],
+            "SingleAtk_CoreOutLoop": [],
+            "SingleAtk_CoreOutAS": [
+              "Monster_Effigy_Electric_SingleAtk_CoreOutAS",
+              "Monster_Effigy_Electric_Randomed",
+              "Audio_Effigy_SingleAtk_CoreOutAS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushAwayTrigger"
+          ]
+        },
+        "SingleAtk_Rush": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SingleAtk_Rush": [
+              "Monster_Effigy_Electric_RushMove"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "SingleAtk_RushStop"
+          ]
+        },
+        "MultiAtk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MultiAtk": [
+              "Monster_Effigy_Electric_MultiAtk",
+              "Audio_Effigy_MultiAtk_AS"
+            ],
+            "MultiAtk_CoreOutLoop": [],
+            "MultiAtk_CoreOutAS": [
+              "Monster_Effigy_Electric_SingleAtk_CoreOutAS",
+              "Monster_Effigy_Electric_Randomed",
+              "Audio_Effigy_SingleAtk_CoreOutAS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushAwayTrigger"
+          ]
+        },
+        "MultiAtk_Rush": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MultiAtk_Rush": [
+              "Monster_Effigy_Electric_RushMove",
+              "Audio_Effigy_RushMove_Loop"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "MultiAtk_RushStop"
+          ]
+        },
+        "AreaAtk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AreaAtk_BS": [
+              "Monster_Effigy_Electric_AreaAtkBS"
+            ],
+            "AreaAtk_Loop1": [
+              "Monster_Effigy_Electric_AreaAtk_ForceSync"
+            ],
+            "AreaAtk_AS1": [
+              "Monster_Effigy_Electric_AreaAtkAS1",
+              "Audio_Effigy_AreaAtk_AS1"
+            ],
+            "AreaAtk_Loop2": [
+              "Monster_Effigy_Electric_AreaAtk_ForceSync"
+            ],
+            "AreaAtk_AS2": [
+              "Monster_Effigy_Electric_AreaAtkAS2",
+              "Monster_Effigy_Electric_Randomed",
+              "Audio_Effigy_SingleAtk_CoreOutAS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushAwayTrigger"
+          ]
+        },
+        "RangeAtk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAtk_BS": [
+              "Monster_Effigy_Electric_RangeAtkBS"
+            ],
+            "RangeAtk_Loop1": [
+              "Monster_Effigy_Electric_RangeAtkLoop1"
+            ],
+            "RangeAtk_Loop2": [
+              "Monster_Effigy_Electric_RangeAtkLoop2"
+            ],
+            "RangeAtk_AS": [
+              "Monster_Effigy_Electric_RangeAtkAS",
+              "Audio_Effigy_RangeAtk_AS",
+              "Monster_Effigy_Electric_Randomed"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushAwayTrigger"
+          ]
+        },
+        "ElectricDefenceRush": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElectricDefenceRush_BS": [
+              "Monster_Effigy_Electric_ElectricDefenceRushBS"
+            ],
+            "ElectricDefenceRush_Loop": [
+              "Audio_Effigy_RushMove_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushToCenterStopTrigger",
+            "RushToCenterCancleTrigger",
+            "ToShaderState2"
+          ]
+        },
+        "AreaRush": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AreaAtkRush_BS": [
+              "Monster_Effigy_Electric_ElectricDefenceRushBS"
+            ],
+            "AreaAtkRush_Loop": [
+              "Audio_Effigy_RushMove_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushToCenterStopTrigger",
+            "RushToCenterCancleTrigger",
+            "ToShaderState2"
+          ]
+        },
+        "AreaBlink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AreaAtk_Blink": [
+              "Monster_Effigy_Electric_BlinkAreaAtk"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushToCenterStopTrigger",
+            "RushToCenterCancleTrigger",
+            "ToShaderState2"
+          ]
+        },
+        "ElectricBarrageRush": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ElectricBarrageRush_BS": [
+              "Monster_Effigy_Electric_ElectricDefenceRushBS"
+            ],
+            "ElectricBarrageRush_Loop": [
+              "Audio_Effigy_RushMove_Loop"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushToCenterStopTrigger",
+            "RushToCenterCancleTrigger",
+            "ToShaderState2"
+          ]
+        },
+        "FistAtk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FistAtk": [
+              "Monster_Effigy_Electric_FistAtk",
+              "Audio_Effigy_FistAtk_AS",
+              "Monster_Effigy_Electric_Randomed"
+            ],
+            "FistAtk_CoreOutLoop": [],
+            "FistAtk_CoreOutAS": [
+              "Monster_Effigy_Electric_SingleAtk_CoreOutAS",
+              "Monster_Effigy_Electric_Randomed",
+              "Audio_Effigy_SingleAtk_CoreOutAS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "FistAtk_Rush": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FistAtk_Rush": [
+              "Monster_Effigy_Electric_RushMove"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "FistAtk_RushStop"
+          ]
+        },
+        "ReturnToBorn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ReturnToBorn": [],
+            "ReturnToBorn_Blink": [
+              "Monster_Effigy_Electric_ReturnToBorn",
+              "Audio_Effigy_SingleAtk_CoreOutAS"
+            ],
+            "ReturnToBorn_AS": []
+          },
+          "canSyncMove": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAtk_Elite": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAtk_Elite_BS": [
+              "Monster_Effigy_Electric_Elite_RangeAtkBS",
+              "Audio_Effigy_RangeAtk_BS"
+            ],
+            "RangeAtk_Elite_Loop1": [
+              "Monster_Effigy_Electric_Elite_RangeAtkLoop1"
+            ],
+            "RangeAtk_Elite_Loop2": [
+              "Monster_Effigy_Electric_Elite_RangeAtkLoop2"
+            ],
+            "RangeAtk_Elite_Loop3": [
+              "Monster_Effigy_Electric_Elite_RangeAtkLoop3"
+            ],
+            "RangeAtk_Elite_Loop4": [],
+            "RangeAtk_Elite_AS": [
+              "Monster_Effigy_Electric_Elite_RangeAtkAS",
+              "Audio_Effigy_RangeAtk_AS_1",
+              "Monster_Effigy_Electric_Randomed"
+            ]
+          },
+          "canSteer": true,
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "RushAwayTrigger"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

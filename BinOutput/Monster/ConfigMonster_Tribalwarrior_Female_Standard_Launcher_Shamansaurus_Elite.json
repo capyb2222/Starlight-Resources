@@ -1,0 +1,1311 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "TribalWarrior_ReturnToBorn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_FreePose",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_MainController",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_WeaponVisibilityManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_SteerManager_Common",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_FloatingAttack_Fire",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_RangedAttack_Fire",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_GuidanceShot_Fire",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_MeleeBlink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Liliuo_CounterRushMove",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_ComboByDistance",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_Bomb_Trigger",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_BlockStone",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_Ultimate",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Elite_GuidanceShot_Controller",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "MonsterAffix_ShaderLerpDurationToZero",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "command": {
+      "enable": true,
+      "PFIPJNDKFMG": true
+    },
+    "defendArea": {
+      "defendRange": 65.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        3
+      ]
+    },
+    "moveSetting": {
+      "almostReachedDistanceRun": 1.5,
+      "navMeshAgentName": "Undead01"
+    },
+    "network": {
+      "syncSkill": true
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "NeverCombat": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 8.0,
+          "viewRange": 18.0
+        },
+        "Interruption": {
+          "feelRange": 36.0,
+          "viewRange": 36.0
+        },
+        "LocalLegend": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0,
+          "sourcelessHitAttractionRange": 30.0
+        },
+        "NeverCombat": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting",
+          "9900": "LocalLegend",
+          "9901": "Interruption"
+        }
+      }
+    },
+    "skillGCD": 1.6,
+    "skills": {
+      "1": {
+        "castCondition": {
+          "pose": [
+            1001
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "2": {
+        "castCondition": {
+          "pose": [
+            9900
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert_Flute",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Block_Disappear"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "101": {
+        "castCondition": {
+          "pickRangeMax": 3.5,
+          "pose": [
+            2
+          ]
+        },
+        "cd": 1.0,
+        "cdUpperRange": 9.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "MeleeAttack",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAttack01",
+          "MeleeAttack02",
+          "MeleeAttack02_Counter",
+          "MeleeDisappear"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 13.0,
+          "pickRangeMin": 6.0,
+          "pose": [
+            2
+          ]
+        },
+        "cd": 4.0,
+        "cdUpperRange": 7.5,
+        "combatSkillType": "RangedAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "RangedAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangedAttack_BS",
+          "RangedAttack_Attack",
+          "RangedAttack_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 5.5,
+          "pose": [
+            2
+          ]
+        },
+        "cd": 12.0,
+        "cdUpperRange": 12.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 8.0,
+        "name": "Float",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "FloatL",
+          "FloatR"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "pickRangeMax": 21.0,
+          "pickRangeMin": 5.0,
+          "pose": [
+            2
+          ]
+        },
+        "cd": 6.0,
+        "cdUpperRange": 7.5,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 4.0,
+        "initialCDUpperRange": 6.0,
+        "name": "FloatingAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "FloatingAttack_BS",
+          "FloatingAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "pickRangeMax": 25.0,
+          "pickRangeMin": 7.0,
+          "pose": [
+            2
+          ]
+        },
+        "cd": 7.0,
+        "cdUpperRange": 15.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 4.0,
+        "initialCDUpperRange": 6.0,
+        "name": "GuidanceShot",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "GuidanceShot_BS",
+          "GuidanceShot_Attack",
+          "GuidanceShot_AS",
+          "GuidanceShot_Continue"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "801": {
+        "castCondition": {
+          "pose": [
+            2
+          ]
+        },
+        "cd": 65.0,
+        "cdUpperRange": 20.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 50.0,
+        "name": "Ultimate",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Ultimate_BS",
+          "Ultimate_Disappear",
+          "Ultimate_Cast",
+          "Ultimate_Loop"
+        ],
+        "triggerGCD": false,
+        "HOMHIFDDGLC": true,
+        "FLIBAPAEACB": ""
+      },
+      "901": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "TribeUlt_Time",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "Shamansaurus_TribalUlt"
+        ],
+        "triggerGCD": false,
+        "HOMHIFDDGLC": true,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "THREAT",
+        "AWAKE_TARGET"
+      ]
+    },
+    "threat": {
+      "clearThreatByLostPath": true,
+      "clearThreatByTargetOutOfZone": true,
+      "clearThreatTargetDistance": 40.0,
+      "clearThreatTimerByDistance": 8.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "viewThreatGrow": 200.0,
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            1,
+            2
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "FJDNEABMNFO": 3.0,
+          "DFJJKDMDHOD": 9.0,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "GONDONJNPID": 0.3,
+            "LGIABIEKBOH": 0.3,
+            "BOHCPIJMFPE": 1.2,
+            "DJEMKGCFLEC": 3.0,
+            "FJIFKBCBDEL": 3.0
+          }
+        }
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            1,
+            2
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "COGIPAALLPM": 9.0,
+          "NFMJLCDMOEO": 11.0,
+          "KBGEGEDNLED": 20.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "CEAJHJDLGMM": 4.2,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1001
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 0.5,
+          "LFPJHFGPPGF": 1.5,
+          "NBHNFHJIPPJ": 3.0,
+          "GPPKOANMLLD": 3.75,
+          "ELKFELJHJNA": 7.5,
+          "CGLJIIMPDOA": 15.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_Music_v52_MonsterPanflute"
+          },
+          "currentStateName": "PlayFlute_Idle",
+          "otherStateNames": [
+            "PlayFlute_Idle"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Ultimate_Loop_LP"
+          },
+          "currentStateName": "Ultimate_Loop",
+          "otherStateNames": [
+            "Ultimate_Loop"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_Music_v52_MonsterPanflute"
+          },
+          "currentStateName": "PlayFlute_Idle",
+          "otherStateNames": [
+            "PlayFlute_Idle"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_vo_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_special_alert_01"
+          },
+          "currentStateName": "PlayFlute_Idle"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Ultimate_Loop_LP"
+          },
+          "currentStateName": "Ultimate_Loop",
+          "otherStateNames": [
+            "Ultimate_Loop"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": "",
+    "DIEDPDEIDBD": [
+      {
+        "$type": "POGKIGDIGHA",
+        "onKill": [
+          {
+            "$type": "GDAGBCGKCGJ",
+            "action": {
+              "$type": "DECNBGAPAAC",
+              "eventName": {
+                "text": "Play_vo_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_special_killAvatar_01"
+              }
+            },
+            "PMBEPNIPIDJ": "__DefaultSync__"
+          }
+        ],
+        "EBFHPLHGACJ": 5.0,
+        "JOPDGAFBAFL": {
+          "$type": "PJCCFLOBPOF",
+          "CDHPDAIGJFH": {
+            "$type": "IFKOBPNAKJA"
+          },
+          "AKCGLOGPIPB": {
+            "$type": "PJCCFLOBPOF",
+            "CDHPDAIGJFH": {
+              "$type": "OLHJKLCBBEC"
+            },
+            "AKCGLOGPIPB": {
+              "$type": "LHCOHJOBBNF",
+              "target": {
+                "$type": "BMJAKBJKPHC"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "forceShowDistance": 15.0,
+    "offset": {
+      "x": -0.05
+    },
+    "offsetType": "Character",
+    "radiusOffset": 0.25,
+    "showHPBar": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "AE_MeleeAtk01": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.5,
+              "y": 0.0,
+              "z": 0.3
+            }
+          },
+          "fanAngle": 260.0,
+          "height": 2.1,
+          "radius": 1.6,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_MeleeAtk02_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.7,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 1.2,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 1.8,
+          "radius": 2.3,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_TribeUlt_Burst": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Range",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Ice",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 650.0,
+              "hitLevel": "Heavy"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackSphere",
+          "radius": 4.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieForceDisappearTime": 8.0,
+      "dieShaderData": "MonsterDie",
+      "dieShaderEnableDurationTime": 0.0,
+      "hasAnimatorDie": true,
+      "ragDollDieEndTimeDelay": 2.5,
+      "useRagDoll": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Grunt_Other",
+      "weight": 100.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 1.8,
+    "mass": 10000.0,
+    "modelHeight": 1.8,
+    "scale": 1.15,
+    "useGrassDisplacement": true,
+    "viewSize": 1.15,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0,
+    "JILAEHGKJNK": true
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR",
+      "equip02": "WeaponL"
+    },
+    "sheathPoint": ""
+  },
+  "headControl": {
+    "animStates": [
+      "Born",
+      "NormalIdle",
+      "NormalMove",
+      "Turn",
+      "BeHit",
+      "BeHitThrowToStandby",
+      "Alert",
+      "Aware"
+    ],
+    "maxPitchDegree": 25.0,
+    "maxYawDegree": 90.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 9900,
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "9900"
+        }
+      }
+    },
+    "Debug": {
+      "initialPoseID": 1001,
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "1001"
+        }
+      },
+      "AAFEAMAKOMG": false
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 101
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 901
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 501
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 801
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 601
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "partControl": {
+    "parts": [
+      {
+        "angularSpeed": 3600.0,
+        "defaultEnable": false,
+        "forwardByTransName": "",
+        "limitHorizontal": 25.0,
+        "limitVertical": 360.0,
+        "partRootName": "TargetLock",
+        "FLCACLGFODK": ""
+      }
+    ]
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "canSyncMove": true
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "AwareIdle": [],
+            "AwareAS": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "PreCombat": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "PlayFlute_Idle": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Audio_Monster_Tribalwarrior_Female_Slim_SlingShot_Mosasaurus_WalkForward"
+            ],
+            "WalkBack": [
+              "Audio_Monster_Tribalwarrior_Female_Slim_SlingShot_Mosasaurus_WalkBack"
+            ],
+            "WalkRight": [
+              "Audio_Monster_Tribalwarrior_Female_Slim_SlingShot_Mosasaurus_WalkL"
+            ],
+            "WalkLeft": [
+              "Audio_Monster_Tribalwarrior_Female_Slim_SlingShot_Mosasaurus_WalkL"
+            ],
+            "Run": [
+              "Audio_Monster_Tribalwarrior_Female_Slim_SlingShot_Mosasaurus_Run"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnLeft": [
+              "Audio_Monster_Tribalwarrior_Female_Standard_Launcher_Mosasaurus_RangedAttack_WalkL"
+            ],
+            "TurnRight": [
+              "Audio_Monster_Tribalwarrior_Female_Standard_Launcher_Mosasaurus_RangedAttack_WalkL"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirDie"
+            }
+          ]
+        },
+        "BeHitThrowToStandby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrowToGround": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_HitThrowToGround",
+              "Audio_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_HitThrow_vo"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirDie",
+              "normalizeEnd": 0.4
+            }
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Die",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Die",
+              "Audio_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_special_die_01_vo"
+            ],
+            "SwimDie_BS": [],
+            "SwimDie": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Die_RagDoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AirDie": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Die",
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_AirDie_HideWeapon",
+              "Audio_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_special_die_01_vo"
+            ]
+          },
+          "enableRagDoll": true
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "Alert": [
+              "Monster_Undead01_Warning",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Alert",
+              "Audio_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_special_alert_01_vo"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "Block"
+          ]
+        },
+        "SheathWeapon": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "SheathWeapon": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_SheathWeapon"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MeleeAttack01": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack01",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack_01"
+            ],
+            "MeleeAttack01_Counter": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack01",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack_01"
+            ]
+          }
+        },
+        "MeleeAttack02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.35,
+          "animatorStates": {
+            "MeleeAttack02": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack02",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack02"
+            ]
+          }
+        },
+        "MeleeAttack02_Counter": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.35,
+          "animatorStates": {
+            "MeleeAttack02_Counter": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack02",
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Elite_MeleeAttack_CounterRushMove",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack02"
+            ]
+          }
+        },
+        "MeleeDisappear": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MeleeDisappear": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_MeleeAttack_01"
+            ]
+          }
+        },
+        "FloatingAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FloatingAttack_BS": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Elite_FloatingAttack_BS",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_FloatingAttack_BS"
+            ]
+          },
+          "setAnimatorBoolean": [
+            {
+              "name": "DisableShake"
+            }
+          ]
+        },
+        "FloatingAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FloatingAttack_Attack": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Elite_FloatingAttack_Attack",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_FloatingAttack_Attack",
+              "Audio_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_floatingAtk_01_vo"
+            ]
+          },
+          "setAnimatorBoolean": [
+            {
+              "name": "DisableShake"
+            }
+          ]
+        },
+        "FloatL": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FloatL": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_FloatingL",
+              "Monster_Tribalwarrior_Female_Standard_Launcher_FloatingL_ComboByDistance",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Float"
+            ]
+          }
+        },
+        "FloatR": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "FloatR": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_FloatingR",
+              "Monster_Tribalwarrior_Female_Standard_Launcher_FloatingR_ComboByDistance",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Float"
+            ]
+          }
+        },
+        "GuidanceShot_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "GuidanceShot_BS": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_GuidanceShot_BS",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_GuidanceShot_BS"
+            ]
+          }
+        },
+        "GuidanceShot_Continue": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "GuidanceShot_Continue": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_GuidanceShot_BS",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_GuidanceShot_BS"
+            ]
+          }
+        },
+        "GuidanceShot_Counter": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "GuidanceShot_Counter": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_GuidanceShot_BS",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_GuidanceShot_BS"
+            ]
+          }
+        },
+        "GuidanceShot_Attack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "GuidanceShot_Attack": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_GuidanceShot",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_GuidanceShot_Attack"
+            ]
+          }
+        },
+        "GuidanceShot_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "GuidanceShot_AS": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_GuidanceShot_AS"
+            ]
+          }
+        },
+        "RangedAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangedAttack_BS": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_RangedAttack_BS",
+              "Audio_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_rangedAtk_01_vo"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true
+        },
+        "RangedAttack_Attack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangedAttack_Attack_Enhanced": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_RangedAttack_Elite_Fire",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_RangedAttack_Attack"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true
+        },
+        "RangedAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangedAttack_AS": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_RangedAttack_AS"
+            ]
+          }
+        },
+        "Shamansaurus_TribalUlt": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "Shamansaurus_TribalUlt": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_TribeUlt_Elite",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Shamansaurus_TribalUlt",
+              "Audio_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_TribalUlt_01_vo"
+            ]
+          },
+          "setAnimatorBoolean": [
+            {
+              "name": "InTribeUlt"
+            },
+            {
+              "name": "DisableShake"
+            }
+          ]
+        },
+        "Shamansaurus_TribalUlt_AfterBlink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.1,
+          "animatorStates": {
+            "Shamansaurus_TribalUlt_AfterBlink": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_TribeUlt_Elite",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Shamansaurus_TribalUlt",
+              "Audio_monster_natlan_tribalWarrior_Female_launcher_shamansaurus_TribalUlt_01_vo"
+            ]
+          },
+          "setAnimatorBoolean": [
+            {
+              "name": "InTribeUlt"
+            },
+            {
+              "name": "DisableShake"
+            }
+          ]
+        },
+        "Bomb_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Bomb_BS": []
+          }
+        },
+        "Bomb_Cast": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Bomb_Cast": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Elite_Bomb"
+            ]
+          }
+        },
+        "Bomb_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Bomb_AS": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Alert"
+            ]
+          }
+        },
+        "Block": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Block01": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Alert"
+            ],
+            "Block02": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Alert"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "Block"
+          ]
+        },
+        "Block_Disappear": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Block_Disappear": [],
+            "Alert_Disappear": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill",
+            "Block"
+          ]
+        },
+        "Ultimate_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Ultimate_BS": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Float"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true
+        },
+        "Ultimate_Disappear": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Ultimate_Disappear": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_FloatingAttack_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true
+        },
+        "Ultimate_Cast": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ultimate_Cast": [
+              "Monster_Tribalwarrior_Female_Standard_Launcher_Elite_Ultimate_BS",
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Ultimate_Cast"
+            ],
+            "Ultimate_Loop_BS": [
+              "Audio_Tribalwarrior_Female_Standard_Launcher_Shamansaurus_Ultimate_Loop_BS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true
+        },
+        "Ultimate_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Ultimate_Loop": []
+          },
+          "cullingModelAlwaysAnimate": true
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "FKJGIFMBPME": true,
+  "EKOIGEJIPBI": ""
+}

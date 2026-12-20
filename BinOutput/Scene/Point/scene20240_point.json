@@ -1,0 +1,222 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -115.6584,
+        "y": 224.1714,
+        "z": 80.75461
+      },
+      "shape": {
+        "$type": "ConfigShapeCircle",
+        "height": 40.0,
+        "radius": 35.0,
+        "useHeight": true
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -115.65843,
+        "y": 221.03958,
+        "z": 80.7546
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "checkDist": 401.0,
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -115.6584,
+        "y": 130.0,
+        "z": 80.75461
+      },
+      "shape": {
+        "$type": "ConfigShapeCircle",
+        "height": 20.0,
+        "radius": 400.0,
+        "useHeight": true
+      },
+      "stringParam": "",
+      "tranPos": {
+        "x": -115.65843,
+        "y": 221.03958,
+        "z": 80.7546
+      },
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -78.17509,
+        "y": 181.3055,
+        "z": 190.0465
+      },
+      "rot": {
+        "y": 233.1065
+      },
+      "size": {
+        "x": 15.0,
+        "y": 10.0,
+        "z": 15.0
+      },
+      "tranPos": {
+        "x": -71.12308,
+        "y": 177.48972,
+        "z": 193.6664
+      },
+      "tranRot": {
+        "y": 233.1065
+      },
+      "unlocked": true
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -123.3146,
+        "y": 206.6558,
+        "z": 171.7636
+      },
+      "rot": {
+        "y": 233.1065
+      },
+      "size": {
+        "x": 10.0,
+        "y": 5.0,
+        "z": 10.0
+      },
+      "tranPos": {
+        "x": -123.31459,
+        "y": 204.63719,
+        "z": 171.76361
+      },
+      "tranRot": {
+        "y": -103.846
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -229.8593,
+        "y": 216.4205,
+        "z": 143.095
+      },
+      "rot": {
+        "y": 203.8316
+      },
+      "size": {
+        "x": 8.0,
+        "y": 10.0,
+        "z": 8.0
+      },
+      "tranPos": {
+        "x": -228.75186,
+        "y": 212.25275,
+        "z": 145.15701
+      },
+      "tranRot": {
+        "y": 203.8316
+      },
+      "unlocked": true
+    },
+    "4": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -182.1575,
+        "y": 207.8991,
+        "z": -35.12615
+      },
+      "rot": {
+        "y": 130.303
+      },
+      "size": {
+        "x": 8.0,
+        "y": 10.0,
+        "z": 8.0
+      },
+      "tranPos": {
+        "x": -182.15749,
+        "y": 203.50275,
+        "z": -35.12615
+      },
+      "tranRot": {
+        "y": 130.303
+      },
+      "unlocked": true
+    },
+    "5": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -54.82457,
+        "y": 221.649,
+        "z": -31.77798
+      },
+      "rot": {
+        "y": 35.13743
+      },
+      "size": {
+        "x": 8.0,
+        "y": 10.0,
+        "z": 8.0
+      },
+      "tranPos": {
+        "x": -54.82457,
+        "y": 217.52275,
+        "z": -31.77798
+      },
+      "tranRot": {
+        "y": 35.13743
+      },
+      "unlocked": true
+    },
+    "6": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": -69.92339,
+        "y": 258.2321,
+        "z": 39.82224
+      },
+      "rot": {
+        "y": 8.227265
+      },
+      "size": {
+        "x": 8.0,
+        "y": 10.0,
+        "z": 8.0
+      },
+      "tranPos": {
+        "x": -69.923386,
+        "y": 253.78275,
+        "z": 39.82224
+      },
+      "tranRot": {
+        "y": 8.227265
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

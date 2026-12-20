@@ -1,0 +1,303 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "BoltBug_MachinaIustitia_LogicHandler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Homeworld_Common_Initial",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        11,
+        12,
+        13
+      ]
+    },
+    "friendliness": 1,
+    "moveSetting": {
+      "moveCategory": "Air",
+      "navMeshAgentName": "Undead01"
+    },
+    "poseControl": {
+      "items": [
+        {
+          "maxTime": 25.0,
+          "minTime": 15.0,
+          "poseID": 11,
+          "randomPose": [
+            12
+          ]
+        },
+        {
+          "maxTime": 18.0,
+          "minTime": 6.0,
+          "poseID": 12,
+          "randomPose": [
+            11
+          ]
+        }
+      ]
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 2.2,
+          "hearAttractionRange": 0.0,
+          "horizontalFov": 80.0,
+          "verticalFov": 50.0,
+          "viewRange": 5.0
+        }
+      }
+    },
+    "threat": {
+      "clearThreatTargetDistance": 2.4,
+      "clearThreatTimerByDistance": 1.0,
+      "feelThreatGrow": 100.0,
+      "threatBroadcastRange": 0.0,
+      "threatDecreaseSpeed": 1000.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    }
+  },
+  "animal": {
+    "tickAbilityElement": false,
+    "CDDNIMDGKPC": false
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Creature_Boltbug_MachinaIustitia_Broken_LP"
+          },
+          "currentStateName": "Self_Check",
+          "otherStateNames": [
+            "Self_Check"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Creature_Boltbug_MachinaIustitia_Fly_LP"
+          },
+          "currentStateName": "StandbyFly",
+          "otherStateNames": [
+            "StandbyFly",
+            "WorkingFly"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_Sfx_Creature_Boltbug_MachinaIustitia_Fly_LP"
+          },
+          "currentStateName": "WorkingFly",
+          "otherStateNames": [
+            "WorkingFly",
+            "StandbyFly"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Creature_Boltbug_MachinaIustitia_Broken_LP"
+          },
+          "currentStateName": "Self_Check",
+          "otherStateNames": [
+            "Self_Check"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Creature_Boltbug_MachinaIustitia_Fly_LP"
+          },
+          "currentStateName": "StandbyFly",
+          "otherStateNames": [
+            "StandbyFly",
+            "WorkingFly"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Creature_Boltbug_MachinaIustitia_Fly_LP"
+          },
+          "currentStateName": "Self_Check",
+          "otherStateNames": [
+            "WorkingFly",
+            "StandbyFly"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_Sfx_Creature_Boltbug_MachinaIustitia_Working"
+          },
+          "currentStateName": "Working",
+          "otherStateNames": [
+            "Working"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "captureGroup": {
+    "defaultConfig": {
+      "captureEffect": "Eff_SceneObj_CatchAnimal_CaughtSuccess"
+    }
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHitText": true,
+      "KBGPFFBDENP": true,
+      "OCGJBIGENPK": true
+    },
+    "combatLock": {
+      "denyLockOn": true,
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Default"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieForceDisappearTime": 0.0,
+      "LHFKKHMPNGE": true,
+      "OJNKMIOGJMB": true
+    },
+    "property": {
+      "endureType": "Monster_Slime",
+      "isLockHP": true,
+      "weight": 20.0,
+      "NJFNCJNNGHA": true
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "height": 0.5,
+    "mass": 10.0,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true
+  },
+  "initialPoses": {
+    "FlyWorking": {
+      "initialPoseParams": {
+        "boolParams": {
+          "CanWork": "true"
+        },
+        "intParams": {
+          "BrokenState": "0"
+        }
+      }
+    }
+  },
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatType",
+        "RetreatAirType",
+        "WindZoneType",
+        "AirflowType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "LDEEKMLHCKN": false,
+    "DOKMGLBFMMA": true,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          }
+        },
+        "Fly": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "StandbyFly": [],
+            "WorkingFly": []
+          },
+          "setAnimatorBoolean": [
+            {
+              "name": "AirState"
+            }
+          ]
+        },
+        "Broken": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Broken": [],
+            "Self_Check": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ]
+        },
+        "BeHitAir": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "airMoveFollowAnimation": true,
+          "animatorStates": {
+            "HitThrow_BS": [
+              "Audio_Creature_Boltbug_MachinaIustitia_Throw_BS"
+            ],
+            "HitThrow_Loop": []
+          },
+          "remoteForceCloseAirMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirState"
+            }
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow_AS": [
+              "Audio_Creature_Boltbug_MachinaIustitia_Hit"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

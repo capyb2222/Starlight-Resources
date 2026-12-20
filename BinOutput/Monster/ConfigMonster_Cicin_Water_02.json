@@ -1,0 +1,463 @@
+{
+  "abilities": [
+    {
+      "abilityID": "Monster_MvM_Cicin_Water_NormalAtk",
+      "abilityName": "Monster_MvM_Cicin_Water_NormalAtk",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Cicin_Steer",
+      "abilityName": "Monster_Cicin_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Monster_Cicin_Water_CommonEffect",
+      "abilityName": "Monster_Cicin_Water_CommonEffect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V4_7_MvM_FlyMonsterThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V4_7_MvM_CommonThreat",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "command": {
+      "enable": true
+    },
+    "decisionArchetype": "MvM",
+    "defendArea": {
+      "defendRange": 100.0
+    },
+    "enable": true,
+    "fly": {
+      "enable": true,
+      "floatingPoses": [
+        1,
+        2,
+        101,
+        201,
+        202,
+        203,
+        901,
+        902
+      ]
+    },
+    "moveSetting": {
+      "almostReachedDistanceRun": 2.0,
+      "almostReachedDistanceWalk": 2.0,
+      "moveCategory": "Amphibious",
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT",
+        "FEAR"
+      ],
+      "NeverCombat": []
+    },
+    "order": {
+      "servant": {
+        "enable": true
+      }
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 50.0,
+          "viewPanoramic": true,
+          "viewRange": 15.0
+        }
+      }
+    },
+    "skillGCD": 0.0,
+    "skills": {
+      "301": {
+        "castCondition": {
+          "pickRangeMax": 7.5,
+          "pose": [
+            101,
+            201
+          ]
+        },
+        "cd": 3.0,
+        "faceTarget": true,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "NormalAtk",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAtk"
+        ],
+        "triggerCDOnStart": true,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "COMMAND",
+        "THREAT"
+      ]
+    },
+    "threat": {
+      "auxScoreChangeTargetCD": 0.5,
+      "clearThreatEdgeDistance": 3.5,
+      "clearThreatTargetDistance": 100.0,
+      "clearThreatTimerByDistance": 1.75,
+      "feelThreatGrow": 1000.0,
+      "targetDistanceScoreSystem": {
+        "enable": true,
+        "max": 100.0,
+        "value": 100.0,
+        "weight": 100
+      },
+      "threatBroadcastRange": 0.0,
+      "threatDecreaseSpeed": 5.0,
+      "viewAttenuation": [
+        {
+          "x": 15.0,
+          "y": 10.0
+        },
+        {
+          "x": 200.0
+        }
+      ],
+      "viewThreatGrow": 35.0,
+      "GKGMHKOCHJL": true,
+      "OOHPOBHNHCN": true,
+      "BCBKALJAIGL": "",
+      "CKHELGDLHIC": [
+        "_ANIMAL_ENTITY_TYPE"
+      ]
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "EFCFIEGLMAI",
+        "condition": {
+          "pose": [
+            1,
+            2,
+            101,
+            201,
+            203
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "raycastType": "DownToGroundAndWaterOnlyInAir",
+          "NJBBMEMCHEN": 3.0
+        }
+      },
+      {
+        "$type": "MDOAFOELMEA",
+        "condition": {
+          "pose": [
+            101,
+            201,
+            203
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "EFNOIDPNODC": 0.0,
+          "BEOCLDNAGLJ": 5.0,
+          "OKPKMIPBDOF": 5.5,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "NMOFDCOJNPG",
+        "ILGCJHFAKKK": {
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "DEBBAECGHNG",
+        "ILGCJHFAKKK": {
+          "LBKOCCMLDOC": true,
+          "FILIPJDLOPK": "",
+          "GGMPHGOBMPE": "",
+          "KBJKBHJPOCG": "",
+          "MHJPFLEKFKD": "",
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "condition": {
+          "pose": [
+            901,
+            902
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "HFFPNGLFAHB": 1,
+          "EIBHGPJNIDP": false,
+          "DHCDJMLCPKL": true,
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": "",
+          "NMOJNKPOCAC": "Spacial"
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_cicin_thunder_foley_slow_lp"
+          },
+          "currentStateName": "Die"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_cicin_thunder_electricSurround_start"
+          },
+          "currentStateName": "RushAtk"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": ""
+          },
+          "currentStateName": "Die"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "elementStickUseShowDistanceInDungeon": true,
+    "forceShowDistance": 200.0,
+    "offset": {
+      "y": 0.2
+    },
+    "showHPBar": true,
+    "CHIEIMPIMIL": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "beHit": {
+      "hitBloodEffect": "",
+      "ignoreMinHitVY": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 2.0,
+      "dieForceDisappearTime": 8.0,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Slime",
+      "weight": 60.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 200.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "enableCrashDamage": false,
+    "height": 0.5,
+    "mass": 20.0,
+    "modelHeight": 0.4,
+    "scale": 1.25,
+    "viewSize": 0.75,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "initialPoses": {
+    "Default": {},
+    "Defend": {
+      "initialPoseID": 999,
+      "initialPoseParams": {
+        "intParams": {
+          "LevelType": "1"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 301
+    }
+  ],
+  "model": {
+    "attachEffect": "Eff_Monster_Cicin_Water_Born",
+    "bornEffect": "",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "monsterSizeType": "SlimeType",
+    "moveOnWater": true,
+    "raycasts": [
+      {
+        "raycastLength": 10.0,
+        "raycastType": "DownToGroundAndWaterOnlyInAir",
+        "startPoint": ""
+      }
+    ],
+    "velocityForce": {
+      "excludeForces": [
+        "WindZoneType",
+        "AirflowType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "OGKECGMENMN": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [
+              "Audio_Cicin_Water_Born"
+            ]
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 1.2,
+          "animatorStates": {
+            "Standby": []
+          },
+          "autoSteer": true,
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 1.2,
+          "animatorStates": {
+            "Walk": [],
+            "Run": []
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Cicin_Water_Die"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "NormalAtk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "NormalAtk": [
+              "Monster_MvM_Cicin_Water_NormalAtk",
+              "Activity_V4_7_MvM_CommonThreat"
+            ]
+          },
+          "enableCCD": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

@@ -1,0 +1,887 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Eremite_Universal_Alert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "TribalWarrior_ReturnToBorn",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_TribalWarrior_FreePoseManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_SteerManager_AC",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WeaponVisibilityManager",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_AttackDetect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack_1",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack_2",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack_3",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_AC_CommandThreat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Activity_V5_7_AC_CommonDieEff",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_BisonsaurusMassManager_AC",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "command": {
+      "enable": true,
+      "PFIPJNDKFMG": true
+    },
+    "defendArea": {
+      "defendRange": 1000.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01"
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ]
+    },
+    "order": {
+      "commandSetting": {
+        "acceptCommandIDs": [
+          55106
+        ]
+      }
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 1000.0,
+          "viewPanoramic": true,
+          "viewRange": 1000.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        }
+      }
+    },
+    "skillGCD": 6.0,
+    "skills": {
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 7.0,
+          "pose": [
+            1
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "WhrilAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "WhrilAttack"
+        ],
+        "triggerCDOnStart": true,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "target": {
+      "defaultTargetPrioritys": [
+        "COMMAND",
+        "THREAT",
+        "AWAKE_TARGET"
+      ]
+    },
+    "threat": {
+      "abilityGlobalValueScoreSystem": {
+        "caredGlobalValueName": "_MONSTER_TAUNTLEVEL_AC",
+        "compareOperation": "Greater",
+        "enable": true,
+        "max": 20.0,
+        "weight": 6
+      },
+      "auxScoreChangeTargetCD": 0.5,
+      "clearThreatEdgeDistance": 1000.0,
+      "clearThreatTargetDistance": 1000.0,
+      "clearThreatTimerByDistance": 20.0,
+      "clearThreatTimerByTargetOutOfZone": 2.5,
+      "feelThreatGrow": 1000.0,
+      "resistTauntLevel": "Monster_TauntLevel_4",
+      "targetDistanceScoreSystem": {
+        "enable": true,
+        "max": 90.0,
+        "value": 90.0,
+        "weight": 300
+      },
+      "threatBroadcastRange": 0.0,
+      "threatDecreaseSpeed": 5.0,
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 1.25
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        }
+      ],
+      "viewThreatGrow": 1000.0,
+      "GKGMHKOCHJL": true,
+      "BCBKALJAIGL": "",
+      "LBGJHDFEEKE": {
+        "enable": true,
+        "max": 180.0,
+        "value": 180.0,
+        "weight": 1
+      }
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "NMOFDCOJNPG",
+        "condition": {
+          "pose": [
+            1001
+          ]
+        },
+        "enable": true
+      },
+      {
+        "$type": "DEBBAECGHNG",
+        "condition": {
+          "pose": [
+            1001
+          ]
+        },
+        "enable": true
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "COGIPAALLPM": 2.5,
+          "NFMJLCDMOEO": 4.0,
+          "KBGEGEDNLED": 6.0,
+          "EPBJILKKBMM": 1000.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "combat": {
+    "animEvents": {
+      "WhrilAttack_1": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.4,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 50.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack1",
+          "attenuationTag": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack1",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffsetCorrect": {
+                "x": 0.0,
+                "y": -48.713,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": -2.42,
+              "y": 2.121,
+              "z": 1.09
+            }
+          },
+          "size": {
+            "x": 4.97,
+            "y": 5.4,
+            "z": 2.35
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "WhrilAttack_1_Ground": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Range",
+            "damagePercentage": 0.4,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 75.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack1",
+          "attenuationTag": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack1",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.2,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "canBeModifiedBy": "OriginOwner",
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "alongGround": true,
+            "attachPointName": "WhrilAttack1",
+            "offset": {
+              "x": 0.0,
+              "y": -0.5,
+              "z": 0.0
+            },
+            "onGround": true,
+            "useRotation": true
+          },
+          "height": 2.3,
+          "radius": 2.25,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "WhrilAttack_2": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.4,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 50.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack2",
+          "attenuationTag": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack2",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffsetCorrect": {
+                "x": 0.0,
+                "y": -25.31,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": -1.143,
+              "y": 2.11,
+              "z": 0.709
+            }
+          },
+          "size": {
+            "x": 2.24,
+            "y": 5.33,
+            "z": 5.95
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "WhrilAttack_2_Ground": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Range",
+            "damagePercentage": 0.4,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 75.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack2",
+          "attenuationTag": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack2",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.2,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "canBeModifiedBy": "OriginOwner",
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "alongGround": true,
+            "attachPointName": "WhrilAttack2",
+            "offset": {
+              "x": 0.0,
+              "y": -0.5,
+              "z": 0.0
+            },
+            "onGround": true,
+            "useRotation": true
+          },
+          "height": 2.3,
+          "radius": 2.25,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "WhrilAttack_3": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.6,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 50.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack3",
+          "attenuationTag": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack3",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 900.0,
+              "hitImpulseY": 200.0,
+              "hitLevel": "Heavy"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffsetCorrect": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": -3.54,
+              "y": 1.96,
+              "z": 0.0
+            }
+          },
+          "size": {
+            "x": 6.74,
+            "y": 5.23,
+            "z": 2.07
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "WhrilAttack_3_Ground": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Range",
+            "damagePercentage": 0.6,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Electric",
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack3",
+          "attenuationTag": "Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack3",
+          "cameraShake": {
+            "shakeDistance": 30.0,
+            "shakeRange": 0.2,
+            "shakeTime": 0.1,
+            "CPJLIDMLMCA": ""
+          },
+          "canBeModifiedBy": "OriginOwner",
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 900.0,
+              "hitImpulseY": 200.0,
+              "hitLevel": "Heavy"
+            },
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornByAttachPoint",
+            "alongGround": true,
+            "attachPointName": "WhrilAttack3",
+            "offset": {
+              "x": 0.0,
+              "y": -0.5,
+              "z": 0.0
+            },
+            "onGround": true,
+            "useRotation": true
+          },
+          "height": 2.6,
+          "radius": 4.1,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Other",
+      "weight": 100.0,
+      "EALDBOKNKGK": false
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.1,
+    "mass": 10.0,
+    "modelHeight": 2.6,
+    "useGrassDisplacement": true,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true,
+    "NJEOOCGOCHI": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR",
+      "equip02": "WeaponL"
+    },
+    "sheathPoint": ""
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby",
+      "NormalMove/WalkForward",
+      "NormalMove/WalkBack",
+      "NormalMove/WalkRight",
+      "NormalMove/WalkLeft",
+      "NormalMove/Run",
+      "Turn/TurnLeft",
+      "Turn/TurnRight"
+    ],
+    "maxYawDegree": 90.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseParams": {
+        "intParams": {
+          "FreePoseMark": "1001"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 1
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 201
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "Eff_Monster_Common_Born",
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "BossStand_Idle": [],
+            "Rest_Idle": [],
+            "Practice_Idle": [],
+            "Tutor_Idle": [],
+            "Train_Idle": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalBorn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "canDoSkill": true,
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_WalkForward"
+            ],
+            "WalkBack": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_WalkBack"
+            ],
+            "WalkRight": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_WalkL"
+            ],
+            "WalkLeft": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_WalkL"
+            ],
+            "Run": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_Run"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnLeft": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_WalkL"
+            ],
+            "TurnRight": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_WalkL"
+            ]
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_Hit_H"
+            ]
+          },
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": []
+          },
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirDie"
+            }
+          ]
+        },
+        "BeHitThrowToStandby": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "HitThrowToGround": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_HitThrowGround",
+              "Audio_monster_natlan_tribalWarrior_Male_powermaul_flamingo_HitThrow_vo"
+            ]
+          },
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill",
+            "BeHit"
+          ],
+          "setAnimatorBoolean": [
+            {
+              "name": "AirDie",
+              "normalizeEnd": 0.4
+            }
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die1": [
+              "Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_Die_AC",
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_Die"
+            ],
+            "Die2": [
+              "Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_Die_AC",
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_Die"
+            ],
+            "SwimDie_BS": [],
+            "SwimDie": [
+              "Monster_Human_SwimDie"
+            ],
+            "SwimDie_AS": []
+          },
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Die_RagDoll": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "AirDie": [
+              "Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_AirDie_AC",
+              "Monster_Tribalwarrior_Male_Standard_Powermaul_Bisonsaurus_AirDie_HideWeapon"
+            ]
+          },
+          "enableRagDoll": true,
+          "massRatio": 24.0
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Alert": [
+              "Monster_Eremite_Clear_FreePoseMark",
+              "Monster_Undead01_Warning",
+              "Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_Alert",
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_Alert",
+              "Audio_monster_natlan_tribalWarrior_Male_powermaul_flamingo_alert_01_vo"
+            ]
+          },
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "SheathWeapon": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "SheathWeapon": [
+              "Audio_Monster_Tribalwarrior_Male_Standard_Powermaul_Drillhead_SheathWeapon"
+            ]
+          },
+          "massRatio": 24.0,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "WhrilAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "WhrilAttack": [
+              "Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_WhrilAttack",
+              "Audio_Monster_Tribalwarrior_Male_Strong_Powermaul_Bisonsaurus_01_WhrilAttack",
+              "Activity_V5_7_AC_CommandThreat"
+            ]
+          },
+          "canSteer": true,
+          "handleAnimatorStateImmediately": true,
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "uiSetting": {
+    "PJLCIEODCAL": {
+      "AKLEJLJPANB": {
+        "JIKKGAPCAEP": {
+          "HFGOBNOLNEA": 999.0
+        }
+      },
+      "ANCCCDKAAPM": {
+        "iconPath": "",
+        "prefabName": "InLevelAutoChessPage_HPBarBoard",
+        "type": "AutoChessUnit"
+      },
+      "CDAPOPIENKN": {
+        "attachPointName": "BillboardAttach",
+        "localOffset": {
+          "x": -0.05
+        },
+        "GOILNPFPMPG": true,
+        "DPLNEIKCOPH": {
+          "y": 0.25
+        }
+      }
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

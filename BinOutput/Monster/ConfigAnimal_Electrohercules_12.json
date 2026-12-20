@@ -1,0 +1,1372 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_Properties_06",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_BattleStateHandler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_PositionLogicHandler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_PlayAlert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_06_ChangeCameraTarget",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_AttackLandedHandler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_Enemy_RangedAttack01_Chasing",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_TryBreakRangedAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_RangeAttack02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_RangeAttack03",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_Blink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_EndureState",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_GetUpHandler",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Animal_Electrohercules_StageController_Level05",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "neurons": {
+      "DefaultSetting": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 25.0,
+          "viewPanoramic": true,
+          "viewRange": 25.0
+        }
+      }
+    },
+    "skillGCD": 1.75,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 17.5
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 4.5
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 3.0
+      }
+    ],
+    "skills": {
+      "1011": {
+        "castCondition": {
+          "pickRangeMax": 2.0,
+          "pose": [
+            101,
+            111
+          ],
+          "skillAnchorRangeMax": 9.5
+        },
+        "cd": 3.5,
+        "cdUpperRange": 1.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.5,
+        "initialCDUpperRange": 0.5,
+        "name": "MeleeAttack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAttack01_BS",
+          "MeleeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1012": {
+        "castCondition": {
+          "pickRangeMax": 2.5,
+          "pose": [
+            121
+          ]
+        },
+        "cd": 3.5,
+        "cdUpperRange": 1.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "MeleeAttack01R",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAttack01_BS",
+          "MeleeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1016": {
+        "castCondition": {
+          "pickRangeMax": 3.0,
+          "pose": [
+            101,
+            111
+          ],
+          "skillAnchorRangeMax": 9.5
+        },
+        "cd": 3.5,
+        "cdUpperRange": 1.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 1.0,
+        "initialCDUpperRange": 0.5,
+        "name": "MeleeAttack02",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAttack01_BS",
+          "MeleeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1017": {
+        "castCondition": {
+          "pickRangeMax": 3.5,
+          "pose": [
+            121
+          ]
+        },
+        "cd": 3.5,
+        "cdUpperRange": 1.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "MeleeAttack02R",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAttack01_BS",
+          "MeleeAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1041": {
+        "castCondition": {
+          "pickRangeMax": 2.1,
+          "pose": [
+            101,
+            111,
+            121
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.5,
+        "initialCDUpperRange": 0.5,
+        "name": "QuakeAttack",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "QuakeAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1042": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 1.75,
+          "pose": [
+            221
+          ]
+        },
+        "cd": 3.5,
+        "cdUpperRange": 1.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 3.5,
+        "initialCDUpperRange": 1.5,
+        "name": "QuakeAttack",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "QuakeAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1046": {
+        "castCondition": {
+          "pickRangeMax": 2.1,
+          "pose": [
+            101,
+            111,
+            121
+          ]
+        },
+        "cd": 3.5,
+        "cdUpperRange": 1.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 0.5,
+        "initialCDUpperRange": 1.0,
+        "name": "QuakeAttack",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "QuakeAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1047": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 1.75,
+          "pose": [
+            221
+          ]
+        },
+        "cd": 3.5,
+        "cdUpperRange": 1.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 3.5,
+        "initialCDUpperRange": 1.5,
+        "name": "QuakeAttack",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "QuakeAttack"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1021": {
+        "castCondition": {
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.0,
+          "pose": [
+            101,
+            111,
+            121
+          ]
+        },
+        "cd": 12.5,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "initialCDUpperRange": 2.5,
+        "name": "RangedAttack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangedAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1022": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 7.5,
+        "initialCDUpperRange": 2.5,
+        "name": "RangedAttack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangedAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1051": {
+        "castCondition": {
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.5,
+          "pose": [
+            101,
+            111,
+            121
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.0,
+        "initialCDUpperRange": 2.5,
+        "name": "RangeAttack02_01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangeAttack02_01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1052": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 2.5,
+        "cdUpperRange": 1.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "RangeAttack02_01",
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "stateIDs": [
+          "RangeAttack02_01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1056": {
+        "castCondition": {
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.5,
+          "pose": [
+            101,
+            111,
+            121
+          ]
+        },
+        "cd": 3.5,
+        "cdUpperRange": 1.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 5.0,
+        "initialCDUpperRange": 2.5,
+        "name": "RangeAttack02_01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangeAttack02_01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1057": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 2.0,
+        "name": "RangeAttack02_02",
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "stateIDs": [
+          "RangeAttack02_02"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1061": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "initialCDUpperRange": 2.5,
+        "name": "RangeAttack03",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "stateIDs": [
+          "RangeAttack03"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1066": {
+        "castCondition": {
+          "needReInitCD": true,
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.0,
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 10.0,
+        "initialCDUpperRange": 2.5,
+        "name": "RangeAttack03",
+        "priority": 4,
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "stateIDs": [
+          "RangeAttack03"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1071": {
+        "castCondition": {
+          "pickRangeMax": 1.0,
+          "pose": [
+            101,
+            111
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 7.5,
+        "initialCDUpperRange": 2.5,
+        "name": "JumpBack",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "JumpBack"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "1076": {
+        "castCondition": {
+          "pickRangeMax": 1.0,
+          "pose": [
+            101,
+            111
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 7.5,
+        "initialCDUpperRange": 2.5,
+        "name": "JumpBack",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "JumpBack"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "1081": {
+        "castCondition": {
+          "pose": [
+            201,
+            211,
+            221
+          ]
+        },
+        "cd": 9999.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "EnterAIPhase02",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "EnterAIPhase02"
+        ],
+        "triggerCDOnFail": false,
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "1091": {
+        "castCondition": {
+          "pose": [
+            101,
+            111,
+            121
+          ]
+        },
+        "cd": 27.5,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "EnterHeavyState",
+        "priority": 2,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "EnterHeavyState"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "1031": {
+        "castCondition": {
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.5,
+          "pose": [
+            101,
+            111
+          ]
+        },
+        "cd": 17.5,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 10.0,
+        "initialCDUpperRange": 5.0,
+        "name": "Taunt01",
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "stateIDs": [
+          "Taunt01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "1036": {
+        "castCondition": {
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 1.5,
+          "pose": [
+            101,
+            111
+          ]
+        },
+        "cd": 17.5,
+        "cdUpperRange": 2.5,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "initialCD": 10.0,
+        "initialCDUpperRange": 5.0,
+        "name": "Taunt02",
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "stateIDs": [
+          "Taunt02"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "skillSetting": {
+      "skillEliteSet": {
+        "1": [
+          1011,
+          1012,
+          1041,
+          1021,
+          1051,
+          1071
+        ],
+        "2": [
+          1016,
+          1017,
+          1046,
+          1021,
+          1056,
+          1076,
+          1091
+        ],
+        "3": [
+          1042,
+          1022,
+          1052,
+          1061,
+          1081
+        ],
+        "4": [
+          1047,
+          1022,
+          1057,
+          1066,
+          1081
+        ]
+      },
+      "LCNIDPHIFBD": ""
+    },
+    "threat": {
+      "clearThreatTimerByDistance": 1.0,
+      "threatDecreaseSpeed": 500.0,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            101,
+            111,
+            121
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IBCLCBDIGII": 0.5,
+          "FJDNEABMNFO": 0.95,
+          "DFJJKDMDHOD": 2.45,
+          "PCMNLPPMJFM": 4.0,
+          "EMDBACOAIKN": 10.0,
+          "FPBAIMCIJCD": false,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "BOHCPIJMFPE": 0.0,
+            "DJEMKGCFLEC": 0.0,
+            "FJIFKBCBDEL": 0.0
+          }
+        },
+        "MIGMAAGAGIL": {
+          "111": {
+            "IBCLCBDIGII": 0.5,
+            "FJDNEABMNFO": 1.95,
+            "DFJJKDMDHOD": 2.95,
+            "PCMNLPPMJFM": 4.0,
+            "EMDBACOAIKN": 10.0,
+            "FPBAIMCIJCD": false,
+            "NJICLOPJHIC": "",
+            "JLMMIPMEBLF": "1111",
+            "LGKAIGNPPGA": "1111",
+            "IDBILINNDNH": {
+              "BOHCPIJMFPE": 0.0,
+              "DJEMKGCFLEC": 0.0,
+              "FJIFKBCBDEL": 0.0
+            }
+          },
+          "121": {
+            "FJDNEABMNFO": 0.0,
+            "IBCLCBDIGII": 0.5,
+            "DFJJKDMDHOD": 2.45,
+            "PCMNLPPMJFM": 4.0,
+            "EMDBACOAIKN": 10.0,
+            "FPBAIMCIJCD": false,
+            "NJICLOPJHIC": "",
+            "JLMMIPMEBLF": "1111",
+            "LGKAIGNPPGA": "1111",
+            "IDBILINNDNH": {
+              "BOHCPIJMFPE": 0.0,
+              "DJEMKGCFLEC": 0.0,
+              "FJIFKBCBDEL": 0.0,
+              "GONDONJNPID": 0.0
+            }
+          }
+        }
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101,
+            121
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "KBGEGEDNLED": 0.0,
+          "HFFPNGLFAHB": 1,
+          "IDHILJJBJMC": 1.0,
+          "COGIPAALLPM": 1.45,
+          "NFMJLCDMOEO": 1.45,
+          "EPBJILKKBMM": 50.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "animal": {
+    "tickAbilityElement": false
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_animal_electrohercules_walk_Loop"
+          },
+          "currentStateName": "WalkBack"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_animal_electrohercules_walk_Loop"
+          },
+          "currentStateName": "WalkForward"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_animal_electrohercules_walk_Loop"
+          },
+          "currentStateName": "WalkBack"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_animal_electrohercules_walk_Loop"
+          },
+          "currentStateName": "WalkForward"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "combat": {
+    "animEvents": {
+      "MeleeAtk01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 0.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Electrohercules_MeleeAttack01",
+          "attenuationGroup": "default",
+          "attenuationTag": ""
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": -0.5,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 180.0,
+          "height": 3.0,
+          "radius": 3.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "QuakeAtk01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 0.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Electrohercules_QuakeAttack",
+          "attenuationGroup": "default",
+          "attenuationTag": ""
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": -0.5,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 180.0,
+          "height": 1.0,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "QuakeAtk_EnterExtraState": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 0.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": ""
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": -0.5,
+              "z": 0.0
+            }
+          },
+          "fanAngle": 180.0,
+          "height": 1.0,
+          "radius": 1.5,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": "",
+      "muteAllHit": true,
+      "muteAllHitText": true
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Animal_Lv2"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 2.6,
+      "dieForceDisappearTime": 2.0
+    },
+    "property": {
+      "endureType": "Monster_Minion",
+      "isInvincible": true,
+      "weight": 101.0
+    }
+  },
+  "common": {
+    "canTriggerElementReactionText": false,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 1.0,
+    "mass": 9999999.0,
+    "scale": 1.5,
+    "useGrassDisplacement": true,
+    "AOKPAJABCKP": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1,
+      "initialPoseParams": {
+        "intParams": {
+          "ActionState": "0"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 1
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 1011
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 1012
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 1013
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 1014
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 1015
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 1016
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 1017
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 1018
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "ForwardBackward",
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnEnter": [
+            "IsCharging"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [],
+            "WalkBack": []
+          },
+          "canDoSkill": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Animal_Electrohercules_01_Hit_L"
+            ],
+            "Hit_H": [
+              "Audio_Animal_Electrohercules_01_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "GetUp": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "GetUp": [
+              "Animal_Electrohercules_GetUp",
+              "Audio_Animal_Electrohercules_01_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [],
+            "HitThrowDrop": [],
+            "HitThrowToGround": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Animal_Electrohercules_01_Die"
+            ]
+          }
+        },
+        "Warning": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Audio_Animal_Electrohercules_01_Alert"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MeleeAttack01_01_BS": [
+              "Animal_Electrohercules_01_JumpForward_Charging",
+              "Animal_Electrohercules_04_MeleeAttack01_BS"
+            ],
+            "MeleeAttack01_01_BSLoop": [],
+            "MeleeAttack01_02_BS": [
+              "Animal_Electrohercules_01_JumpForward_Charging",
+              "Animal_Electrohercules_04_MeleeAttack01_BS"
+            ],
+            "MeleeAttack01_02_BSLoop": [],
+            "MeleeAttack01_03_BS": [
+              "Animal_Electrohercules_01_JumpForward_Charging",
+              "Animal_Electrohercules_04_MeleeAttack01_BS"
+            ],
+            "MeleeAttack01_03_BSLoop": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MeleeAttack01_01": [
+              "Animal_Electrohercules_01_JumpForward",
+              "Audio_Animal_Electrohercules_01_JumpForward"
+            ],
+            "MeleeAttack01_01_AS": [],
+            "MeleeAttack01_02": [
+              "Animal_Electrohercules_01_JumpForward",
+              "Audio_Animal_Electrohercules_01_JumpForward"
+            ],
+            "MeleeAttack01_02_AS": [],
+            "MeleeAttack01_03": [
+              "Animal_Electrohercules_01_JumpForward",
+              "Audio_Animal_Electrohercules_01_JumpForward"
+            ],
+            "MeleeAttack01_03_AS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "QuakeAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "QuakeAttack_01_BS": [
+              "Animal_Electrohercules_04_QuakeAttack_Alert"
+            ],
+            "QuakeAttack_01_AS": [
+              "Animal_Electrohercules_04_QuakeAttack"
+            ],
+            "QuakeAttack_02_BS": [],
+            "QuakeAttack_02_AS": [
+              "Animal_Electrohercules_04_QuakeAttack"
+            ],
+            "QuakeAttack_03_BS": [],
+            "QuakeAttack_03_AS": [
+              "Animal_Electrohercules_04_QuakeAttack"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangedAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangedAttack01_BS": [
+              "Animal_Electrohercules_01_RangedAttack01"
+            ],
+            "RangedAttack01_Loop": [],
+            "RangedAttack01_AS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAttack02_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack02_01_BS": [
+              "Animal_Electrohercules_RangeAttack02_BS_Big"
+            ],
+            "RangeAttack02_01_Loop": [
+              "Animal_Electrohercules_RangeAttack02_Loop"
+            ],
+            "RangeAttack02_01_AS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAttack02_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack02_02_BS01": [
+              "Animal_Electrohercules_RangeAttack02_BS_Big"
+            ],
+            "RangeAttack02_02_Loop01": [
+              "Animal_Electrohercules_RangeAttack02_Loop"
+            ],
+            "RangeAttack02_02_AS01": [],
+            "RangeAttack02_02_BS02": [
+              "Animal_Electrohercules_RangeAttack02_BS_Big"
+            ],
+            "RangeAttack02_02_Loop02": [
+              "Animal_Electrohercules_RangeAttack02_Loop"
+            ],
+            "RangeAttack02_02_AS02": [],
+            "RangeAttack02_02_BS03": [
+              "Animal_Electrohercules_RangeAttack02_BS_Big"
+            ],
+            "RangeAttack02_02_Loop03": [
+              "Animal_Electrohercules_RangeAttack02_Loop"
+            ],
+            "RangeAttack02_02_AS03": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAttack03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RangeAttack03_BS": [
+              "Animal_Electrohercules_RangeAttack03_BS"
+            ],
+            "RangeAttack03_Loop": [],
+            "RangeAttack03_AS": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "JumpBack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "JumpBack01": [
+              "Audio_Animal_Electrohercules_01_Jump"
+            ],
+            "JumpBack02": [
+              "Audio_Animal_Electrohercules_01_Jump"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "CriticalTrigger"
+          ]
+        },
+        "EnterHeavyState": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "EnterHeavyState": [
+              "Animal_Electrohercules_Endure",
+              "Audio_Animal_Electrohercules_01_HeavyState_Enter_Large"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "EnterAIPhase02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "EnterAIPhase02": [
+              "Animal_Electrohercules_EnterAIPhase02",
+              "Audio_Animal_Electrohercules_01_HeavyState_Enter_Large"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Recoil": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Recoil": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "CriticalTrigger"
+          ]
+        },
+        "Taunt01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Taunt01": [
+              "Audio_Animal_Electrohercules_01_Alert"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Taunt02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Taunt02": [
+              "Audio_Animal_Electrohercules_01_Taunt"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

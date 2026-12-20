@@ -1,0 +1,1122 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_Initialize",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_Climate_Detect",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_Alert",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_CounterStrike",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_Shield",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_Blink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_BlinkAS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_BlinkAtk",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_BlinkAtkAS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_SteerControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_Transform",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_MeleeAtk01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_MeleeAtk01_Bullet",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_MeleeAtk02_Hor",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_MeleeAtk02_Ver",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_RangeAtk01",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_RangeAtk01_Repeat",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_RangeAtk02",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_RangeAtk03",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_RangeAtk03AS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_WrapAtk",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "LaSignora_CocoonBaneChisel",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {},
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01",
+      "useNavMesh": false
+    },
+    "network": {
+      "resetHpOnSpawn": false,
+      "syncSkill": true
+    },
+    "profiling": {
+      "lodStrategy": "Best"
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "enableVision": false,
+          "feelRange": 20.0
+        }
+      }
+    },
+    "skillGCD": 3.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 320,
+        "skillGroupCDTime": 20.0
+      }
+    ],
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pose": [
+            100
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 20.0,
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "cd": 10.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "MeleeAtk01",
+        "priority": 4,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAtk01"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "241": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 25.0,
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "MeleeAtk02",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAtk02"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "251": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 5.0,
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "cd": 5.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "MeleeAtk03",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAtk03"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 7.5,
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "cd": 2.0,
+        "cdUpperRange": 3.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "RangeAtk01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangeAtk01BS",
+          "RangeAtk01L",
+          "RangeAtk01R",
+          "RangeAtk01AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "311": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 15.0,
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "cd": 15.0,
+        "cdUpperRange": 15.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 10.0,
+        "initialCDUpperRange": 10.0,
+        "name": "RangeAtk02",
+        "priority": 3,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "RangeAtk02"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "321": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 99.0,
+          "pose": [
+            101,
+            111,
+            121,
+            131
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 20.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 20.0,
+        "initialCDUpperRange": 10.0,
+        "name": "RangeAtk03",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 320,
+        "stateIDs": [
+          "RangeAtk03",
+          "RangeAtk03AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "322": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 99.0,
+          "pose": [
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "RangeAtk03",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 320,
+        "stateIDs": [
+          "RangeAtk03",
+          "RangeAtk03AS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "needReInitCD": true,
+          "pickRangeMax": 99.0,
+          "pose": [
+            131,
+            231,
+            331
+          ]
+        },
+        "cd": 30.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "initialCDUpperRange": 5.0,
+        "name": "WrapAtk",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "WrapAtk"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 99.0,
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 20.0,
+        "initialCDUpperRange": 10.0,
+        "name": "Blink",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "BlinkBS",
+          "Blink",
+          "BlinkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "502": {
+        "castCondition": {
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ],
+          "skillAnchorRangeMin": 15.5
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "Blink",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "BlinkBS",
+          "Blink",
+          "BlinkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "511": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "pickRangeMax": 99.0,
+          "pickRangeMin": 10.0,
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 10.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 10.0,
+        "initialCDUpperRange": 20.0,
+        "name": "BlinkAtk",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "BlinkBS",
+          "BlinkAtk",
+          "BlinkAtkAS"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "601": {
+        "castCondition": {
+          "maxTargetAngleY": 60.0,
+          "needReInitCD": true,
+          "pickRangeMax": 99.0,
+          "pose": [
+            301,
+            311,
+            321,
+            331
+          ]
+        },
+        "cd": 7.0,
+        "cdUpperRange": 8.0,
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 10.0,
+        "name": "CocoonBaneChisel",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "CocoonBaneChisel"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "resistTauntLevel": "Monster_TauntLevel_5",
+      "PCFOPJDNJFA": true,
+      "BCBKALJAIGL": ""
+    },
+    "ui": {
+      "hasDirectionIndicator": false,
+      "OBENIEKONGJ": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            101,
+            111,
+            121,
+            131,
+            201,
+            211,
+            221,
+            231
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "EMDBACOAIKN": 0.0,
+          "FJDNEABMNFO": 0.0,
+          "PCMNLPPMJFM": 0.0,
+          "MMFADHADHIO": 5.0,
+          "DFJJKDMDHOD": 50.0,
+          "IBCLCBDIGII": 999.0,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "BOHCPIJMFPE": 0.0,
+            "GONDONJNPID": 0.0,
+            "LGIABIEKBOH": 0.0
+          }
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true
+      }
+    ]
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offsetType": "Character",
+    "radiusOffset": 0.35,
+    "showDistance": 0.0,
+    "showHPBar": true,
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "LaSignora_MeleeAtk03": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Ice",
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "LaSignora_Climate_Cold_High",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDistance": 7.0,
+            "shakeRange": 0.75,
+            "shakeTime": 0.3,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.8,
+              "y": 0.0,
+              "z": -0.1
+            }
+          },
+          "height": 1.0,
+          "radius": 5.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "LaSignora_RangeAtk03": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.25,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Ice",
+            "enBreak": 100.0,
+            "strikeType": "Default",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "LaSignora_Climate_Cold_High",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTimeScale": 0.01,
+            "hitImpulseType": "LV2",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 1.0,
+          "radius": 5.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Boss_Lv5"
+    },
+    "die": {
+      "dieDisappearEffect": "",
+      "dieEndTime": 4.0,
+      "dieForceDisappearTime": 6.0,
+      "fallWhenAirDie": false,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Boss_Humanoid",
+      "weight": 150.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "disableTickDistance": 10000.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 1.855,
+    "mass": 100000000.0,
+    "muteElementStickUI": true,
+    "ALNEIFEIBAK": true,
+    "CEGGKBLICCM": true
+  },
+  "dither": {
+    "normalBetweenCamera": {}
+  },
+  "globalValue": {
+    "serverGlobalValues": [
+      "SGV_DungeonDifficulty"
+    ]
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle",
+      "NormalMove/WalkL",
+      "NormalMove/WalkR"
+    ],
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {}
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 257,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 241
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 251
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 311
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 262,
+      "keyID": 321
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 263,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 264,
+      "keyID": 501
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 265,
+      "keyID": 511
+    }
+  ],
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "facingMove": "LeftRight",
+    "positionModifyState": "Walk",
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatType",
+        "RetreatAirType",
+        "WindZoneType",
+        "AirflowType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "Born": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Born": []
+          },
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkL": [
+              "Audio_LaSignora_Walk"
+            ],
+            "WalkR": [
+              "Audio_LaSignora_Walk"
+            ],
+            "WalkLToR": [
+              "Audio_LaSignora_WalkTo"
+            ],
+            "WalkRToL": [
+              "Audio_LaSignora_WalkTo"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_LaSignora_Die"
+            ]
+          }
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Alert": [
+              "Monster_LaSignora_Alert",
+              "Audio_LaSignora_alert"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAtk01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "MeleeAtk01": [
+              "Monster_LaSignora_MeleeAtk01",
+              "Audio_LaSignora_MeleeAtk01"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAtk02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "MeleeAtk02": [
+              "Monster_LaSignora_MeleeAtk02",
+              "Audio_LaSignora_MeleeAtk02"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAtk03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "MeleeAtk03": [
+              "Monster_LaSignora_MeleeAtk03",
+              "Audio_LaSignora_MeleeAtk03"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAtk01BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAtk01BS": [
+              "Audio_LaSignora_RangeAtk01BS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAtk01L": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAtk01L": [
+              "Monster_LaSignora_RangeAtk01L",
+              "Audio_LaSignora_RangeAtk01"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAtk01R": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAtk01R": [
+              "Monster_LaSignora_RangeAtk01R",
+              "Audio_LaSignora_RangeAtk01"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAtk01AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAtk01AS": [
+              "Audio_LaSignora_RangeAtk01AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAtk02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAtk02": [
+              "Monster_LaSignora_RangeAtk02",
+              "Audio_LaSignora_RangeAtk02"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAtk03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAtk03": [
+              "Monster_LaSignora_RangeAtk03",
+              "Audio_LaSignora_RangeAtk03"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RangeAtk03AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RangeAtk03AS": [
+              "Monster_LaSignora_RangeAtk03AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WrapAtk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "WrapAtk": [
+              "Monster_LaSignora_WrapAtk",
+              "Audio_LaSignora_wrapAtk"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BlinkBS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "BlinkBS": [
+              "Monster_LaSignora_BlinkBS",
+              "Audio_LaSignora_BlinkBS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "Blink": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "Blink": [
+              "Monster_LaSignora_Blink"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BlinkAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "BlinkAS": [
+              "Monster_LaSignora_BlinkAS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BlinkAtk": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "BlinkAtk": [
+              "Monster_LaSignora_BlinkAtk",
+              "Audio_LaSignora_RangeAtk03"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "BlinkAtkAS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "BlinkAtkAS": [
+              "Monster_LaSignora_BlinkAtkAS"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "ShieldBroken": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "ShieldBroken": [
+              "Monster_LaSignora_ShieldBroken",
+              "Audio_LaSignora_ShieldBroken"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "CocoonBaneChisel": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "CocoonBaneChisel": [
+              "Monster_LaSignora_CocoonBaneChisel"
+            ]
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

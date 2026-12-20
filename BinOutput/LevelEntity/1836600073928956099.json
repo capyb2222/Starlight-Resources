@@ -1,0 +1,16 @@
+{
+  "Level_Party_55_Dungeon": {
+    "teamAbilities": [
+      {
+        "abilityID": "ActivityAbility_Party_Team_LevelEntity",
+        "abilityName": "ActivityAbility_Party_Team_LevelEntity",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "Avatar_QuestAbility_ClearFollowPet02",
+        "abilityName": "Avatar_QuestAbility_ClearFollowPet02",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

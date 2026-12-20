@@ -1,0 +1,135 @@
+{
+  "entities": {
+    "1": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 194.5572,
+        "y": 24.3,
+        "z": 177.7569
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 10.0,
+        "length": 500.0,
+        "useHeight": true,
+        "width": 500.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    },
+    "2": {
+      "$type": "ConfigLocalTrigger",
+      "alias": "",
+      "gadgetId": 70010006,
+      "pos": {
+        "x": 41.4,
+        "y": 45.0,
+        "z": 41.17198
+      },
+      "shape": {
+        "$type": "ConfigShapeRect",
+        "centerType": "Center",
+        "height": 5.0,
+        "length": 60.0,
+        "useHeight": true,
+        "width": 40.0
+      },
+      "stringParam": "",
+      "triggerFlag": "DeadRegion",
+      "unlocked": true,
+      "JCKKEKFGEJP": {},
+      "JPHBBJNFGNN": {}
+    }
+  },
+  "points": {
+    "1": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "groupIds": [
+        220012003
+      ],
+      "pos": {
+        "x": -8.236732,
+        "y": 47.01625,
+        "z": 53.47644
+      },
+      "rot": {
+        "y": 90.0
+      },
+      "size": {
+        "x": 38.8,
+        "y": 5.0,
+        "z": 26.8
+      },
+      "unlocked": true
+    },
+    "2": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "groupIds": [
+        220012005
+      ],
+      "pos": {
+        "x": 72.32637,
+        "y": 39.48112,
+        "z": 113.8505
+      },
+      "rot": {
+        "y": 90.0
+      },
+      "size": {
+        "x": 13.0,
+        "y": 20.0,
+        "z": 30.0
+      },
+      "unlocked": true
+    },
+    "3": {
+      "$type": "DungeonWayPoint",
+      "alias": "",
+      "gadgetId": 70120003,
+      "groupIds": [
+        220012007
+      ],
+      "pos": {
+        "x": 178.6461,
+        "y": 50.51649,
+        "z": 287.3959
+      },
+      "rot": {
+        "y": 180.0
+      },
+      "size": {
+        "x": 49.2,
+        "y": 13.39,
+        "z": 47.21
+      },
+      "unlocked": true
+    },
+    "4": {
+      "$type": "DungeonQuitPoint",
+      "alias": "",
+      "gadgetId": 70120004,
+      "pos": {
+        "x": 191.5102,
+        "y": 59.16,
+        "z": 399.6543
+      },
+      "size": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 5.0
+      },
+      "unlocked": true
+    }
+  },
+  "EPMEPGDBHBN": {}
+}

@@ -1,0 +1,18 @@
+{
+  "Level_AlHaitham_Dungeon_Setting": {
+    "teamAbilities": [
+      {
+        "abilityID": "AlHaitham_Dungeon_element_control",
+        "abilityName": "AlHaitham_Dungeon_element_control",
+        "abilityOverride": ""
+      }
+    ],
+    "MKGCEFMPBMD": [
+      {
+        "abilityID": "GrapplingHookSkill_Ability",
+        "abilityName": "GrapplingHookSkill_Ability",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,1725 @@
+{
+  "abilities": [
+    {
+      "abilityID": "",
+      "abilityName": "Darkwraith_Fat_Rock_Steer",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Darkwraith_Fat_Rock_Distance_Calc",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Darkwraith_Fat_Rock_Rampage_Controller",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Darkwraith_Fat_Rock_HitShield",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Darkwraith_Fat_Rock_SwitchToShield",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Darkwraith_Fat_Rock_SwitchToDualWielding",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_ForlornVessel_BeHeal",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Darkwraith_Common_Crystallization_ForJSLY",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "",
+      "abilityName": "Monster_Darkwraith_Fat_Rock_Crystallization_ForJSLY",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "aiCombat": {
+      "combatRole": "FIGHTER"
+    },
+    "buddySetting": {
+      "buddyFeatureTagIDs": [
+        4013,
+        4014
+      ],
+      "enable": true
+    },
+    "defendArea": {
+      "defendRange": 50.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "almostReachedDistanceRun": 1.5,
+      "navMeshAgentName": "Undead01"
+    },
+    "neurons": {
+      "DefaultSetting": [
+        "HIT"
+      ],
+      "Crystallization": []
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 10.0,
+          "viewRange": 25.0
+        },
+        "Crystallization": {
+          "enableVision": false,
+          "feelRange": 0.0,
+          "hearAttractionRange": 0.0
+        }
+      },
+      "templates": {
+        "DefaultTemplate": {
+          "DefaultPoses": "DefaultSetting"
+        },
+        "Crystallization": {
+          "DefaultPoses": "DefaultSetting",
+          "9003": "Crystallization"
+        }
+      }
+    },
+    "skillGCD": 1.75,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 1,
+        "skillGroupCDTime": 11.0
+      },
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 21.0
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 13.0
+      }
+    ],
+    "skills": {
+      "101": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "faceTarget": true,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillQueryingTime": 3.0,
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "211": {
+        "castCondition": {
+          "pose": [
+            200
+          ]
+        },
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "ignoreGCD": true,
+        "name": "SwitchToDualWielding",
+        "priority": 1,
+        "publicCDGroup": "",
+        "stateIDs": [
+          "SwitchToDualWielding"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "212": {
+        "castCondition": {
+          "pose": [
+            200
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "SwitchToDualWielding",
+        "priority": 1,
+        "publicCDGroup": "",
+        "skillType": "Free",
+        "stateIDs": [
+          "SwitchToDualWielding"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "301": {
+        "castCondition": {
+          "maxTargetAngleXZ": 150.0,
+          "pickRangeMax": 4.75,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 13.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "NormalAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "stateIDs": [
+          "NormalAttack_01",
+          "NormalAttack_02",
+          "NormalAttack_03",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "302": {
+        "castCondition": {
+          "castRangeMax": 6.0,
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 6.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 13.0,
+        "combatSkillType": "MeleeAttack",
+        "enableSkillPrepare": true,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "NormalAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillPrepareGiveUp": true,
+        "skillPrepareTimeout": 4.0,
+        "stateIDs": [
+          "NormalAttack_01",
+          "NormalAttack_02",
+          "NormalAttack_03",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "401": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 22.0,
+        "cdUpperRange": 6.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 7.0,
+        "name": "WhirlAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "stateIDs": [
+          "WhirlAttack",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "402": {
+        "castCondition": {
+          "castRangeMax": 6.0,
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 6.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 22.0,
+        "cdUpperRange": 6.0,
+        "combatSkillType": "MeleeAttack",
+        "enableSkillPrepare": true,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 7.0,
+        "name": "WhirlAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "skillPrepareGiveUp": true,
+        "skillPrepareTimeout": 4.0,
+        "stateIDs": [
+          "WhirlAttack",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "501": {
+        "castCondition": {
+          "maxTargetAngleXZ": 90.0,
+          "pickRangeMax": 4.75,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 17.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "ShieldAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "stateIDs": [
+          "ShieldAttack_BS",
+          "ShieldAttack",
+          "ShieldAttack_AS",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "502": {
+        "castCondition": {
+          "castRangeMax": 6.0,
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 6.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 17.0,
+        "combatSkillType": "MeleeAttack",
+        "enableSkillPrepare": true,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "ShieldAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillGroupCDID": 3,
+        "skillPrepareGiveUp": true,
+        "skillPrepareTimeout": 4.0,
+        "stateIDs": [
+          "ShieldAttack_BS",
+          "ShieldAttack",
+          "ShieldAttack_AS",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "601": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            301
+          ]
+        },
+        "cd": 22.0,
+        "cdUpperRange": 6.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 7.0,
+        "name": "WhirlAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "stateIDs": [
+          "RageAtk_BS_Crystallization",
+          "WhirlAttack",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "602": {
+        "castCondition": {
+          "castRangeMax": 6.0,
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 6.0,
+          "pose": [
+            301
+          ]
+        },
+        "cd": 22.0,
+        "cdUpperRange": 6.0,
+        "combatSkillType": "MeleeAttack",
+        "enableSkillPrepare": true,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 7.0,
+        "name": "WhirlAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillGroupCDID": 2,
+        "skillPrepareGiveUp": true,
+        "skillPrepareTimeout": 4.0,
+        "stateIDs": [
+          "RageAtk_BS_Crystallization",
+          "WhirlAttack",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "611": {
+        "castCondition": {
+          "maxTargetAngleXZ": 150.0,
+          "pickRangeMax": 4.75,
+          "pose": [
+            301
+          ]
+        },
+        "cd": 13.0,
+        "combatSkillType": "MeleeAttack",
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "name": "NormalAttack",
+        "priority": 2,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "stateIDs": [
+          "RageAtk_BS_Crystallization",
+          "NormalAttack_01",
+          "NormalAttack_02",
+          "NormalAttack_03",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "612": {
+        "castCondition": {
+          "castRangeMax": 6.0,
+          "pickRangeMax": 15.0,
+          "pickRangeMin": 6.0,
+          "pose": [
+            301
+          ]
+        },
+        "cd": 13.0,
+        "combatSkillType": "MeleeAttack",
+        "enableSkillPrepare": true,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "11",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "NormalAttack",
+        "priority": 3,
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillPrepareGiveUp": true,
+        "skillPrepareTimeout": 4.0,
+        "stateIDs": [
+          "RageAtk_BS_Crystallization",
+          "NormalAttack_01",
+          "NormalAttack_02",
+          "NormalAttack_03",
+          "RageAttack",
+          "RageAttack01_BS",
+          "RageAttack01_Loop",
+          "RageAttack01_AS",
+          "RageAttack02",
+          "RageAttack_Exit",
+          "HitShield"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "9001": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 2.0,
+        "initialCDUpperRange": 5.0,
+        "name": "Personality_9001",
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality_9001"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "9002": {
+        "castCondition": {
+          "pose": [
+            1
+          ]
+        },
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "initialCD": 2.0,
+        "initialCDUpperRange": 5.0,
+        "name": "Personality_9002",
+        "publicCDGroup": "",
+        "skillGroupCDID": 1,
+        "skillType": "Free",
+        "stateIDs": [
+          "Personality_9002"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatByLostPath": true,
+      "clearThreatTimerByLostPath": 20.0,
+      "resistTauntLevel": "Monster_TauntLevel_2",
+      "viewAttenuation": [
+        {
+          "x": 10.0,
+          "y": 2.0
+        },
+        {
+          "x": 15.0,
+          "y": 0.8
+        },
+        {
+          "x": 20.0,
+          "y": 0.5
+        },
+        {
+          "x": 25.0,
+          "y": 0.3
+        },
+        {
+          "x": 30.0,
+          "y": 0.2
+        }
+      ],
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "OJJGOJOABHP",
+        "condition": {
+          "pose": [
+            101,
+            102,
+            100,
+            200,
+            201,
+            202
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "EGHMNHHBKDM": 0.3,
+          "CCGNFMPPDBE": 1.5,
+          "OKNBEFHOAPM": 5.0,
+          "GJEPBAFNBGL": 5.25,
+          "POJFPGGNMGE": 14.0,
+          "JONJMACAFLK": {
+            "AIDEGDIHBCG": 4.0,
+            "EKPAOGLBJIM": 80.0
+          },
+          "ILCCFMJALLD": {
+            "buddyScoring": {
+              "distFactor": -1.0,
+              "roleScores": [
+                0.0,
+                0.0,
+                2.0,
+                4.0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            101,
+            301
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "DFJJKDMDHOD": 5.0,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "BOHCPIJMFPE": 1.5,
+            "DJEMKGCFLEC": 1.5,
+            "FJIFKBCBDEL": 3.0
+          }
+        }
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101,
+            301
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "COGIPAALLPM": 4.5,
+          "IDHILJJBJMC": 5.0,
+          "KBGEGEDNLED": 6.0,
+          "NFMJLCDMOEO": 10.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM",
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "NJICLOPJHIC": "",
+          "PLAHINAJEOO": ""
+        }
+      },
+      {
+        "$type": "HDNJONKMEOL",
+        "condition": {
+          "pose": [
+            1
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IDHILJJBJMC": 1.0,
+          "GPPKOANMLLD": 4.0,
+          "ELKFELJHJNA": 6.0,
+          "LFPJHFGPPGF": 7.0,
+          "NBHNFHJIPPJ": 12.0,
+          "CGLJIIMPDOA": 13.0,
+          "NJICLOPJHIC": ""
+        }
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Darkwraith_Fat_Rock_01_rageAttack01_Loop"
+          },
+          "currentStateName": "RageAttack01_Loop",
+          "otherStateNames": [
+            "RageAttack01_Loop"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Darkwraith_Fat_Rock_01_rageAttack01_BS"
+          },
+          "currentStateName": "RageAttack01_BS",
+          "otherStateNames": [
+            "RageAttack01_SelfTrans",
+            "RageAttack02_Trans"
+          ],
+          "usage": "Except"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Darkwraith_Fat_Rock_01_rageAttack01_AS1"
+          },
+          "currentStateName": "RageAttack01_SelfTrans"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Darkwraith_Fat_Rock_01_rageAttack01_AS1"
+          },
+          "currentStateName": "RageAttack01_Trans"
+        },
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Darkwraith_Fat_Rock_01_rageAttack02"
+          },
+          "currentStateName": "RageAttack02_Trans"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Darkwraith_Fat_Rock_01_rageAttack01_Loop"
+          },
+          "currentStateName": "RageAttack01_Loop",
+          "otherStateNames": [
+            "RageAttack01_Loop"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "y": -0.2
+    },
+    "offsetType": "Character",
+    "radiusOffset": 0.5,
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "AE_NormalAttack_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.7,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Darkwraith_Rock_Normal",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": 1.0
+            },
+            "shakeRange": 0.4,
+            "shakeTime": 0.05,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitHaltTime": 0.07,
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "direction": {
+              "$type": "ConfigDirectionByDefault",
+              "angleOffsetCorrect": {
+                "x": -12.77,
+                "y": -31.739,
+                "z": 0.0
+              }
+            },
+            "offset": {
+              "x": 1.638,
+              "y": 2.3166,
+              "z": 0.27
+            }
+          },
+          "size": {
+            "x": 3.8,
+            "y": 5.57,
+            "z": 2.6
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_NormalAttack_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 0.85,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 150.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Darkwraith_Rock_Normal",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitHaltTime": 0.07,
+            "hitHaltTimeScale": 0.05,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.5,
+              "y": 0.0,
+              "z": -0.5
+            }
+          },
+          "fanAngle": 200.0,
+          "height": 2.0,
+          "radius": 4.3,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_NormalAttack_03": {
+        "attackInfo": {
+          "attackProperty": {
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Darkwraith_Rock_Normal",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "shakeDir": {
+              "y": 1.0
+            },
+            "shakeRange": 0.6,
+            "shakeTime": 0.07,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "forceCameraShake": true,
+          "hitPattern": {
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "retreatType": "ByAttackerForward",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 1.49,
+              "y": 1.05,
+              "z": -0.26
+            }
+          },
+          "size": {
+            "x": 2.8,
+            "y": 3.2,
+            "z": 2.8
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_ShieldAttack": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Darkwraith_Rock_Normal",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "cameraShake": {
+            "extension": {
+              "baseCycle": 0.24
+            },
+            "shakeDir": {
+              "z": 1.0
+            },
+            "shakeRange": 1.9,
+            "shakeTime": 0.25,
+            "shakeType": "CustomVector",
+            "CPJLIDMLMCA": ""
+          },
+          "hitPattern": {
+            "hitImpulseType": "",
+            "onHitEffectName": "default",
+            "overrideHitImpulse": {
+              "hitImpulseX": 850.0,
+              "hitImpulseY": 550.0,
+              "hitLevel": "Air"
+            },
+            "retreatType": "ByAttackerForward",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 1.35,
+              "y": 1.5,
+              "z": -0.45
+            }
+          },
+          "size": {
+            "x": 1.6,
+            "y": 3.0,
+            "z": 2.5
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_WhirlAttack_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.75,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 100.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Darkwraith_Rock_Normal",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV3",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.15,
+              "z": -0.1
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 2.2,
+          "radius": 4.36,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_WhirlAttack_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.85,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 100.0,
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "Darkwraith_Rock_Normal",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -0.5,
+              "z": -0.45
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 2.2,
+          "radius": 5.41,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_RageAttack01_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.8,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Rock",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "Darkwraith_Fat_Rock_Whirlwind",
+          "attenuationTag": "Darkwraith_Fat_Rock_Whirlwind",
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.8,
+              "z": -0.12
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 2.2,
+          "radius": 4.4,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_RageAttack01_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Rock",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV6",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.54,
+              "z": -0.4
+            }
+          },
+          "fanAngle": 270.0,
+          "height": 2.2,
+          "radius": 5.3,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "AE_RageAttack02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 1.0,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Rock",
+            "enBreak": 200.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.42,
+              "y": 1.5,
+              "z": -0.3
+            }
+          },
+          "size": {
+            "x": 4.52,
+            "y": 5.0,
+            "z": 3.6
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Death_Abyss_Common",
+      "dieEndTime": 2.5,
+      "dieForceDisappearTime": 2.5,
+      "dieShaderData": "MonsterDie",
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Humanoid",
+      "weight": 150.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "disableTickDistance": 200.0,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 2.4,
+    "mass": 10000.0,
+    "modelHeight": 2.15,
+    "scale": 1.17,
+    "useGrassDisplacement": true,
+    "viewSize": 1.7,
+    "AOKPAJABCKP": true,
+    "CEGGKBLICCM": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 1.0
+  },
+  "equipController": {
+    "attachPoints": {
+      "equip01": "WeaponR",
+      "equip02": "WeaponL"
+    },
+    "sheathPoint": ""
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby",
+      "NormalMove/WalkForward",
+      "NormalMove/WalkBack",
+      "NormalMove/WalkRight",
+      "NormalMove/WalkLeft",
+      "NormalMove/ShieldWalkForward",
+      "NormalMove/ShieldWalkBack",
+      "NormalMove/ShieldWalkRight",
+      "NormalMove/ShieldWalkLeft",
+      "NormalMove/Run",
+      "TurnLeft/TurnLeft",
+      "TurnRight/TurnRight"
+    ],
+    "maxPitchDegree": 5.0,
+    "maxYawDegree": 20.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {},
+    "Crystallization": {
+      "initialPoseID": 9003,
+      "initialPoseParams": {
+        "boolParams": {
+          "Crystallization": "true"
+        }
+      }
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 211
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 301
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 401
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 501
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "facingMove": "FourDirection",
+    "monsterSizeType": "StrongHumanoidType",
+    "positionModifyState": "Walk",
+    "yawSpeedRatio": 3.75,
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Standby": [],
+            "Born": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "WalkBack": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "WalkRight": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "WalkLeft": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "ShieldWalkForward": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "ShieldWalkBack": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "ShieldWalkRight": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "ShieldWalkLeft": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "Run": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Run"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnLeft": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "TurnRight": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [],
+            "Hit_H": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Hit_H"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHitThrow": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "HitThrow": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_HitThrow"
+            ],
+            "HitThrowDrop": [],
+            "HitThrowToGround": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_HitThrowToGround"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Struggle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Struggle": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit",
+            "HitAir2HitDrop"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Die"
+            ],
+            "ShieldDie": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_ShieldDie"
+            ],
+            "SwimDie": [],
+            "AirDie": []
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "DoSkill"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Alert"
+            ]
+          }
+        },
+        "Alert_Turn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert_TurnRight": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ],
+            "Alert_TurnLeft": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Walk"
+            ]
+          }
+        },
+        "Personality_9001": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality_9001": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Personality9001"
+            ]
+          },
+          "canDoSkill": true
+        },
+        "Personality_9002": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Personality_9002": []
+          },
+          "canDoSkill": true
+        },
+        "SwitchToShield": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RunToShield_AS": [
+              "Monster_Darkwraith_Fat_Rock_SwitchToShield",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_RunToShield_AS"
+            ],
+            "SwitchToShieldInPlace": [
+              "Monster_Darkwraith_Fat_Rock_SwitchToShieldInPlace",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_SwitchToShieldInPlace"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RunToShield": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "RunToShield_BS": [
+              "Monster_Darkwraith_Fat_Rock_SwitchToShield_BS",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_RunToShield_BS"
+            ],
+            "RunToShield_BS_Run": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_RunToShield_Run"
+            ],
+            "RunToShield_Loop": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Run"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "SwitchToDualWielding": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ExitToDualWielding": [
+              "Monster_Darkwraith_Fat_Rock_SwitchToDualWielding",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_SwitchToDualWielding"
+            ],
+            "SwitchToDualWielding": [
+              "Monster_Darkwraith_Fat_Rock_SwitchToDualWielding",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_SwitchToDualWielding"
+            ]
+          }
+        },
+        "NormalAttack_01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack_01": [
+              "Monster_Darkwraith_Fat_Rock_NormalAttack_01",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_NormalAttack_1"
+            ]
+          },
+          "setAnimatorFloat": [
+            {
+              "name": "WeaponType",
+              "value": 2.0
+            }
+          ]
+        },
+        "NormalAttack_02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack_02": [
+              "Monster_Darkwraith_Fat_Rock_NormalAttack_02",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_NormalAttack_2"
+            ],
+            "NormalAttack_02_AS": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_NormalAttack_2_AS"
+            ]
+          },
+          "setAnimatorFloat": [
+            {
+              "name": "WeaponType",
+              "value": 1.0
+            }
+          ]
+        },
+        "NormalAttack_03": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack_03": [
+              "Monster_Darkwraith_Fat_Rock_NormalAttack_03",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_NormalAttack_3"
+            ]
+          },
+          "setAnimatorFloat": [
+            {
+              "name": "WeaponType",
+              "value": 1.0
+            }
+          ]
+        },
+        "ShieldAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldAttack_BS": [
+              "Monster_Darkwraith_Fat_Rock_ShieldAttack_BS",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_ShieldAttack_BS"
+            ]
+          }
+        },
+        "ShieldAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldAttack": [
+              "Monster_Darkwraith_Fat_Rock_ShieldAttack",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_ShieldAttack_Hit"
+            ]
+          },
+          "setAnimatorFloat": [
+            {
+              "name": "WeaponType",
+              "value": 2.0
+            }
+          ]
+        },
+        "ShieldAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "ShieldAttack_AS": [
+              "Monster_Darkwraith_Fat_Rock_ShieldAttack_AS",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_ShieldAttack_AS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "WhirlAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "WhirlAttack": [
+              "Monster_Darkwraith_Fat_Rock_WhirlAttack",
+              "Monster_Darkwraith_Fat_Rock_WhirlAttack_VFX",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_WhirlAttack"
+            ]
+          },
+          "setAnimatorFloat": [
+            {
+              "name": "WeaponType",
+              "value": 3.0
+            }
+          ]
+        },
+        "HitShield": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "HitShieldL": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_HitShield"
+            ],
+            "HitShieldR": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_HitShield"
+            ],
+            "HitShieldRage": [
+              "Monster_Darkwraith_Fat_Rock_HitShieldRage",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_HitShield_Rage"
+            ],
+            "RageBS": [
+              "Monster_Darkwraith_Fat_Rock_RageBS",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Rage_BS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill",
+            "HitShield"
+          ]
+        },
+        "RageAttack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RageAttack01_Trans": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_RageAttack01_Trans"
+            ],
+            "RageAttack01_SelfTrans": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_RageAttack01_SelfTrans"
+            ],
+            "RageAttack02_Trans": [
+              "Audio_Monster_Darkwraith_Fat_Rock_01_RageAttack02_Trans"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "RageAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RageAttack01_BS": [
+              "Monster_Darkwraith_Fat_Rock_RageAttack01_01"
+            ]
+          }
+        },
+        "RageAttack01_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RageAttack01_Loop": [
+              "Monster_Darkwraith_Fat_Rock_RageAttack01_02"
+            ]
+          }
+        },
+        "RageAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RageAttack01_AS1": [
+              "Monster_Darkwraith_Fat_Rock_RageAttack01_03",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_RageAttack01_AS1"
+            ]
+          }
+        },
+        "RageAttack02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RageAttack02": [
+              "Monster_Darkwraith_Fat_Rock_RageAttack02",
+              "Monster_Darkwraith_Fat_Rock_RageAttack02_VFX",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_RageAttack02"
+            ]
+          }
+        },
+        "RageAttack_Exit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RageAttack01_AS2": [
+              "Monster_Darkwraith_Fat_Rock_RageAttack01_AS"
+            ],
+            "RageAttack02_AS": []
+          }
+        },
+        "Crystallization": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Crystallization": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Alert_Crystallization": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert_Crystallization": []
+          },
+          "cullingModelAlwaysAnimate": true,
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "RageAtk_BS_Crystallization": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "RageAtk_BS_Crystallization": [
+              "Monster_Darkwraith_Fat_Rock_RageBS",
+              "Audio_Monster_Darkwraith_Fat_Rock_01_Rage_BS"
+            ]
+          },
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

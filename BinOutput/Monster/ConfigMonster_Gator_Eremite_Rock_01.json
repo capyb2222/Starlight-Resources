@@ -1,0 +1,756 @@
+{
+  "abilities": [
+    {
+      "abilityID": "SteerControl",
+      "abilityName": "Monster_Gator_Eremite_Rock_SteerControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "StateControl",
+      "abilityName": "Monster_Gator_Eremite_Rock_StateControl",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "RangeAttack",
+      "abilityName": "Monster_Gator_Eremite_Rock_RangeAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "TailAttack",
+      "abilityName": "Monster_Gator_Eremite_Rock_TailAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "UnderGroundAttack_BS",
+      "abilityName": "Monster_Gator_Eremite_Rock_UnderGroundAttack_BS",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "TailAttack",
+      "abilityName": "Monster_Gator_Eremite_Rock_UnderGroundAttack_FindBlinkPoint",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "DoBlink",
+      "abilityName": "Monster_Gator_Eremite_Rock_UnderGroundAttack_DoBlink",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "DamageForUnderGround",
+      "abilityName": "Monster_Gator_Eremite_Rock_UnderGroundAttack_DamageForUnderGround",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "DamageForDrop",
+      "abilityName": "Monster_Gator_Eremite_Rock_UnderGroundAttack_DamageForDrop",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "MeleeAttack",
+      "abilityName": "Monster_Gator_Eremite_Rock_MeleeAttack",
+      "abilityOverride": ""
+    },
+    {
+      "abilityID": "Die",
+      "abilityName": "Monster_Gator_Eremite_Rock_Die",
+      "abilityOverride": ""
+    }
+  ],
+  "aibeta": {
+    "defendArea": {
+      "defendRange": 70.0
+    },
+    "enable": true,
+    "moveSetting": {
+      "navMeshAgentName": "Undead01"
+    },
+    "sensing": {
+      "settings": {
+        "DefaultSetting": {
+          "feelRange": 8.0
+        }
+      }
+    },
+    "skillGCD": 2.0,
+    "skillGroupCDConfigs": [
+      {
+        "skillGroupCDID": 2,
+        "skillGroupCDTime": 8.0
+      },
+      {
+        "skillGroupCDID": 3,
+        "skillGroupCDTime": 15.0
+      }
+    ],
+    "skills": {
+      "101": {
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "ignoreGCD": true,
+        "name": "OnAlert",
+        "publicCDGroup": "",
+        "skillType": "OnAlert",
+        "stateIDs": [
+          "Alert"
+        ],
+        "triggerGCD": false,
+        "FLIBAPAEACB": ""
+      },
+      "201": {
+        "castCondition": {
+          "pickRangeMax": 5.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 3.0,
+        "cdUpperRange": 3.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "NormalAttack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAttack01"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "211": {
+        "castCondition": {
+          "pickRangeMax": 10.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "11",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "11",
+        "initialCD": 7.0,
+        "initialCDUpperRange": 5.0,
+        "name": "NormalAttack02",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "NormalAttack02"
+        ],
+        "triggerCDOnStart": true,
+        "FLIBAPAEACB": ""
+      },
+      "221": {
+        "castCondition": {
+          "pickRangeMax": 25.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 20.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "initialCD": 5.0,
+        "initialCDUpperRange": 5.0,
+        "name": "MoveAttack01",
+        "priority": 1,
+        "publicCDGroup": "Eremite_ComboAttack",
+        "stateIDs": [
+          "UnderGroundAttack_Loop",
+          "UnderGroundAttack_BS",
+          "UnderGroundAttack_AS"
+        ],
+        "FLIBAPAEACB": ""
+      },
+      "231": {
+        "castCondition": {
+          "pickRangeMax": 12.0,
+          "pickRangeMin": 5.0,
+          "pose": [
+            101
+          ]
+        },
+        "cd": 8.0,
+        "cdUpperRange": 5.0,
+        "flagSelfInZone": "10",
+        "flagSelfOnTemplateCollider": "01",
+        "flagTargetInZone": "11",
+        "flagTargetReachable": "10",
+        "name": "MeleeAttack01",
+        "publicCDGroup": "",
+        "stateIDs": [
+          "MeleeAttack01_Loop",
+          "MeleeAttack01_BS",
+          "MeleeAttack01_AS"
+        ],
+        "FLIBAPAEACB": ""
+      }
+    },
+    "threat": {
+      "clearThreatEdgeDistance": 3.5,
+      "clearThreatTimerByDistance": 1.75,
+      "feelThreatGrow": 100.0,
+      "resistTauntLevel": "Monster_TauntLevel_3",
+      "threatDecreaseSpeed": 10.0,
+      "viewThreatGrow": 35.0,
+      "BCBKALJAIGL": ""
+    },
+    "BHIAAIKBMDO": [
+      {
+        "$type": "JAFEBGJIBDJ",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "IBCLCBDIGII": 1.6,
+          "FJDNEABMNFO": 5.0,
+          "DFJJKDMDHOD": 15.0,
+          "NJICLOPJHIC": "",
+          "JLMMIPMEBLF": "1111",
+          "LGKAIGNPPGA": "1111",
+          "IDBILINNDNH": {
+            "DJEMKGCFLEC": 0.0,
+            "FJIFKBCBDEL": 0.0,
+            "GONDONJNPID": 1.5,
+            "LGIABIEKBOH": 4.0
+          }
+        }
+      },
+      {
+        "$type": "MIDJJGODIJM",
+        "condition": {
+          "pose": [
+            101
+          ]
+        },
+        "enable": true,
+        "ILGCJHFAKKK": {
+          "KBGEGEDNLED": 6.0,
+          "NFMJLCDMOEO": 10.0,
+          "EPBJILKKBMM": 99.0,
+          "NJICLOPJHIC": ""
+        }
+      },
+      {
+        "$type": "IJFLGKACMKM"
+      },
+      {
+        "$type": "HDNJONKMEOL"
+      }
+    ]
+  },
+  "audio": {
+    "animAudio": {
+      "onTransitionIn": [
+        {
+          "audioEvent": {
+            "text": "Play_sfx_monster_Gator_Eremite_Rock_meleeAttack01_Loop"
+          },
+          "currentStateName": "MeleeAttack01_Loop",
+          "otherStateNames": [
+            "MeleeAttack01_Loop"
+          ],
+          "usage": "Except"
+        }
+      ],
+      "onTransitionOut": [
+        {
+          "audioEvent": {
+            "text": "Stop_sfx_monster_Gator_Eremite_Rock_meleeAttack01_Loop"
+          },
+          "currentStateName": "MeleeAttack01_Loop",
+          "otherStateNames": [
+            "MeleeAttack01_Loop"
+          ],
+          "usage": "Except"
+        }
+      ]
+    },
+    "overrideEmitterName": ""
+  },
+  "billboard": {
+    "$type": "ConfigCombatBillboard",
+    "attachPoint": "BillboardAttach",
+    "offset": {
+      "x": -0.35,
+      "y": 0.5
+    },
+    "offsetType": "Character",
+    "showHPBar": true,
+    "size": "Big",
+    "OKLGHOMCGBC": "UI_TopBarV2_EliteIcon"
+  },
+  "combat": {
+    "animEvents": {
+      "MeleeAttack01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.5,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Rock",
+            "enBreak": 100.0,
+            "strikeType": "Pierce",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackBox",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": -0.75,
+              "y": 0.6,
+              "z": 0.0
+            }
+          },
+          "size": {
+            "x": 3.0,
+            "y": 2.0,
+            "z": 1.0
+          },
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "MoveAttack01_01": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.75,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 25.0,
+            "elementType": "Rock",
+            "enBreak": 10000.0,
+            "strikeType": "Pierce",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV4",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 3.5,
+          "radius": 4.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      },
+      "MoveAttack01_02": {
+        "attackInfo": {
+          "attackProperty": {
+            "attackType": "Melee",
+            "damagePercentage": 0.75,
+            "damagePercentageRatio": 0.0,
+            "elementDurability": 50.0,
+            "elementType": "Rock",
+            "enBreak": 1000.0,
+            "strikeType": "Blunt",
+            "HBHAGOODGGF": 0.0
+          },
+          "attackTag": "",
+          "attenuationGroup": "default",
+          "attenuationTag": "",
+          "hitPattern": {
+            "canBeDefenceHalt": true,
+            "hitImpulseType": "LV5",
+            "onHitEffectName": "default",
+            "FOGPDBKAEMP": ""
+          }
+        },
+        "attackPattern": {
+          "$type": "ConfigAttackCircle",
+          "born": {
+            "$type": "ConfigBornBySelf",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "height": 3.5,
+          "radius": 5.0,
+          "triggerType": "TriggerNoRepeat"
+        }
+      }
+    },
+    "beHit": {
+      "hitBloodEffect": ""
+    },
+    "combatLock": {
+      "lockShape": "CircleLockEnemy",
+      "lockType": "Avatar&Monster_Lv4"
+    },
+    "die": {
+      "dieDisappearEffect": "Eff_Monster_Gator_Eremite_Rock_Die",
+      "dieDisappearEffectDelay": 0.15,
+      "dieEndTime": 0.15,
+      "dieForceDisappearTime": 0.2,
+      "hasAnimatorDie": true,
+      "CCELFGDCMHO": true,
+      "HHNHPEFHGMC": true,
+      "MEDGIMGHNOO": true,
+      "MOLOJHMBCNG": true,
+      "OHHNIPKDOCB": true,
+      "PDAJLIMEONN": true
+    },
+    "property": {
+      "endureType": "Monster_Demiboss_Other",
+      "weight": 10000.0
+    }
+  },
+  "common": {
+    "affectedByWorld": true,
+    "checkInSurface": true,
+    "effectAttachShape": {
+      "$type": "ConfigEffectAttachSkinnedMesh",
+      "mesh": "EffectMesh"
+    },
+    "height": 1.0,
+    "mass": 10000.0,
+    "scale": 1.35,
+    "useGrassDisplacement": true,
+    "viewSize": 1.5,
+    "AOKPAJABCKP": true,
+    "CEGGKBLICCM": true,
+    "DAMANPPAINJ": true
+  },
+  "dither": {
+    "showDitherDuration": 2.0
+  },
+  "headControl": {
+    "animStates": [
+      "NormalIdle/Standby",
+      "NormalIdle/Born",
+      "NormalMove/WalkForward",
+      "NormalMove/WalkBack",
+      "NormalMove/Run"
+    ],
+    "maxPitchDegree": 30.0,
+    "maxYawDegree": 60.0,
+    "speed": 3.0,
+    "useHeadControl": true,
+    "DDCELBMJALH": "Body",
+    "JBBBHJFFCAF": "Head",
+    "LGEAGNPMHNC": "Neck"
+  },
+  "initialPoses": {
+    "Default": {
+      "initialPoseID": 1
+    }
+  },
+  "inputKeys": [
+    {
+      "abilityName": "",
+      "inputKeyCode": 258,
+      "keyID": 201
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 259,
+      "keyID": 211
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 260,
+      "keyID": 221
+    },
+    {
+      "abilityName": "",
+      "inputKeyCode": 261,
+      "keyID": 231
+    }
+  ],
+  "model": {
+    "attachEffect": "",
+    "bornEffect": "",
+    "canBakeMesh": false,
+    "ONCCKHLIFOE": ""
+  },
+  "move": {
+    "$type": "ConfigAnimatorMove",
+    "destroyRockWhenInit": true,
+    "facingMove": "ForwardBackward",
+    "positionModifyExtra": true,
+    "velocityForce": {
+      "excludeForces": [
+        "RetreatAirType"
+      ]
+    },
+    "KAOGBOODNNO": false,
+    "HEMEAKFEHEL": "RootNode"
+  },
+  "stateLayers": {
+    "defaultLayer": {
+      "$type": "ConfigNormalStateLayer",
+      "layerIndexName": "",
+      "stateIDs": {
+        "NormalIdle": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Born": [],
+            "Standby": []
+          },
+          "canDoSkill": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Alert": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Alert": [
+              "Monster_Gator_Eremite_Rock_Alert",
+              "Audio_Monster_Gator_Eremite_Rock_Alert"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NormalMove": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "WalkForward": [
+              "Audio_Monster_Gator_Eremite_Rock_Walk"
+            ],
+            "WalkBack": [
+              "Audio_Monster_Gator_Eremite_Rock_TurnBack"
+            ],
+            "Run": [
+              "Audio_Monster_Gator_Eremite_Rock_Walk"
+            ]
+          },
+          "canDoSkill": true,
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "NoTurn": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NoTurn": []
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "TurnLeft": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnLeft": [
+              "Audio_Monster_Gator_Eremite_Rock_Turn"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "TurnRight": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnRight": [
+              "Audio_Monster_Gator_Eremite_Rock_Turn"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "TurnBack": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "TurnBack": [
+              "Audio_Monster_Gator_Eremite_Rock_TurnBack"
+            ]
+          },
+          "canSteer": true,
+          "canSyncMove": true,
+          "followAnimRotation": true,
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "BeHit": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Hit_L": [
+              "Audio_Monster_Gator_Eremite_Rock_Hit_L"
+            ]
+          },
+          "resetAnimatorTriggerOnEnter": [
+            "BeHit"
+          ],
+          "resetAnimatorTriggerOnExit": [
+            "DoSkill"
+          ]
+        },
+        "Die": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "Die": [
+              "Monster_Gator_Eremite_Rock_Die"
+            ]
+          }
+        },
+        "NormalAttack01": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack01": [
+              "Monster_Gator_Eremite_Rock_RangeAttack_01",
+              "Audio_Monster_Gator_Eremite_Rock_NormalAttack01"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "NormalAttack02": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "NormalAttack02": [
+              "Monster_Gator_Eremite_Rock_TailAttack_01",
+              "Audio_Monster_Gator_Eremite_Rock_NormalAttack02"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MeleeAttack01_BS": [
+              "Audio_Monster_Gator_Eremite_Rock_MeleeAttack01_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MeleeAttack01_Loop": [
+              "Audio_Monster_Gator_Eremite_Rock_MeleeAttack01_Loop"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "MeleeAttack01_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "animatorStates": {
+            "MeleeAttack01_AS": [
+              "Audio_Monster_Gator_Eremite_Rock_MeleeAttack01_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "UnderGroundAttack_BS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "UnderGroundAttack_BS": [
+              "Monster_Gator_Eremite_Rock_UnderGroundAttack_01_BS",
+              "Audio_Monster_Gator_Eremite_Rock_underGroundAttack_BS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "UnderGroundAttack_Loop": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "UnderGroundAttack_Loop": [
+              "Monster_Gator_Eremite_Rock_UnderGroundAttack_01_Loop"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        },
+        "UnderGroundAttack_AS": {
+          "$type": "ConfigMonsterStateIDInfo",
+          "addEndure": 0.0,
+          "animatorStates": {
+            "UnderGroundAttack_AS": [
+              "Monster_Gator_Eremite_Rock_UnderGroundAttack_01_AS",
+              "Audio_Monster_Gator_Eremite_Rock_underGroundAttack_AS"
+            ]
+          },
+          "canSteer": true,
+          "resetAnimatorTriggerOnExit": [
+            "BeHit",
+            "DoSkill"
+          ]
+        }
+      },
+      "AELFEKHBJCJ": ""
+    }
+  },
+  "EKOIGEJIPBI": ""
+}

@@ -1,0 +1,35 @@
+{
+  "Level_Saurus1V3_56_Dungeon": {
+    "teamAbilities": [
+      {
+        "abilityID": "ActivityAbility_Saurus1V3_Team_LevelEntity",
+        "abilityName": "ActivityAbility_Saurus1V3_Team_LevelEntity",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "Avatar_QuestAbility_ClearFollowPet02",
+        "abilityName": "Avatar_QuestAbility_ClearFollowPet02",
+        "abilityOverride": ""
+      }
+    ]
+  },
+  "Level_Saurus1V3_56_Dungeon_BanE": {
+    "teamAbilities": [
+      {
+        "abilityID": "ActivityAbility_Saurus1V3_Team_LevelEntity",
+        "abilityName": "ActivityAbility_Saurus1V3_Team_LevelEntity",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "Avatar_QuestAbility_ClearFollowPet02",
+        "abilityName": "Avatar_QuestAbility_ClearFollowPet02",
+        "abilityOverride": ""
+      },
+      {
+        "abilityID": "",
+        "abilityName": "ActivityAbility_V5_6_VehicleVSAvatar",
+        "abilityOverride": ""
+      }
+    ]
+  }
+}
